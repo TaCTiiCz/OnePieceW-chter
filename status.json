@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-29T23:34:49+00:00",
+ "updated": "2026-11-30T23:49:43+00:00",
  "quelle": "github",
- "state": "checking",
+ "state": "alert",
  "current": null,
- "last_run": "2026-11-29T23:31:07+00:00",
- "run_seconds": 221.4,
+ "last_run": "2026-11-30T23:48:08+00:00",
+ "run_seconds": 94.2,
  "sites": [
   {
    "id": "produkt",
@@ -12,8 +12,8 @@
    "agent": "naruto",
    "status": "ok",
    "im_lauf": true,
-   "last_checked": "2026-11-29T23:31:25+00:00",
-   "detail": "38 Aufgaben, 1 mit Fehlern"
+   "last_checked": "2026-11-30T23:48:17+00:00",
+   "detail": "36 Aufgaben"
   },
   {
    "id": "entdeckung",
@@ -21,76 +21,76 @@
    "agent": "naruto",
    "status": "ok",
    "im_lauf": true,
-   "last_checked": "2026-11-29T23:33:51+00:00",
-   "detail": "2216 Aufgaben, 198 mit Fehlern"
+   "last_checked": "2026-11-30T23:48:35+00:00",
+   "detail": "2177 Aufgaben, 110 mit Fehlern"
   },
   {
    "id": "op_restock",
    "name": "Restock",
    "agent": "onepiece",
-   "status": "ok",
-   "im_lauf": true,
-   "last_checked": "2026-11-29T23:34:48+00:00",
-   "detail": "1 Aufgaben"
+   "status": "restock",
+   "im_lauf": false,
+   "last_checked": "2026-11-30T23:45:18+00:00",
+   "detail": "⚠️ UNGEPRÜFTER SHOP – vor dem Kauf Impressum, Bewertungen und Versand prüfen, nicht per V…"
   },
   {
    "id": "op_vorbestellung",
    "name": "Vorbestellung",
    "agent": "onepiece",
    "status": "ok",
-   "im_lauf": true,
-   "last_checked": "2026-11-29T23:34:48+00:00",
+   "im_lauf": false,
+   "last_checked": "2026-11-30T23:45:18+00:00",
    "detail": "1 Aufgaben"
   }
  ],
  "events": [
   {
-   "time": "2026-11-29T23:32:24+00:00",
-   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon 30th Celebration Greninja E…"
-  },
-  {
-   "time": "2026-11-29T23:32:24+00:00",
-   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon 30 Jahre Quajutsu EX Collec…"
-  },
-  {
-   "time": "2026-11-29T23:32:24+00:00",
-   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon 30 Jahre Poster Kollektion …"
-  },
-  {
-   "time": "2026-11-29T23:32:24+00:00",
-   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon 30th Celebration Poster Col…"
-  },
-  {
-   "time": "2026-11-29T23:32:24+00:00",
-   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon 30 Jahre Mini-Tin Deutsch"
-  },
-  {
-   "time": "2026-11-29T23:32:23+00:00",
-   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon 30th Celebration – Tin #1 D…"
-  },
-  {
-   "time": "2026-11-29T23:32:23+00:00",
-   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon 30th Celebration – Tech Sti…"
-  },
-  {
-   "time": "2026-11-29T23:31:32+00:00",
+   "time": "2026-11-30T23:48:29+00:00",
    "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
   },
   {
-   "time": "2026-11-29T23:31:19+00:00",
+   "time": "2026-11-30T23:48:17+00:00",
    "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
   },
   {
-   "time": "2026-11-29T23:31:16+00:00",
+   "time": "2026-11-30T23:48:17+00:00",
    "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache EN; Produktart unklar (UNBEKANNT)): Naruto Card Game Ninjas Figh…"
   },
   {
-   "time": "2026-11-29T23:28:51+00:00",
-   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon TCG - Pokemon 30th Celebrat…"
+   "time": "2026-11-30T23:47:01+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
   },
   {
-   "time": "2026-11-29T23:28:51+00:00",
-   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon TCG: 30th Celebration Elite…"
+   "time": "2026-11-30T23:46:49+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
+  },
+  {
+   "time": "2026-11-30T23:46:49+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache EN; Produktart unklar (UNBEKANNT)): Naruto Card Game Ninjas Figh…"
+  },
+  {
+   "time": "2026-11-30T23:45:49+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
+  },
+  {
+   "time": "2026-11-30T23:45:38+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
+  },
+  {
+   "time": "2026-11-30T23:45:37+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache EN; Produktart unklar (UNBEKANNT)): Naruto Card Game Ninjas Figh…"
+  },
+  {
+   "time": "2026-11-30T23:44:39+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
+  },
+  {
+   "time": "2026-11-30T23:44:27+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
+  },
+  {
+   "time": "2026-11-30T23:44:27+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache EN; Produktart unklar (UNBEKANNT)): Naruto Card Game Ninjas Figh…"
   }
  ],
  "naruto": {
@@ -105,17 +105,17 @@
  },
  "pokemon": {
   "status": "fishing",
-  "detail": "angelt nach Normalpreisen · 4563 Aufgaben, 99 zum Normalpreis bestellbar",
-  "last_checked": "2026-11-29T23:32:55+00:00",
-  "aufgaben": 4563,
-  "bestellbar": 99,
+  "detail": "angelt nach Normalpreisen · 4587 Aufgaben, 88 zum Normalpreis bestellbar",
+  "last_checked": "2026-11-30T23:47:16+00:00",
+  "aufgaben": 4587,
+  "bestellbar": 88,
   "fang": null,
   "test": false
  },
  "stats": {
-  "haendler": 363,
-  "aufgaben": 2255,
-  "aufgaben_mit_fehlern": 199,
+  "haendler": 357,
+  "aufgaben": 2214,
+  "aufgaben_mit_fehlern": 110,
   "push_problem": false
  }
 }
