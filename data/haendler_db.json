@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-01T21:13:11+00:00",
+ "aktualisiert": "2026-12-03T02:24:53+00:00",
  "haendler": {
   "1001hobbies": {
    "domain": "1001hobbies.es",
@@ -17581,6 +17581,85 @@
    "vertrauen": "ungeprueft",
    "waehrung": "EUR"
   },
+  "goodgameguys": {
+   "basis_url": "https://www.goodgameguys.de",
+   "domain": "goodgameguys.de",
+   "entdeckung": [
+    {
+     "art": "shopsuche",
+     "url": "https://www.goodgameguys.de/advanced_search_result.php?inc_subcat=1&keywords=naruto"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://www.goodgameguys.de/vorbestellung/"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://www.goodgameguys.de/yugioh-preorder/"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://www.goodgameguys.de/digimon-preorder/"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://www.goodgameguys.de/gundam-card-game-preorder/"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://www.goodgameguys.de/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-03T02:24:43+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 4,
+    "signale": [
+     "kein Impressum auffindbar",
+     "keine Kontaktdaten auf Startseite/Impressum"
+    ],
+    "stufe": "mittel"
+   },
+   "geprueft_am": "2026-12-03T02:24:43+00:00",
+   "gruende": [],
+   "id": "goodgameguys",
+   "impressum": {
+    "fehler": "robots.txt erlaubt diesen Abruf nicht – wird respektiert"
+   },
+   "impressum_url": "https://www.goodgameguys.de/info/impressum.html",
+   "land": "DE",
+   "land_quelle": "Kandidatenliste",
+   "name": "goodgameguys.de",
+   "naruto_erwaehnt": false,
+   "plattform": "gambio",
+   "quelle": "Brave-Suche 2026-12-03: Gundam Card Game Booster Display kaufen",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://www.goodgameguys.de/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "digimon",
+    "display",
+    "gundam",
+    "lorcana",
+    "mtg",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "tcg",
+    "trading card",
+    "yu-gi-oh",
+    "yugioh"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "ja",
+   "versand_de_quelle": "Inlandshändler (Land DE)",
+   "versand_url": "https://www.goodgameguys.de/info/Versand-und-Zahlungsbedingungen.html",
+   "vertrauen": "ungeprueft"
+  },
   "goodgamesbern": {
    "domain": "goodgamesbern.ch",
    "entdeckung": [],
@@ -21270,6 +21349,79 @@
    "versand_url": "https://kartenheinz.de/policies/shipping-policy",
    "vertrauen": "vorgeprueft",
    "waehrung": "EUR"
+  },
+  "karutafrance": {
+   "basis_url": "https://karuta-france.fr",
+   "domain": "karuta-france.fr",
+   "entdeckung": [
+    {
+     "art": "shopsuche",
+     "url": "https://karuta-france.fr/search?query=naruto"
+    },
+    {
+     "art": "kategorie_naruto",
+     "url": "http://www.karuta-france.fr/naruto-c-1363/"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "http://www.karuta-france.fr/digital-monster-digimon-c-1242/"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "http://www.karuta-france.fr/digital-monster-digimon-c-1242/card-game-c-1360/"
+    },
+    {
+     "art": "sitemap",
+     "url": "/feeds/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-03T02:24:43+00:00",
+   "fake_check": {
+    "domain_alter_tage": 4044,
+    "punkte": 1,
+    "signale": [
+     "Rechtstexte fehlen: datenschutz"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-03T02:24:43+00:00",
+   "gruende": [],
+   "id": "karutafrance",
+   "impressum": {
+    "beleg": "ud (contact@karuta-france.fr) Affaire personnelle commerçant inscrit sous le n° SIRET 534 853 569 000 26. Créateur et respons",
+    "rechtsform": "SARL",
+    "register": true,
+    "ust_id": null
+   },
+   "impressum_url": "https://karuta-france.fr/mentions-legales-i-7",
+   "land": "FR",
+   "land_quelle": "Kandidatenliste",
+   "name": "karuta-france.fr",
+   "naruto_erwaehnt": true,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2026-12-03: Naruto Card Game Bandai acheter",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "/feeds/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "digimon",
+    "dragon ball",
+    "gundam",
+    "naruto",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "trading card"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "unbekannt",
+   "versand_de_quelle": "",
+   "versand_url": null,
+   "vertrauen": "ungeprueft"
   },
   "kaufland": {
    "domain": "kaufland.de",
@@ -49317,8 +49469,8 @@
  },
  "version": 1,
  "zusammenfassung": {
-  "geeignet": 364,
-  "kandidaten": 758,
+  "geeignet": 366,
+  "kandidaten": 760,
   "land": {
    "?": 141,
    "AT": 32,
@@ -49326,12 +49478,12 @@
    "CA": 6,
    "CH": 34,
    "CN": 1,
-   "DE": 138,
+   "DE": 139,
    "DK": 1,
    "ES": 46,
    "EU": 11,
    "FI": 1,
-   "FR": 70,
+   "FR": 71,
    "GR": 2,
    "HR": 2,
    "HU": 1,
@@ -49349,12 +49501,12 @@
    "UK": 12,
    "US": 23
   },
-  "mit_entdeckungsweg": 364,
-  "naruto_erwaehnt": 218,
+  "mit_entdeckungsweg": 366,
+  "naruto_erwaehnt": 219,
   "plattform": {
    "?": 123,
    "ecwid": 2,
-   "gambio": 1,
+   "gambio": 2,
    "jtl": 8,
    "lightspeed": 10,
    "magento": 10,
@@ -49364,25 +49516,25 @@
    "prestashop": 5,
    "shopify": 252,
    "shopware": 13,
-   "unbekannt": 243,
+   "unbekannt": 244,
    "wix": 9,
    "woocommerce": 74
   },
   "status": {
    "blockiert": 112,
-   "geeignet": 364,
+   "geeignet": 366,
    "nicht_erreichbar": 11,
    "ungeeignet": 271
   },
   "versand_de": {
    "?": 123,
-   "ja": 250,
+   "ja": 251,
    "nein": 57,
-   "unbekannt": 278,
+   "unbekannt": 279,
    "vermutlich": 50
   },
   "vertrauen": {
-   "ungeprueft": 623,
+   "ungeprueft": 625,
    "vorgeprueft": 135
   }
  }
