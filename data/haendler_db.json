@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-03T02:24:53+00:00",
+ "aktualisiert": "2026-12-04T04:23:06+00:00",
  "haendler": {
   "1001hobbies": {
    "domain": "1001hobbies.es",
@@ -9439,6 +9439,97 @@
    "versand_url": null,
    "vertrauen": "ungeprueft"
   },
+  "collgamers": {
+   "basis_url": "https://collgamers.nl",
+   "domain": "collgamers.nl",
+   "entdeckung": [
+    {
+     "art": "shopify_neueste",
+     "url": "https://collgamers.nl/products.json?limit=100"
+    },
+    {
+     "art": "shopify_katalog",
+     "url": "https://collgamers.nl/products.json?limit=250"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://collgamers.nl/collections/pre-order-pokemon"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://collgamers.nl/collections/one-piece-pre-order"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://collgamers.nl/collections/one-piece-tcg"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://collgamers.nl/collections/one-piece-booster-box-booster-displays"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://collgamers.nl/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-04T04:22:49+00:00",
+   "fake_check": {
+    "domain_alter_tage": 1208,
+    "punkte": 0,
+    "signale": [],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-04T04:22:49+00:00",
+   "gruende": [],
+   "id": "collgamers",
+   "impressum": {
+    "beleg": "",
+    "rechtsform": null,
+    "register": false,
+    "ust_id": null
+   },
+   "impressum_url": "https://collgamers.nl/policies/legal-notice",
+   "land": "NL",
+   "land_quelle": "Kandidatenliste",
+   "name": "collgamers.nl",
+   "naruto_erwaehnt": true,
+   "plattform": "shopify",
+   "quelle": "Brave-Suche 2026-12-04: Naruto Card Game Bandai kopen",
+   "shop_land_meta": "NL",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://collgamers.nl/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "display",
+    "dragon ball",
+    "gundam",
+    "lorcana",
+    "naruto",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "tcg",
+    "trading card",
+    "union arena",
+    "yu-gi-oh",
+    "yugioh"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "ja",
+   "versand_de_quelle": "https://collgamers.nl/meta.json (ships_to_countries)",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": true,
+    "nennt_eu": false
+   },
+   "versand_url": "https://collgamers.nl/policies/shipping-policy",
+   "vertrauen": "ungeprueft",
+   "waehrung": "EUR"
+  },
   "colossalstore": {
    "basis_url": "https://www.colossalstore.es",
    "domain": "colossalstore.es",
@@ -16989,6 +17080,81 @@
    "versand_de_quelle": "",
    "versand_url": null,
    "vertrauen": "ungeprueft"
+  },
+  "genkidama": {
+   "basis_url": "https://genkidama.de",
+   "domain": "genkidama.de",
+   "entdeckung": [
+    {
+     "art": "shopify_neueste",
+     "url": "https://genkidama.de/products.json?limit=100"
+    },
+    {
+     "art": "shopify_katalog",
+     "url": "https://genkidama.de/products.json?limit=250"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://genkidama.de/"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://genkidama.de/collections/seo-dragon-ball"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://genkidama.de/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-04T04:22:49+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 0,
+    "signale": [
+     "Bewertungs-/Gütesiegel-Hinweis (positiv, nicht überprüft)"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-04T04:22:49+00:00",
+   "gruende": [],
+   "id": "genkidama",
+   "impressum": {
+    "beleg": ";\\\"\\u003e\\n\\u003csection class=\\\"section\\\"\\u003e\\n\\u003cdl\\u003e\\n\\u003cdt\\u003eUmsatzsteuer - Identifikationsnummer :\\u003c\\/dt\\u00",
+    "rechtsform": null,
+    "register": true,
+    "ust_id": null
+   },
+   "impressum_url": "https://genkidama.de/policies/legal-notice",
+   "land": "DE",
+   "land_quelle": "Kandidatenliste",
+   "name": "genkidama.de",
+   "naruto_erwaehnt": true,
+   "plattform": "shopify",
+   "quelle": "Brave-Suche 2026-12-04: One Piece Booster Box Vorbestellung",
+   "shop_land_meta": "DE",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://genkidama.de/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "dragon ball",
+    "naruto",
+    "one piece"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "ja",
+   "versand_de_quelle": "https://genkidama.de/meta.json (ships_to_countries)",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": true,
+    "nennt_eu": true
+   },
+   "versand_url": "https://genkidama.de/policies/shipping-policy",
+   "vertrauen": "vorgeprueft",
+   "waehrung": "EUR"
   },
   "ggcardsshop": {
    "basis_url": "https://ggcards-shop.at",
@@ -49469,8 +49635,8 @@
  },
  "version": 1,
  "zusammenfassung": {
-  "geeignet": 366,
-  "kandidaten": 760,
+  "geeignet": 368,
+  "kandidaten": 762,
   "land": {
    "?": 141,
    "AT": 32,
@@ -49478,7 +49644,7 @@
    "CA": 6,
    "CH": 34,
    "CN": 1,
-   "DE": 139,
+   "DE": 140,
    "DK": 1,
    "ES": 46,
    "EU": 11,
@@ -49491,7 +49657,7 @@
    "IT": 63,
    "JP": 6,
    "MX": 1,
-   "NL": 60,
+   "NL": 61,
    "NO": 1,
    "PL": 48,
    "PT": 1,
@@ -49501,8 +49667,8 @@
    "UK": 12,
    "US": 23
   },
-  "mit_entdeckungsweg": 366,
-  "naruto_erwaehnt": 219,
+  "mit_entdeckungsweg": 368,
+  "naruto_erwaehnt": 221,
   "plattform": {
    "?": 123,
    "ecwid": 2,
@@ -49514,7 +49680,7 @@
    "oxid": 2,
    "plentymarkets": 1,
    "prestashop": 5,
-   "shopify": 252,
+   "shopify": 254,
    "shopware": 13,
    "unbekannt": 244,
    "wix": 9,
@@ -49522,20 +49688,20 @@
   },
   "status": {
    "blockiert": 112,
-   "geeignet": 366,
+   "geeignet": 368,
    "nicht_erreichbar": 11,
    "ungeeignet": 271
   },
   "versand_de": {
    "?": 123,
-   "ja": 251,
+   "ja": 253,
    "nein": 57,
    "unbekannt": 279,
    "vermutlich": 50
   },
   "vertrauen": {
-   "ungeprueft": 625,
-   "vorgeprueft": 135
+   "ungeprueft": 626,
+   "vorgeprueft": 136
   }
  }
 }
