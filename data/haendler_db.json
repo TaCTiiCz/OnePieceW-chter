@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-04T04:23:06+00:00",
+ "aktualisiert": "2026-12-05T12:02:19+00:00",
  "haendler": {
   "1001hobbies": {
    "domain": "1001hobbies.es",
@@ -14259,6 +14259,22 @@
    "land": "?",
    "name": "fr.todocoleccion.net",
    "quelle": "Brave-Suche 2026-10-15: Naruto Card Game Bandai acheter",
+   "status": "blockiert",
+   "vertrauen": "ungeprueft"
+  },
+  "fragstore": {
+   "domain": "fragstore.com",
+   "entdeckung": [],
+   "erstmals_geprueft": "2026-12-05T12:02:03+00:00",
+   "geprueft_am": "2026-12-05T12:02:03+00:00",
+   "gruende": [
+    "robots.txt erlaubt diesen Abruf nicht – wird respektiert"
+   ],
+   "http_status": null,
+   "id": "fragstore",
+   "land": "?",
+   "name": "fragstore.com",
+   "quelle": "Brave-Suche 2026-12-05: Naruto Card Game Bandai sklep",
    "status": "blockiert",
    "vertrauen": "ungeprueft"
   },
@@ -31005,6 +31021,70 @@
    "status": "blockiert",
    "vertrauen": "ungeprueft"
   },
+  "packping": {
+   "basis_url": "https://packping.net",
+   "domain": "packping.net",
+   "entdeckung": [
+    {
+     "art": "kategorie_bandai",
+     "url": "https://packping.net/one-piece/"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://packping.net/union-arena/"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://packping.net/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-05T12:02:03+00:00",
+   "fake_check": {
+    "domain_alter_tage": 107,
+    "punkte": 4,
+    "signale": [
+     "Domain jünger als 1 Jahr (107 Tage)",
+     "Rechtstexte fehlen: agb, widerruf, datenschutz",
+     "keine Kontaktdaten auf Startseite/Impressum"
+    ],
+    "stufe": "mittel"
+   },
+   "geprueft_am": "2026-12-05T12:02:03+00:00",
+   "gruende": [
+    "Land unbekannt (keine Länder-Domain, keine Shopdaten, keine USt-ID)"
+   ],
+   "id": "packping",
+   "impressum_url": null,
+   "land": "?",
+   "land_quelle": "Domain-Endung",
+   "name": "packping.net",
+   "naruto_erwaehnt": false,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2026-12-05: One Piece Card Game Display Restock",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://packping.net/sitemap.xml"
+   ],
+   "status": "ungeeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "dragon ball",
+    "gundam",
+    "lorcana",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "tcg",
+    "trading card",
+    "union arena"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "unbekannt",
+   "versand_de_quelle": "",
+   "versand_url": null,
+   "vertrauen": "ungeprueft"
+  },
   "packratt": {
    "basis_url": "https://packratt.co.uk",
    "domain": "packratt.co.uk",
@@ -41984,6 +42064,102 @@
    "versand_url": "https://tcgallblue.com/en/stores/spain/metamorph-center",
    "vertrauen": "ungeprueft"
   },
+  "tcgb2b": {
+   "basis_url": "https://tcgb2b.de",
+   "domain": "tcgb2b.de",
+   "entdeckung": [
+    {
+     "art": "woo_api",
+     "url": "https://tcgb2b.de/wp-json/wc/store/v1/products?search=naruto&per_page=50"
+    },
+    {
+     "art": "woo_neueste",
+     "url": "https://tcgb2b.de/wp-json/wc/store/v1/products?orderby=date&order=desc&per_page=50"
+    },
+    {
+     "art": "shopsuche",
+     "url": "https://tcgb2b.de?et_search=true&post_type=product&s=naruto"
+    },
+    {
+     "art": "kategorie_naruto",
+     "url": "https://tcgb2b.de/product-category/naruto-mythos-tcg/"
+    },
+    {
+     "art": "kategorie_neuheiten",
+     "url": "https://tcgb2b.de/product/pokemon-delta-herrschaft-booster-de/"
+    },
+    {
+     "art": "kategorie_neuheiten",
+     "url": "https://tcgb2b.de/product/pokemon-delta-reign-elite-trainer-box-case-eng/"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://tcgb2b.de/product-category/one-piece/"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://tcgb2b.de/product-category/dragon-ball-super-tcg/"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://tcgb2b.de/sitemap_index.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-05T12:02:03+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 0,
+    "signale": [],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-05T12:02:03+00:00",
+   "gruende": [],
+   "id": "tcgb2b",
+   "impressum": {
+    "beleg": "euer-Identifikationsnummer Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG: DE365108272 RECHTSFORM Gesellschaft bürgerlichen Re",
+    "rechtsform": "GbR",
+    "register": true,
+    "ust_id": "DE365108272"
+   },
+   "impressum_url": "https://tcgb2b.de/impressum/",
+   "land": "DE",
+   "land_quelle": "Kandidatenliste",
+   "name": "tcgb2b.de",
+   "naruto_erwaehnt": true,
+   "plattform": "woocommerce",
+   "quelle": "Brave-Suche 2026-12-05: One Piece Card Game Display auf Lager",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://tcgb2b.de/sitemap_index.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "digimon",
+    "display",
+    "dragon ball",
+    "naruto",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "sammelkarten",
+    "tcg",
+    "trading card",
+    "yu-gi-oh",
+    "yugioh"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "ja",
+   "versand_de_quelle": "Inlandshändler (Land DE)",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": false,
+    "nennt_eu": false
+   },
+   "versand_url": "https://tcgb2b.de/versandarten/",
+   "vertrauen": "vorgeprueft"
+  },
   "tcgbestia": {
    "basis_url": "https://www.tcgbestia.com",
    "domain": "tcgbestia.com",
@@ -42427,6 +42603,59 @@
     "nennt_eu": false
    },
    "versand_url": "https://www.tcgdisplay.com/politique-de-livraison",
+   "vertrauen": "ungeprueft"
+  },
+  "tcgdropradar": {
+   "basis_url": "https://tcgdropradar.com",
+   "domain": "tcgdropradar.com",
+   "entdeckung": [
+    {
+     "art": "kategorie_bandai",
+     "url": "https://tcgdropradar.com/one-piece/"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://tcgdropradar.com/sitemap-index.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-05T12:02:03+00:00",
+   "fake_check": {
+    "domain_alter_tage": 219,
+    "punkte": 3,
+    "signale": [
+     "Domain jünger als 1 Jahr (219 Tage)",
+     "Rechtstexte fehlen: agb, widerruf"
+    ],
+    "stufe": "mittel"
+   },
+   "geprueft_am": "2026-12-05T12:02:03+00:00",
+   "gruende": [
+    "Land unbekannt (keine Länder-Domain, keine Shopdaten, keine USt-ID)"
+   ],
+   "id": "tcgdropradar",
+   "impressum_url": null,
+   "land": "?",
+   "land_quelle": "Domain-Endung",
+   "name": "tcgdropradar.com",
+   "naruto_erwaehnt": false,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2026-12-05: One Piece Card Game Display Restock",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://tcgdropradar.com/sitemap-index.xml"
+   ],
+   "status": "ungeeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "tcg"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "unbekannt",
+   "versand_de_quelle": "",
+   "versand_url": null,
    "vertrauen": "ungeprueft"
   },
   "tcgfactory": {
@@ -49635,16 +49864,16 @@
  },
  "version": 1,
  "zusammenfassung": {
-  "geeignet": 368,
-  "kandidaten": 762,
+  "geeignet": 369,
+  "kandidaten": 766,
   "land": {
-   "?": 141,
+   "?": 144,
    "AT": 32,
    "BE": 27,
    "CA": 6,
    "CH": 34,
    "CN": 1,
-   "DE": 140,
+   "DE": 141,
    "DK": 1,
    "ES": 46,
    "EU": 11,
@@ -49667,10 +49896,10 @@
    "UK": 12,
    "US": 23
   },
-  "mit_entdeckungsweg": 368,
-  "naruto_erwaehnt": 221,
+  "mit_entdeckungsweg": 369,
+  "naruto_erwaehnt": 222,
   "plattform": {
-   "?": 123,
+   "?": 124,
    "ecwid": 2,
    "gambio": 2,
    "jtl": 8,
@@ -49682,26 +49911,26 @@
    "prestashop": 5,
    "shopify": 254,
    "shopware": 13,
-   "unbekannt": 244,
+   "unbekannt": 246,
    "wix": 9,
-   "woocommerce": 74
+   "woocommerce": 75
   },
   "status": {
-   "blockiert": 112,
-   "geeignet": 368,
+   "blockiert": 113,
+   "geeignet": 369,
    "nicht_erreichbar": 11,
-   "ungeeignet": 271
+   "ungeeignet": 273
   },
   "versand_de": {
-   "?": 123,
-   "ja": 253,
+   "?": 124,
+   "ja": 254,
    "nein": 57,
-   "unbekannt": 279,
+   "unbekannt": 281,
    "vermutlich": 50
   },
   "vertrauen": {
-   "ungeprueft": 626,
-   "vorgeprueft": 136
+   "ungeprueft": 629,
+   "vorgeprueft": 137
   }
  }
 }
