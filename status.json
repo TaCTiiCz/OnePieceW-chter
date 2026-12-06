@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T23:46:43+00:00",
+ "updated": "2026-12-06T12:33:19+00:00",
  "quelle": "github",
  "state": "checking",
  "current": null,
- "last_run": "2026-12-05T23:45:40+00:00",
- "run_seconds": 62.4,
+ "last_run": "2026-12-06T12:32:57+00:00",
+ "run_seconds": 21.3,
  "sites": [
   {
    "id": "produkt",
@@ -12,7 +12,7 @@
    "agent": "naruto",
    "status": "ok",
    "im_lauf": true,
-   "last_checked": "2026-12-05T23:45:59+00:00",
+   "last_checked": "2026-12-06T12:33:16+00:00",
    "detail": "38 Aufgaben"
   },
   {
@@ -20,17 +20,17 @@
    "name": "Entdeckung",
    "agent": "naruto",
    "status": "ok",
-   "im_lauf": true,
-   "last_checked": "2026-12-05T23:46:37+00:00",
-   "detail": "2215 Aufgaben, 155 mit Fehlern"
+   "im_lauf": false,
+   "last_checked": "2026-12-06T12:31:42+00:00",
+   "detail": "2230 Aufgaben, 193 mit Fehlern"
   },
   {
    "id": "op_restock",
    "name": "Restock",
    "agent": "onepiece",
    "status": "ok",
-   "im_lauf": true,
-   "last_checked": "2026-12-05T23:46:43+00:00",
+   "im_lauf": false,
+   "last_checked": "2026-12-06T12:15:04+00:00",
    "detail": "1 Aufgaben"
   },
   {
@@ -38,59 +38,59 @@
    "name": "Vorbestellung",
    "agent": "onepiece",
    "status": "ok",
-   "im_lauf": true,
-   "last_checked": "2026-12-05T23:46:43+00:00",
+   "im_lauf": false,
+   "last_checked": "2026-12-06T12:15:04+00:00",
    "detail": "1 Aufgaben"
   }
  ],
  "events": [
   {
-   "time": "2026-12-05T23:46:02+00:00",
+   "time": "2026-12-06T12:33:19+00:00",
    "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
   },
   {
-   "time": "2026-12-05T23:45:50+00:00",
+   "time": "2026-12-06T12:33:07+00:00",
    "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
   },
   {
-   "time": "2026-12-05T23:43:04+00:00",
+   "time": "2026-12-06T12:31:55+00:00",
+   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokemon 30 Jahre - Ditto Premium Ko…"
+  },
+  {
+   "time": "2026-12-06T12:31:28+00:00",
    "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
   },
   {
-   "time": "2026-12-05T23:42:41+00:00",
-   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
+   "time": "2026-12-06T12:31:11+00:00",
+   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon - Mega Evolution - 30th Cel…"
   },
   {
-   "time": "2026-12-05T23:42:01+00:00",
-   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
+   "time": "2026-12-06T12:31:11+00:00",
+   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon - Mega Evolution - 30th Cel…"
   },
   {
-   "time": "2026-12-05T23:41:22+00:00",
-   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
+   "time": "2026-12-06T12:31:11+00:00",
+   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon - Mega Evolution - 30th Cel…"
   },
   {
-   "time": "2026-12-05T23:40:43+00:00",
-   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
+   "time": "2026-12-06T12:31:11+00:00",
+   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon - Mega Evolution - 30th Cel…"
   },
   {
-   "time": "2026-12-05T23:40:22+00:00",
-   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
+   "time": "2026-12-06T12:31:11+00:00",
+   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon - Mega Evolution - 30th Cel…"
   },
   {
-   "time": "2026-12-05T23:40:05+00:00",
-   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon TCG: 30th Celebration Figur…"
+   "time": "2026-12-06T12:31:11+00:00",
+   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon - Mega Evolution - 30th Cel…"
   },
   {
-   "time": "2026-12-05T23:40:05+00:00",
-   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon TCG: 30th Celebration Boost…"
+   "time": "2026-12-06T12:31:11+00:00",
+   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon - Mega Evolution - 30th Cel…"
   },
   {
-   "time": "2026-12-05T23:39:42+00:00",
-   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
-  },
-  {
-   "time": "2026-12-05T23:38:57+00:00",
-   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
+   "time": "2026-12-06T12:31:11+00:00",
+   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon - Mega Evolution - 30th Cel…"
   }
  ],
  "naruto": {
@@ -105,17 +105,17 @@
  },
  "pokemon": {
   "status": "fishing",
-  "detail": "angelt nach Normalpreisen · 4698 Aufgaben, 103 zum Normalpreis bestellbar",
-  "last_checked": "2026-12-05T23:45:29+00:00",
-  "aufgaben": 4698,
-  "bestellbar": 103,
+  "detail": "angelt nach Normalpreisen · 4730 Aufgaben, 102 zum Normalpreis bestellbar",
+  "last_checked": "2026-12-06T12:31:42+00:00",
+  "aufgaben": 4730,
+  "bestellbar": 102,
   "fang": null,
   "test": false
  },
  "stats": {
-  "haendler": 363,
-  "aufgaben": 2254,
-  "aufgaben_mit_fehlern": 155,
+  "haendler": 365,
+  "aufgaben": 2269,
+  "aufgaben_mit_fehlern": 193,
   "push_problem": false
  }
 }
