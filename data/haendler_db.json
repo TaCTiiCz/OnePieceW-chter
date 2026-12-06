@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-05T12:02:19+00:00",
+ "aktualisiert": "2026-12-06T11:59:44+00:00",
  "haendler": {
   "1001hobbies": {
    "domain": "1001hobbies.es",
@@ -2260,6 +2260,52 @@
    "versand_url": "https://b2b.tc-tradingcorner.de/policies/shipping-policy",
    "vertrauen": "vorgeprueft",
    "waehrung": "EUR"
+  },
+  "backseatgamer": {
+   "basis_url": "https://www.backseatgamer.com",
+   "domain": "backseatgamer.com",
+   "entdeckung": [
+    {
+     "art": "sitemap",
+     "url": "https://www.backseatgamer.com/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-06T11:59:27+00:00",
+   "fake_check": {
+    "domain_alter_tage": 6386,
+    "punkte": 2,
+    "signale": [
+     "Rechtstexte fehlen: widerruf",
+     "keine Kontaktdaten auf Startseite/Impressum"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-06T11:59:27+00:00",
+   "gruende": [
+    "Land unbekannt (keine Länder-Domain, keine Shopdaten, keine USt-ID)",
+    "kein erkennbares TCG-Sortiment auf der Startseite",
+    "keine Shop-Merkmale (Warenkorb/Kasse) – vermutlich News-Seite, Blog oder Magazin"
+   ],
+   "id": "backseatgamer",
+   "impressum_url": null,
+   "land": "?",
+   "land_quelle": "Domain-Endung",
+   "name": "backseatgamer.com",
+   "naruto_erwaehnt": false,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2026-12-06: \"Naruto Card Game\" preventa Bandai",
+   "shop_merkmale": false,
+   "sitemaps": [
+    "https://www.backseatgamer.com/sitemap.xml"
+   ],
+   "status": "ungeeignet",
+   "tcg_bezug": false,
+   "tcg_hinweise": [],
+   "tdm_vorbehalt": false,
+   "versand_de": "unbekannt",
+   "versand_de_quelle": "",
+   "versand_url": null,
+   "vertrauen": "ungeprueft"
   },
   "banduawargames": {
    "basis_url": "https://banduawargames.com",
@@ -12946,6 +12992,67 @@
     "pokemon",
     "tcg",
     "trading card"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "unbekannt",
+   "versand_de_quelle": "",
+   "versand_url": null,
+   "vertrauen": "ungeprueft"
+  },
+  "essentialjapan": {
+   "basis_url": "https://essential-japan.com",
+   "domain": "essential-japan.com",
+   "entdeckung": [
+    {
+     "art": "shopsuche",
+     "url": "https://essential-japan.com/?ct_post_type=post%3Apage&s=naruto"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://essential-japan.com/tag/gundam/"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://essential-japan.com/news/gundam-battle-operation-3-showcases-major-gameplay-improvements-in-exclusive-new-preview/"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://essential-japan.com/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-06T11:59:27+00:00",
+   "fake_check": {
+    "domain_alter_tage": 1015,
+    "punkte": 2,
+    "signale": [
+     "Rechtstexte fehlen: agb",
+     "keine Kontaktdaten auf Startseite/Impressum"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-06T11:59:27+00:00",
+   "gruende": [
+    "Land unbekannt (keine Länder-Domain, keine Shopdaten, keine USt-ID)"
+   ],
+   "id": "essentialjapan",
+   "impressum_url": null,
+   "land": "?",
+   "land_quelle": "Domain-Endung",
+   "name": "essential-japan.com",
+   "naruto_erwaehnt": false,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2026-12-06: \"Naruto Card Game\" preventa Bandai",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://essential-japan.com/sitemap.xml"
+   ],
+   "status": "ungeeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "dragon ball",
+    "gundam",
+    "pokemon",
+    "pokémon"
    ],
    "tdm_vorbehalt": false,
    "versand_de": "unbekannt",
@@ -38718,6 +38825,92 @@
    "vertrauen": "ungeprueft",
    "zoll_hinweis": "Versand aus Nicht-EU-Land: Zoll/Einfuhrumsatzsteuer möglich"
   },
+  "sparkleaf": {
+   "basis_url": "https://sparkleaf.ch",
+   "domain": "sparkleaf.ch",
+   "entdeckung": [
+    {
+     "art": "shopify_neueste",
+     "url": "https://sparkleaf.ch/products.json?limit=100"
+    },
+    {
+     "art": "shopify_katalog",
+     "url": "https://sparkleaf.ch/products.json?limit=250"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://sparkleaf.ch/collections/pre-order"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://sparkleaf.ch/collections/one-piece-display-japanisch"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://sparkleaf.ch/collections/one-piece-display-chinesisch"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://sparkleaf.ch/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-06T11:59:27+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 2,
+    "signale": [
+     "Impressum ohne USt-ID/Handelsregister"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-06T11:59:27+00:00",
+   "gruende": [],
+   "id": "sparkleaf",
+   "impressum": {
+    "beleg": "",
+    "rechtsform": null,
+    "register": false,
+    "ust_id": null
+   },
+   "impressum_url": "https://sparkleaf.ch/policies/legal-notice",
+   "land": "CH",
+   "land_quelle": "Kandidatenliste",
+   "name": "sparkleaf.ch",
+   "naruto_erwaehnt": false,
+   "plattform": "shopify",
+   "quelle": "Brave-Suche 2026-12-06: One Piece Card Game Display Vorbestellung",
+   "shop_land_meta": "CH",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://sparkleaf.ch/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "digimon",
+    "display",
+    "lorcana",
+    "magic: the gathering",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "sammelkarten",
+    "tcg"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "ja",
+   "versand_de_quelle": "https://sparkleaf.ch/meta.json (ships_to_countries)",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": false,
+    "nennt_eu": true
+   },
+   "versand_url": "https://sparkleaf.ch/policies/shipping-policy",
+   "vertrauen": "ungeprueft",
+   "waehrung": "CHF",
+   "zoll_hinweis": "Versand aus Nicht-EU-Land: Zoll/Einfuhrumsatzsteuer möglich"
+  },
   "speelkaartenwinkel": {
    "basis_url": "https://www.speelkaartenwinkel.nl",
    "domain": "speelkaartenwinkel.nl",
@@ -40620,6 +40813,51 @@
     "nennt_eu": false
    },
    "versand_url": "https://stop2shop.com/free-apo-fpo-shipping.html",
+   "vertrauen": "ungeprueft"
+  },
+  "storage": {
+   "basis_url": "https://storage.mfn.se",
+   "domain": "storage.mfn.se",
+   "entdeckung": [
+    {
+     "art": "sitemap",
+     "url": "https://storage.mfn.se/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-06T11:59:27+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 3,
+    "signale": [
+     "Rechtstexte fehlen: agb, widerruf, datenschutz",
+     "keine Kontaktdaten auf Startseite/Impressum"
+    ],
+    "stufe": "mittel"
+   },
+   "geprueft_am": "2026-12-06T11:59:27+00:00",
+   "gruende": [
+    "kein erkennbares TCG-Sortiment auf der Startseite",
+    "keine Shop-Merkmale (Warenkorb/Kasse) – vermutlich News-Seite, Blog oder Magazin"
+   ],
+   "id": "storage",
+   "impressum_url": null,
+   "land": "SE",
+   "land_quelle": "Kandidatenliste",
+   "name": "storage.mfn.se",
+   "naruto_erwaehnt": false,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2026-12-06: Naruto Card Game Bandai förbeställ",
+   "shop_merkmale": false,
+   "sitemaps": [
+    "https://storage.mfn.se/sitemap.xml"
+   ],
+   "status": "ungeeignet",
+   "tcg_bezug": false,
+   "tcg_hinweise": [],
+   "tdm_vorbehalt": false,
+   "versand_de": "unbekannt",
+   "versand_de_quelle": "",
+   "versand_url": null,
    "vertrauen": "ungeprueft"
   },
   "store": {
@@ -49517,6 +49755,101 @@
    "versand_url": null,
    "vertrauen": "ungeprueft"
   },
+  "zonegunpla": {
+   "basis_url": "https://www.zonegunpla.com",
+   "domain": "zonegunpla.com",
+   "entdeckung": [
+    {
+     "art": "shopify_neueste",
+     "url": "https://www.zonegunpla.com/products.json?limit=100"
+    },
+    {
+     "art": "shopify_katalog",
+     "url": "https://www.zonegunpla.com/products.json?limit=250"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://www.zonegunpla.com/de/collections/precommandes"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://www.zonegunpla.com/de/collections/precommandes-autres-kits"
+    },
+    {
+     "art": "kategorie_neuheiten",
+     "url": "https://www.zonegunpla.com/de/collections/nouveautes"
+    },
+    {
+     "art": "kategorie_neuheiten",
+     "url": "https://www.zonegunpla.com/collections/nouveautes"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://www.zonegunpla.com/de/pages/pg-unleashed-1-60-rx-93-nu-gundam"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://www.zonegunpla.com/de/collections/premium-bandai"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://www.zonegunpla.com/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-06T11:59:27+00:00",
+   "fake_check": {
+    "domain_alter_tage": 1390,
+    "punkte": 0,
+    "signale": [
+     "Bewertungs-/Gütesiegel-Hinweis (positiv, nicht überprüft)"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-06T11:59:27+00:00",
+   "gruende": [],
+   "id": "zonegunpla",
+   "impressum": {
+    "beleg": "eTVA intracommunautaire :\\u003c\\/span\\u003e\\u003c\\/strong\\u003e\\u003cspan\\u003e FR94917830291\\u003c\\/span\\u003e\\u003c\\/p\\u003e\\n\\u003",
+    "rechtsform": "SARL",
+    "register": true,
+    "ust_id": "FR94917830291"
+   },
+   "impressum_url": "https://www.zonegunpla.com/de/policies/legal-notice",
+   "land": "FR",
+   "land_quelle": "Shopify-Shopdaten (meta.json)",
+   "name": "zonegunpla.com",
+   "naruto_erwaehnt": false,
+   "plattform": "shopify",
+   "quelle": "Brave-Suche 2026-12-06: Gundam Card Game Display Restock",
+   "shop_land_meta": "FR",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://www.zonegunpla.com/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "digimon",
+    "dragon ball",
+    "gundam",
+    "magic: the gathering",
+    "one piece",
+    "sammelkarten",
+    "tcg"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "ja",
+   "versand_de_quelle": "https://www.zonegunpla.com/meta.json (ships_to_countries)",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": false,
+    "nennt_eu": true
+   },
+   "versand_url": "https://www.zonegunpla.com/de/policies/shipping-policy",
+   "vertrauen": "vorgeprueft",
+   "waehrung": "EUR"
+  },
   "zulusgames": {
    "basis_url": "https://zulusgames.com",
    "domain": "zulusgames.com",
@@ -49864,21 +50197,21 @@
  },
  "version": 1,
  "zusammenfassung": {
-  "geeignet": 369,
-  "kandidaten": 766,
+  "geeignet": 371,
+  "kandidaten": 771,
   "land": {
-   "?": 144,
+   "?": 146,
    "AT": 32,
    "BE": 27,
    "CA": 6,
-   "CH": 34,
+   "CH": 35,
    "CN": 1,
    "DE": 141,
    "DK": 1,
    "ES": 46,
    "EU": 11,
    "FI": 1,
-   "FR": 71,
+   "FR": 72,
    "GR": 2,
    "HR": 2,
    "HU": 1,
@@ -49890,13 +50223,13 @@
    "NO": 1,
    "PL": 48,
    "PT": 1,
-   "SE": 26,
+   "SE": 27,
    "SI": 1,
    "TW": 1,
    "UK": 12,
    "US": 23
   },
-  "mit_entdeckungsweg": 369,
+  "mit_entdeckungsweg": 371,
   "naruto_erwaehnt": 222,
   "plattform": {
    "?": 124,
@@ -49909,28 +50242,28 @@
    "oxid": 2,
    "plentymarkets": 1,
    "prestashop": 5,
-   "shopify": 254,
+   "shopify": 256,
    "shopware": 13,
-   "unbekannt": 246,
+   "unbekannt": 249,
    "wix": 9,
    "woocommerce": 75
   },
   "status": {
    "blockiert": 113,
-   "geeignet": 369,
+   "geeignet": 371,
    "nicht_erreichbar": 11,
-   "ungeeignet": 273
+   "ungeeignet": 276
   },
   "versand_de": {
    "?": 124,
-   "ja": 254,
+   "ja": 256,
    "nein": 57,
-   "unbekannt": 281,
+   "unbekannt": 284,
    "vermutlich": 50
   },
   "vertrauen": {
-   "ungeprueft": 629,
-   "vorgeprueft": 137
+   "ungeprueft": 633,
+   "vorgeprueft": 138
   }
  }
 }
