@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-07T12:25:33+00:00",
+ "aktualisiert": "2026-12-07T13:35:05+00:00",
  "haendler": {
   "1001hobbies": {
    "basis_url": "https://www.1001hobbies.es",
@@ -1913,6 +1913,52 @@
    "shop_merkmale": false,
    "sitemaps": [
     "https://www.asmodee.es/sitemap.xml"
+   ],
+   "status": "ungeeignet",
+   "tcg_bezug": false,
+   "tcg_hinweise": [],
+   "tdm_vorbehalt": false,
+   "versand_de": "unbekannt",
+   "versand_de_quelle": "",
+   "versand_url": null,
+   "vertrauen": "ungeprueft"
+  },
+  "atheneashobby": {
+   "basis_url": "https://atheneashobby.com",
+   "domain": "atheneashobby.com",
+   "entdeckung": [
+    {
+     "art": "sitemap",
+     "url": "https://atheneashobby.com/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-07T13:34:53+00:00",
+   "fake_check": {
+    "domain_alter_tage": 2928,
+    "punkte": 3,
+    "signale": [
+     "Rechtstexte fehlen: agb, widerruf, datenschutz",
+     "keine Kontaktdaten auf Startseite/Impressum"
+    ],
+    "stufe": "mittel"
+   },
+   "geprueft_am": "2026-12-07T13:34:53+00:00",
+   "gruende": [
+    "Land unbekannt (keine Länder-Domain, keine Shopdaten, keine USt-ID)",
+    "kein erkennbares TCG-Sortiment auf der Startseite",
+    "keine Shop-Merkmale (Warenkorb/Kasse) – vermutlich News-Seite, Blog oder Magazin"
+   ],
+   "id": "atheneashobby",
+   "impressum_url": null,
+   "land": "?",
+   "land_quelle": "Domain-Endung",
+   "name": "atheneashobby.com",
+   "naruto_erwaehnt": false,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2026-12-07: One Piece Card Game display tienda",
+   "shop_merkmale": false,
+   "sitemaps": [
+    "https://atheneashobby.com/sitemap.xml"
    ],
    "status": "ungeeignet",
    "tcg_bezug": false,
@@ -13370,6 +13416,54 @@
    "vertrauen": "ungeprueft",
    "waehrung": "PLN"
   },
+  "eventbrite": {
+   "basis_url": "https://www.eventbrite.es",
+   "domain": "eventbrite.es",
+   "entdeckung": [
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://www.eventbrite.es/l/gestion-eventos-asientos-reservados/"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://www.eventbrite.es/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-07T13:34:53+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 2,
+    "signale": [
+     "Rechtstexte fehlen: widerruf",
+     "keine Kontaktdaten auf Startseite/Impressum"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-07T13:34:53+00:00",
+   "gruende": [
+    "kein erkennbares TCG-Sortiment auf der Startseite"
+   ],
+   "id": "eventbrite",
+   "impressum_url": null,
+   "land": "ES",
+   "land_quelle": "Kandidatenliste",
+   "name": "eventbrite.es",
+   "naruto_erwaehnt": false,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2026-12-07: \"Naruto Card Game\" preventa Bandai",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://www.eventbrite.es/sitemap.xml"
+   ],
+   "status": "ungeeignet",
+   "tcg_bezug": false,
+   "tcg_hinweise": [],
+   "tdm_vorbehalt": false,
+   "versand_de": "unbekannt",
+   "versand_de_quelle": "",
+   "versand_url": null,
+   "vertrauen": "ungeprueft"
+  },
   "everyeye": {
    "basis_url": "https://www.everyeye.it",
    "domain": "everyeye.it",
@@ -15038,6 +15132,79 @@
    "versand_url": "https://gamedungeon.se/policies/shipping-policy",
    "vertrauen": "vorgeprueft",
    "waehrung": "SEK"
+  },
+  "gamefinity": {
+   "basis_url": "https://gamefinity.net",
+   "domain": "gamefinity.net",
+   "entdeckung": [
+    {
+     "art": "shopsuche",
+     "url": "https://gamefinity.net/?s=naruto"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://gamefinity.net/kill-team-armageddon-vorbestellen-preis-inhalt/"
+    },
+    {
+     "art": "kategorie_neuheiten",
+     "url": "https://gamefinity.net/darktide-sisters-novitiate-release/"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://gamefinity.net/sitemap_index.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-07T13:34:53+00:00",
+   "fake_check": {
+    "domain_alter_tage": 364,
+    "punkte": 2,
+    "signale": [
+     "Domain jünger als 1 Jahr (364 Tage)",
+     "Rechtstexte fehlen: widerruf"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-07T13:34:53+00:00",
+   "gruende": [
+    "Land unbekannt (keine Länder-Domain, keine Shopdaten, keine USt-ID)",
+    "keine Shop-Merkmale (Warenkorb/Kasse) – vermutlich News-Seite, Blog oder Magazin"
+   ],
+   "id": "gamefinity",
+   "impressum": {
+    "beleg": "nt Evil 2 - Collector's Edition Das komplette Diablo-Universum: Der ultimative Guide zu Spielen, Büchern und Adaptionen Net",
+    "rechtsform": null,
+    "register": true,
+    "ust_id": null
+   },
+   "impressum_url": "https://gamefinity.net/impressum/",
+   "land": "?",
+   "land_quelle": "Domain-Endung",
+   "name": "gamefinity.net",
+   "naruto_erwaehnt": false,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2026-12-07: \"Naruto Card Game\" Bandai Display vorbestellbar",
+   "shop_merkmale": false,
+   "sitemaps": [
+    "https://gamefinity.net/sitemap_index.xml"
+   ],
+   "status": "ungeeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "display",
+    "pokemon",
+    "pokémon",
+    "tcg"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "vermutlich",
+   "versand_de_quelle": "https://gamefinity.net/dying-light-brettspiel-versand-dezember-2026/ nennt EU/international",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": false,
+    "nennt_eu": true
+   },
+   "versand_url": "https://gamefinity.net/dying-light-brettspiel-versand-dezember-2026/",
+   "vertrauen": "ungeprueft"
   },
   "gameliner": {
    "basis_url": "https://gameliner.nl",
@@ -25992,6 +26159,75 @@
   },
   "metagames": {
    "basis_url": "https://metagames.ch",
+   "domain": "meta-games.ch",
+   "entdeckung": [
+    {
+     "art": "kategorie_naruto",
+     "url": "https://metagames.ch/kategorie/naruto-card-game"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://metagames.ch/kategorie/one-piece-card-game"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://metagames.ch/kategorie/dragon-ball-super-card-game"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://metagames.ch/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-07T13:34:53+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 4,
+    "signale": [
+     "kein Impressum auffindbar",
+     "Rechtstexte fehlen: widerruf"
+    ],
+    "stufe": "mittel"
+   },
+   "geprueft_am": "2026-12-07T13:34:53+00:00",
+   "gruende": [],
+   "id": "metagames",
+   "impressum_url": null,
+   "land": "CH",
+   "land_quelle": "Kandidatenliste",
+   "name": "meta-games.ch",
+   "naruto_erwaehnt": true,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2026-12-07: One Piece Card Game Display Shop",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://metagames.ch/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "digimon",
+    "display",
+    "dragon ball",
+    "gundam",
+    "lorcana",
+    "naruto",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "sammelkarten",
+    "tcg",
+    "trading card",
+    "yu-gi-oh"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "unbekannt",
+   "versand_de_quelle": "",
+   "versand_url": null,
+   "vertrauen": "ungeprueft",
+   "zoll_hinweis": "Versand aus Nicht-EU-Land: Zoll/Einfuhrumsatzsteuer möglich"
+  },
+  "metagames2": {
+   "basis_url": "https://metagames.ch",
    "domain": "metagames.ch",
    "entdeckung": [
     {
@@ -26023,7 +26259,7 @@
    },
    "geprueft_am": "2026-12-07T12:21:15+00:00",
    "gruende": [],
-   "id": "metagames",
+   "id": "metagames2",
    "impressum_url": null,
    "land": "CH",
    "land_quelle": "Kandidatenliste",
@@ -26542,6 +26778,52 @@
    "shop_merkmale": false,
    "sitemaps": [
     "https://mimesshop.com/sitemap.xml"
+   ],
+   "status": "ungeeignet",
+   "tcg_bezug": false,
+   "tcg_hinweise": [],
+   "tdm_vorbehalt": false,
+   "versand_de": "unbekannt",
+   "versand_de_quelle": "",
+   "versand_url": null,
+   "vertrauen": "ungeprueft"
+  },
+  "mint2play": {
+   "basis_url": "https://mint2play.fr",
+   "domain": "mint2play.fr",
+   "entdeckung": [
+    {
+     "art": "sitemap",
+     "url": "https://mint2play.fr/1_index_sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-07T13:34:53+00:00",
+   "fake_check": {
+    "domain_alter_tage": 303,
+    "punkte": 4,
+    "signale": [
+     "Domain jünger als 1 Jahr (303 Tage)",
+     "Rechtstexte fehlen: agb, widerruf, datenschutz",
+     "keine Kontaktdaten auf Startseite/Impressum"
+    ],
+    "stufe": "mittel"
+   },
+   "geprueft_am": "2026-12-07T13:34:53+00:00",
+   "gruende": [
+    "kein erkennbares TCG-Sortiment auf der Startseite",
+    "keine Shop-Merkmale (Warenkorb/Kasse) – vermutlich News-Seite, Blog oder Magazin"
+   ],
+   "id": "mint2play",
+   "impressum_url": null,
+   "land": "FR",
+   "land_quelle": "Kandidatenliste",
+   "name": "mint2play.fr",
+   "naruto_erwaehnt": false,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2026-12-07: One Piece Card Game display acheter",
+   "shop_merkmale": false,
+   "sitemaps": [
+    "https://mint2play.fr/1_index_sitemap.xml"
    ],
    "status": "ungeeignet",
    "tcg_bezug": false,
@@ -27802,6 +28084,85 @@
    "versand_de": "unbekannt",
    "versand_de_quelle": "",
    "versand_url": null,
+   "vertrauen": "ungeprueft"
+  },
+  "mysticambre": {
+   "basis_url": "https://www.mystic-ambre.fr",
+   "domain": "mystic-ambre.fr",
+   "entdeckung": [
+    {
+     "art": "shopsuche",
+     "url": "https://www.mystic-ambre.fr/search/site/?q=naruto"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://www.mystic-ambre.fr/boutique/pre-commande/"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://www.mystic-ambre.fr/boutique/pre-commande/magic-pre-co/"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://www.mystic-ambre.fr/boutique/pre-commande/one-piece-pre-co/"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://www.mystic-ambre.fr/boutique/pre-commande/gundam/"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://www.mystic-ambre.fr/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-07T13:34:53+00:00",
+   "fake_check": {
+    "domain_alter_tage": 1974,
+    "punkte": 1,
+    "signale": [
+     "keine Kontaktdaten auf Startseite/Impressum"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-07T13:34:53+00:00",
+   "gruende": [],
+   "id": "mysticambre",
+   "impressum_url": null,
+   "land": "FR",
+   "land_quelle": "Kandidatenliste",
+   "name": "mystic-ambre.fr",
+   "naruto_erwaehnt": false,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2026-12-07: One Piece Card Game display précommande",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://www.mystic-ambre.fr/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "digimon",
+    "display",
+    "dragon ball",
+    "gundam",
+    "lorcana",
+    "magic: the gathering",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "tcg",
+    "yu-gi-oh"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "unbekannt",
+   "versand_de_quelle": "",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": false,
+    "nennt_eu": false
+   },
+   "versand_url": "https://www.mystic-ambre.fr/about/cgv/",
    "vertrauen": "ungeprueft"
   },
   "mystictcg": {
@@ -49761,21 +50122,21 @@
  },
  "version": 1,
  "zusammenfassung": {
-  "geeignet": 370,
-  "kandidaten": 771,
+  "geeignet": 372,
+  "kandidaten": 777,
   "land": {
-   "?": 149,
+   "?": 151,
    "AT": 32,
    "BE": 27,
    "CA": 6,
-   "CH": 35,
+   "CH": 36,
    "CN": 1,
    "DE": 141,
    "DK": 1,
-   "ES": 46,
+   "ES": 47,
    "EU": 11,
    "FI": 1,
-   "FR": 72,
+   "FR": 74,
    "GR": 2,
    "HR": 2,
    "HU": 1,
@@ -49792,8 +50153,8 @@
    "UK": 12,
    "US": 23
   },
-  "mit_entdeckungsweg": 370,
-  "naruto_erwaehnt": 223,
+  "mit_entdeckungsweg": 372,
+  "naruto_erwaehnt": 224,
   "plattform": {
    "?": 130,
    "ecwid": 2,
@@ -49807,25 +50168,25 @@
    "prestashop": 5,
    "shopify": 253,
    "shopware": 8,
-   "unbekannt": 248,
+   "unbekannt": 254,
    "wix": 9,
    "woocommerce": 76
   },
   "status": {
    "blockiert": 117,
-   "geeignet": 370,
+   "geeignet": 372,
    "nicht_erreichbar": 13,
-   "ungeeignet": 271
+   "ungeeignet": 275
   },
   "versand_de": {
    "?": 130,
    "ja": 250,
    "nein": 54,
-   "unbekannt": 288,
-   "vermutlich": 49
+   "unbekannt": 293,
+   "vermutlich": 50
   },
   "vertrauen": {
-   "ungeprueft": 633,
+   "ungeprueft": 639,
    "vorgeprueft": 138
   }
  }
