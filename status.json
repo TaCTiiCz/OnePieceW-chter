@@ -1,121 +1,121 @@
 {
- "updated": "2026-12-08T23:45:57+00:00",
+ "updated": "2026-12-09T19:29:08+00:00",
  "quelle": "github",
  "state": "alert",
  "current": null,
- "last_run": "2026-12-08T23:45:18+00:00",
- "run_seconds": 38.7,
+ "last_run": "2026-12-09T19:28:34+00:00",
+ "run_seconds": 33.7,
  "sites": [
   {
    "id": "produkt",
    "name": "Produkte",
    "agent": "naruto",
-   "status": "ok",
+   "status": "restock",
    "im_lauf": true,
-   "last_checked": "2026-12-08T23:45:42+00:00",
-   "detail": "49 Aufgaben"
+   "last_checked": "2026-12-09T19:28:55+00:00",
+   "detail": "Vorbestellbar: Naruto Card Game Beginners Deck [ST-02] (Pre-order) English / Display (6 d…"
   },
   {
    "id": "entdeckung",
    "name": "Entdeckung",
    "agent": "naruto",
    "status": "ok",
-   "im_lauf": true,
-   "last_checked": "2026-12-08T23:45:52+00:00",
-   "detail": "2233 Aufgaben, 111 mit Fehlern"
+   "im_lauf": false,
+   "last_checked": "2026-12-09T19:28:17+00:00",
+   "detail": "2245 Aufgaben, 120 mit Fehlern"
   },
   {
    "id": "op_restock",
    "name": "Restock",
    "agent": "onepiece",
-   "status": "ok",
-   "im_lauf": true,
-   "last_checked": "2026-12-08T23:45:57+00:00",
-   "detail": "1 Aufgaben"
+   "status": "restock",
+   "im_lauf": false,
+   "last_checked": "2026-12-09T19:27:22+00:00",
+   "detail": "Neu gelistet und lieferbar: OP17 Booster Display (EN, 24 Packs) bei AdventureCardz 💸 Über…"
   },
   {
    "id": "op_vorbestellung",
    "name": "Vorbestellung",
    "agent": "onepiece",
    "status": "ok",
-   "im_lauf": true,
-   "last_checked": "2026-12-08T23:45:57+00:00",
+   "im_lauf": false,
+   "last_checked": "2026-12-09T19:27:22+00:00",
    "detail": "1 Aufgaben"
   }
  ],
  "events": [
   {
-   "time": "2026-12-08T23:45:39+00:00",
+   "time": "2026-12-09T19:28:55+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache EN; Produktart unklar (DOUBLE_PACK)): Naruto Card Game Double Pa…"
+  },
+  {
+   "time": "2026-12-09T19:28:49+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache EN; Produktart unklar (DOUBLE_PACK)): Naruto Card Game Double Pa…"
+  },
+  {
+   "time": "2026-12-09T19:28:43+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart STARTER_DECK): Naruto Card Game Beginners …"
+  },
+  {
+   "time": "2026-12-09T19:28:43+00:00",
    "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
   },
   {
-   "time": "2026-12-08T23:45:27+00:00",
+   "time": "2026-12-09T19:28:38+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart STARTER_DECK): Naruto Card Game: Sasuke Uc…"
+  },
+  {
+   "time": "2026-12-09T19:28:06+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart STARTER_DECK): Naruto Card Game: Naruto Uz…"
+  },
+  {
+   "time": "2026-12-09T19:28:00+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (DOUBLE_PACK)): Naruto Card Game: D…"
+  },
+  {
+   "time": "2026-12-09T19:28:00+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart STARTER_DECK): Naruto Card Game Beginners …"
+  },
+  {
+   "time": "2026-12-09T19:27:54+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart BOOSTER_PACK): Naruto Card Game: Naruto Uz…"
+  },
+  {
+   "time": "2026-12-09T19:27:54+00:00",
    "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
   },
   {
-   "time": "2026-12-08T23:44:42+00:00",
-   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon TCG: 30th Celebration Boost…"
+   "time": "2026-12-09T19:27:49+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache EN; Produktart unklar (DOUBLE_PACK)): Naruto Card Game DP-01 Dou…"
   },
   {
-   "time": "2026-12-08T23:44:42+00:00",
-   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon TCG: 30th Celebration Binde…"
-  },
-  {
-   "time": "2026-12-08T23:43:35+00:00",
-   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
-  },
-  {
-   "time": "2026-12-08T23:43:04+00:00",
-   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
-  },
-  {
-   "time": "2026-12-08T23:42:40+00:00",
-   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon TCG - Pokemon 30th Celebrat…"
-  },
-  {
-   "time": "2026-12-08T23:42:40+00:00",
-   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon TCG: 30th Celebration Pokém…"
-  },
-  {
-   "time": "2026-12-08T23:42:40+00:00",
-   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon TCG: 30th Celebration Pokém…"
-  },
-  {
-   "time": "2026-12-08T23:42:40+00:00",
-   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon TCG: 30th Celebration Figur…"
-  },
-  {
-   "time": "2026-12-08T23:42:40+00:00",
-   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon TCG: 30th Celebration Elite…"
-  },
-  {
-   "time": "2026-12-08T23:42:40+00:00",
-   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon TCG: 30th Celebration Figur…"
+   "time": "2026-12-09T19:27:48+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart DISPLAY): Naruto Card Game: Naruto Uzumaki…"
   }
  ],
  "naruto": {
-  "bestellbar": 2,
+  "bestellbar": 14,
   "guenstigste": {
-   "titel": "Naruto Card Game Booster Box (Pre-order)",
-   "shop": "Universe TCG",
-   "preis_cent": 35000,
+   "titel": "Naruto Card Game ST-01 Starter Deck Naruto Uzumaki EN",
+   "shop": "onytcg.it",
+   "preis_cent": 1990,
    "status": "PREORDER",
-   "url": "https://www.universetcg.com/es/products/naruto-card-game-booster-box-pre-order-english"
+   "url": "https://onytcg.it/en/prodotto/naruto-card-game-st-01-starter-deck-naruto-uzumaki-eng"
   }
  },
  "pokemon": {
-  "status": "catch",
-  "detail": "Neue passende Produktseite (über Sitemap gefunden – Seite evtl. schon länger online): Pok…",
-  "last_checked": "2026-12-08T23:45:15+00:00",
-  "aufgaben": 4726,
+  "status": "error",
+  "detail": "1192 von 4751 Aufgaben mit Fehlern",
+  "last_checked": "2026-12-09T19:27:28+00:00",
+  "aufgaben": 4751,
   "bestellbar": 101,
-  "fang": "Neue passende Produktseite (über Sitemap gefunden – Seite evtl. schon länger online): Pokemon - 30th Anniversary - Ultr…",
+  "fang": null,
   "test": false
  },
  "stats": {
-  "haendler": 366,
-  "aufgaben": 2283,
-  "aufgaben_mit_fehlern": 111,
+  "haendler": 368,
+  "aufgaben": 2333,
+  "aufgaben_mit_fehlern": 126,
   "push_problem": false
  }
 }
