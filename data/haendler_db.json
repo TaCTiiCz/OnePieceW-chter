@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-09T16:51:06+00:00",
+ "aktualisiert": "2026-12-10T18:20:53+00:00",
  "haendler": {
   "1001hobbies": {
    "basis_url": "https://www.1001hobbies.es",
@@ -1315,6 +1315,86 @@
    "versand_url": "https://animeholder.com/policies/shipping-policy",
    "vertrauen": "ungeprueft",
    "waehrung": "USD"
+  },
+  "animemarket": {
+   "basis_url": "https://anime-market.com",
+   "domain": "anime-market.com",
+   "entdeckung": [
+    {
+     "art": "woo_api",
+     "url": "https://anime-market.com/wp-json/wc/store/v1/products?search=naruto&per_page=50"
+    },
+    {
+     "art": "woo_neueste",
+     "url": "https://anime-market.com/wp-json/wc/store/v1/products?orderby=date&order=desc&per_page=50"
+    },
+    {
+     "art": "shopsuche",
+     "url": "https://anime-market.com/?post_type=product&s=naruto"
+    },
+    {
+     "art": "kategorie_naruto",
+     "url": "https://anime-market.com/categoria-prodotto/actionfigure/naruto/"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://anime-market.com/tag-prodotto/preordine/"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://anime-market.com/shop/sanrio-3d-coin-bank-kuromi-preorder/"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://anime-market.com/categoria-prodotto/actionfigure/onepiece/"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://anime-market.com/shop/the-journey-of-elaina-one-piece-dress-trio-try-it-figure-preorder/"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://anime-market.com/sitemap_index.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-10T18:20:26+00:00",
+   "fake_check": {
+    "domain_alter_tage": 2550,
+    "punkte": 2,
+    "signale": [
+     "Rechtstexte fehlen: agb, widerruf, datenschutz"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-10T18:20:26+00:00",
+   "gruende": [
+    "Land unbekannt (keine Länder-Domain, keine Shopdaten, keine USt-ID)"
+   ],
+   "id": "animemarket",
+   "impressum_url": null,
+   "land": "?",
+   "land_quelle": "Domain-Endung",
+   "name": "anime-market.com",
+   "naruto_erwaehnt": true,
+   "plattform": "woocommerce",
+   "quelle": "Brave-Suche 2026-12-10: Naruto Card Game Bandai preordine",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://anime-market.com/sitemap_index.xml"
+   ],
+   "status": "ungeeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "naruto",
+    "one piece",
+    "pokemon",
+    "tcg"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "unbekannt",
+   "versand_de_quelle": "",
+   "versand_url": null,
+   "vertrauen": "ungeprueft"
   },
   "animenewsnetwork": {
    "basis_url": "https://www.animenewsnetwork.com",
@@ -10089,6 +10169,99 @@
     "nennt_eu": false
    },
    "versand_url": "https://www.comicscollection.it/faq/",
+   "vertrauen": "ungeprueft"
+  },
+  "comicsfigurestore": {
+   "basis_url": "https://www.comicsfigurestore.it",
+   "domain": "comicsfigurestore.it",
+   "entdeckung": [
+    {
+     "art": "woo_api",
+     "url": "https://www.comicsfigurestore.it/wp-json/wc/store/v1/products?search=naruto&per_page=50"
+    },
+    {
+     "art": "woo_neueste",
+     "url": "https://www.comicsfigurestore.it/wp-json/wc/store/v1/products?orderby=date&order=desc&per_page=50"
+    },
+    {
+     "art": "shopsuche",
+     "url": "https://www.comicsfigurestore.it/?s=naruto"
+    },
+    {
+     "art": "kategorie_naruto",
+     "url": "https://www.comicsfigurestore.it/categoria-prodotto/tgc-carte-collezionabili/anime-tcg/naruto-tcg/"
+    },
+    {
+     "art": "kategorie_naruto",
+     "url": "https://www.comicsfigurestore.it/prodotto/naruto-look-up-pvc-figures-2-pack-kakashi-hatake-iruka-umino-with-exclusive-cushion-11-cm/"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://www.comicsfigurestore.it/prodotto/absolute-batman-comic-masterpiece-series-action-figure-1-6-bane-47-cm/"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://www.comicsfigurestore.it/prodotto/star-wars-the-clone-wars-television-masterpiece-series-action-figure-1-6-asajj-ventress-30-cm/"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://www.comicsfigurestore.it/tag-prodotto/bandai-tamashii-nations/"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://www.comicsfigurestore.it/tag-prodotto/bandai-red/"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://www.comicsfigurestore.it/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-10T18:20:26+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 0,
+    "signale": [],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-10T18:20:26+00:00",
+   "gruende": [],
+   "id": "comicsfigurestore",
+   "impressum_url": null,
+   "land": "IT",
+   "land_quelle": "Kandidatenliste",
+   "name": "comicsfigurestore.it",
+   "naruto_erwaehnt": true,
+   "plattform": "woocommerce",
+   "quelle": "Brave-Suche 2026-12-10: Naruto Card Game Bandai acquista",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://www.comicsfigurestore.it/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "display",
+    "dragon ball",
+    "gundam",
+    "lorcana",
+    "naruto",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "tcg",
+    "trading card",
+    "yu-gi-oh"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "unbekannt",
+   "versand_de_quelle": "",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": false,
+    "nennt_eu": false
+   },
+   "versand_url": "https://www.comicsfigurestore.it/spedizioni/",
    "vertrauen": "ungeprueft"
   },
   "coolcard": {
@@ -23481,6 +23654,82 @@
    "vertrauen": "vorgeprueft",
    "waehrung": "EUR"
   },
+  "lootboxjeux": {
+   "basis_url": "https://lootboxjeux.fr",
+   "domain": "lootboxjeux.fr",
+   "entdeckung": [
+    {
+     "art": "shopify_neueste",
+     "url": "https://lootboxjeux.fr/products.json?limit=100"
+    },
+    {
+     "art": "shopify_katalog",
+     "url": "https://lootboxjeux.fr/products.json?limit=250"
+    },
+    {
+     "art": "kategorie_naruto",
+     "url": "https://lootboxjeux.fr/collections/naruto-mythos-tcg"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://lootboxjeux.fr/collections/one-piece-card-game"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://lootboxjeux.fr/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-10T18:20:26+00:00",
+   "fake_check": {
+    "domain_alter_tage": 923,
+    "punkte": 0,
+    "signale": [],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-10T18:20:26+00:00",
+   "gruende": [],
+   "id": "lootboxjeux",
+   "impressum": {
+    "beleg": "tal social de 15 000 €\\u003c\\/p\\u003e\\n\\u003cp\\u003eNuméro d'immatriculation au RCS de Nîmes : \\u003cmeta charset=\\\"utf-8\\\"",
+    "rechtsform": "SAS",
+    "register": true,
+    "ust_id": null
+   },
+   "impressum_url": "https://lootboxjeux.fr/policies/legal-notice",
+   "land": "FR",
+   "land_quelle": "Kandidatenliste",
+   "name": "lootboxjeux.fr",
+   "naruto_erwaehnt": true,
+   "plattform": "shopify",
+   "quelle": "Brave-Suche 2026-12-10: One Piece OP13 display buy Europe",
+   "shop_land_meta": "FR",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://lootboxjeux.fr/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "display",
+    "lorcana",
+    "naruto",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "tcg"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "ja",
+   "versand_de_quelle": "https://lootboxjeux.fr/meta.json (ships_to_countries)",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": true,
+    "nennt_eu": true
+   },
+   "versand_url": "https://lootboxjeux.fr/policies/shipping-policy",
+   "vertrauen": "vorgeprueft",
+   "waehrung": "EUR"
+  },
   "lootfactory": {
    "domain": "loot-factory.com",
    "entdeckung": [],
@@ -29289,6 +29538,63 @@
    "status": "blockiert",
    "vertrauen": "ungeprueft"
   },
+  "neverland": {
+   "basis_url": "https://neverland.be",
+   "domain": "neverland.be",
+   "entdeckung": [
+    {
+     "art": "shopsuche",
+     "url": "https://neverland.be/search?q=naruto"
+    },
+    {
+     "art": "kategorie_neuheiten",
+     "url": "https://neverland.be/nieuws"
+    },
+    {
+     "art": "kategorie_neuheiten",
+     "url": "https://neverland.be/nieuws/vacature-personal-assistant-copywriter-flexijob"
+    },
+    {
+     "art": "sitemap",
+     "url": "/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-10T18:20:26+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 1,
+    "signale": [
+     "Rechtstexte fehlen: widerruf"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-10T18:20:26+00:00",
+   "gruende": [
+    "kein erkennbares TCG-Sortiment auf der Startseite"
+   ],
+   "id": "neverland",
+   "impressum_url": null,
+   "land": "BE",
+   "land_quelle": "Kandidatenliste",
+   "name": "neverland.be",
+   "naruto_erwaehnt": false,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2026-12-10: One Piece Card Game display voorbestellen",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "/sitemap.xml"
+   ],
+   "status": "ungeeignet",
+   "tcg_bezug": false,
+   "tcg_hinweise": [
+    "pokemon"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "unbekannt",
+   "versand_de_quelle": "",
+   "versand_url": null,
+   "vertrauen": "ungeprueft"
+  },
   "nimasvault": {
    "basis_url": "https://www.nimasvault.com",
    "domain": "nimasvault.com",
@@ -34146,6 +34452,69 @@
    "versand_url": "https://poke-power.eu/policies/shipping-policy",
    "vertrauen": "ungeprueft",
    "waehrung": "EUR"
+  },
+  "pokeratz": {
+   "basis_url": "https://www.pokeratz.be",
+   "domain": "pokeratz.be",
+   "entdeckung": [
+    {
+     "art": "shopsuche",
+     "url": "https://www.pokeratz.be/search?q=naruto"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://www.pokeratz.be/onepiece"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://www.pokeratz.be/product-page/copie-de-one-piece-card-game-eb-03-one-piece-heroines-edition"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://www.pokeratz.be/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-10T18:20:26+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 0,
+    "signale": [],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-10T18:20:26+00:00",
+   "gruende": [],
+   "id": "pokeratz",
+   "impressum_url": null,
+   "land": "BE",
+   "land_quelle": "Kandidatenliste",
+   "name": "pokeratz.be",
+   "naruto_erwaehnt": false,
+   "plattform": "wix",
+   "quelle": "Brave-Suche 2026-12-10: One Piece Card Game display voorbestellen",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://www.pokeratz.be/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "display",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "tcg"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "unbekannt",
+   "versand_de_quelle": "",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": false,
+    "nennt_eu": false
+   },
+   "versand_url": "https://www.pokeratz.be/shipping-policy",
+   "vertrauen": "ungeprueft"
   },
   "pokesammelshop": {
    "basis_url": "https://expireddomains.com",
@@ -43317,6 +43686,22 @@
    "vertrauen": "vorgeprueft",
    "waehrung": "EUR"
   },
+  "tcgkingdom": {
+   "domain": "tcgkingdom.nl",
+   "entdeckung": [],
+   "erstmals_geprueft": "2026-12-10T18:20:26+00:00",
+   "geprueft_am": "2026-12-10T18:20:26+00:00",
+   "gruende": [
+    "robots.txt mit HTTP 403 verweigert"
+   ],
+   "http_status": null,
+   "id": "tcgkingdom",
+   "land": "NL",
+   "name": "tcgkingdom.nl",
+   "quelle": "Brave-Suche 2026-12-10: Naruto Card Game Bandai voorbestellen",
+   "status": "blockiert",
+   "vertrauen": "ungeprueft"
+  },
   "tcgkiosk": {
    "basis_url": "https://tcg-kiosk.be",
    "domain": "tcg-kiosk.be",
@@ -50506,12 +50891,12 @@
  },
  "version": 1,
  "zusammenfassung": {
-  "geeignet": 375,
-  "kandidaten": 783,
+  "geeignet": 378,
+  "kandidaten": 789,
   "land": {
-   "?": 151,
+   "?": 152,
    "AT": 32,
-   "BE": 29,
+   "BE": 31,
    "CA": 6,
    "CH": 36,
    "CN": 1,
@@ -50520,14 +50905,14 @@
    "ES": 47,
    "EU": 11,
    "FI": 1,
-   "FR": 75,
+   "FR": 76,
    "GR": 2,
    "HR": 2,
    "HU": 1,
    "IE": 2,
-   "IT": 63,
+   "IT": 64,
    "JP": 5,
-   "NL": 62,
+   "NL": 63,
    "NO": 1,
    "PL": 48,
    "PT": 1,
@@ -50537,10 +50922,10 @@
    "UK": 12,
    "US": 23
   },
-  "mit_entdeckungsweg": 375,
-  "naruto_erwaehnt": 225,
+  "mit_entdeckungsweg": 378,
+  "naruto_erwaehnt": 228,
   "plattform": {
-   "?": 130,
+   "?": 131,
    "ecwid": 2,
    "gambio": 2,
    "jtl": 8,
@@ -50550,28 +50935,28 @@
    "oxid": 4,
    "plentymarkets": 1,
    "prestashop": 5,
-   "shopify": 255,
+   "shopify": 256,
    "shopware": 8,
-   "unbekannt": 258,
-   "wix": 9,
-   "woocommerce": 76
+   "unbekannt": 259,
+   "wix": 10,
+   "woocommerce": 78
   },
   "status": {
-   "blockiert": 117,
-   "geeignet": 375,
+   "blockiert": 118,
+   "geeignet": 378,
    "nicht_erreichbar": 13,
-   "ungeeignet": 278
+   "ungeeignet": 280
   },
   "versand_de": {
-   "?": 130,
-   "ja": 252,
+   "?": 131,
+   "ja": 253,
    "nein": 54,
-   "unbekannt": 297,
+   "unbekannt": 301,
    "vermutlich": 50
   },
   "vertrauen": {
-   "ungeprueft": 645,
-   "vorgeprueft": 138
+   "ungeprueft": 650,
+   "vorgeprueft": 139
   }
  }
 }
