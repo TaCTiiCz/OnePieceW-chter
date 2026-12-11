@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-10T18:20:53+00:00",
+ "aktualisiert": "2026-12-11T19:40:46+00:00",
  "haendler": {
   "1001hobbies": {
    "basis_url": "https://www.1001hobbies.es",
@@ -3639,6 +3639,71 @@
    "versand_url": "https://blueyesccg.it/policies/shipping-policy",
    "vertrauen": "ungeprueft",
    "waehrung": "EUR"
+  },
+  "boosterfynd": {
+   "basis_url": "https://boosterfynd.se",
+   "domain": "boosterfynd.se",
+   "entdeckung": [
+    {
+     "art": "shopsuche",
+     "url": "https://boosterfynd.se/sok?q=naruto"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://boosterfynd.se/spel/one-piece"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://boosterfynd.se/produkt/one-piece-saikyo-jump-promo-standard-pack-japanese-international-1"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://boosterfynd.se/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-11T19:40:34+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 2,
+    "signale": [
+     "Rechtstexte fehlen: widerruf",
+     "keine Kontaktdaten auf Startseite/Impressum"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-11T19:40:34+00:00",
+   "gruende": [
+    "keine Shop-Merkmale (Warenkorb/Kasse) – vermutlich News-Seite, Blog oder Magazin"
+   ],
+   "id": "boosterfynd",
+   "impressum_url": null,
+   "land": "SE",
+   "land_quelle": "Kandidatenliste",
+   "name": "boosterfynd.se",
+   "naruto_erwaehnt": false,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2026-12-11: One Piece Card Game display förbeställ",
+   "shop_merkmale": false,
+   "sitemaps": [
+    "https://boosterfynd.se/sitemap.xml"
+   ],
+   "status": "ungeeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "display",
+    "lorcana",
+    "magic: the gathering",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "tcg"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "unbekannt",
+   "versand_de_quelle": "",
+   "versand_url": null,
+   "vertrauen": "ungeprueft"
   },
   "boostrclub": {
    "basis_url": "https://boostrclub.com",
@@ -29595,6 +29660,108 @@
    "versand_url": null,
    "vertrauen": "ungeprueft"
   },
+  "nextcards": {
+   "basis_url": "https://nextcards.de",
+   "domain": "nextcards.de",
+   "entdeckung": [
+    {
+     "art": "shopify_neueste",
+     "url": "https://nextcards.de/products.json?limit=100"
+    },
+    {
+     "art": "shopify_katalog",
+     "url": "https://nextcards.de/products.json?limit=250"
+    },
+    {
+     "art": "kategorie_naruto",
+     "url": "https://nextcards.de/collections/naruto-mythos"
+    },
+    {
+     "art": "kategorie_naruto",
+     "url": "https://nextcards.de/collections/naruto-mythos/Zubeh%C3%B6r"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://nextcards.de/collections/vorbestellungen"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://nextcards.de/pages/richtlinien-zu-vorbestellungen"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://nextcards.de/collections/one-piece-card-game"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://nextcards.de/collections/dragon-ball-fusion-world"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://nextcards.de/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-11T19:40:34+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 0,
+    "signale": [
+     "Bewertungs-/Gütesiegel-Hinweis (positiv, nicht überprüft)"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-11T19:40:34+00:00",
+   "gruende": [],
+   "id": "nextcards",
+   "impressum": {
+    "beleg": "k Lapp\\u003cbr \\/\\u003e\\n\\u003cbr \\/\\u003e\\nUmsatzsteuer-Identifikationsnummer: DE453498768\\u003cbr \\/\\u003e\\n\\u003cbr \\/\\u003e\\nWi",
+    "rechtsform": "GmbH",
+    "register": true,
+    "ust_id": "DE453498768"
+   },
+   "impressum_url": "https://nextcards.de/policies/legal-notice",
+   "land": "DE",
+   "land_quelle": "Kandidatenliste",
+   "name": "nextcards.de",
+   "naruto_erwaehnt": true,
+   "plattform": "shopify",
+   "quelle": "Brave-Suche 2026-12-11: Gundam Card Game Booster Display kaufen",
+   "shop_land_meta": "DE",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://nextcards.de/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "digimon",
+    "display",
+    "dragon ball",
+    "gundam",
+    "lorcana",
+    "magic: the gathering",
+    "naruto",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "sammelkarten",
+    "tcg",
+    "trading card",
+    "yu-gi-oh"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "ja",
+   "versand_de_quelle": "https://nextcards.de/meta.json (ships_to_countries)",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": false,
+    "nennt_eu": true
+   },
+   "versand_url": "https://nextcards.de/policies/shipping-policy",
+   "vertrauen": "vorgeprueft",
+   "waehrung": "EUR"
+  },
   "nimasvault": {
    "basis_url": "https://www.nimasvault.com",
    "domain": "nimasvault.com",
@@ -35193,6 +35360,71 @@
    "versand_de": "unbekannt",
    "versand_de_quelle": "",
    "versand_url": null,
+   "vertrauen": "ungeprueft"
+  },
+  "potomacdist": {
+   "basis_url": "http://www.potomacdist.com",
+   "domain": "potomacdist.com",
+   "entdeckung": [
+    {
+     "art": "kategorie_bandai",
+     "url": "https://www.potomacdist.com/dragon-ball-super-tcg-booster-boxes/"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://www.potomacdist.com/digimon-card-game-booster-starter-boxes/"
+    },
+    {
+     "art": "sitemap",
+     "url": "http://www.potomacdist.com/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-11T19:40:34+00:00",
+   "fake_check": {
+    "domain_alter_tage": 10208,
+    "punkte": 0,
+    "signale": [],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-11T19:40:34+00:00",
+   "gruende": [
+    "Land unbekannt (keine Länder-Domain, keine Shopdaten, keine USt-ID)"
+   ],
+   "id": "potomacdist",
+   "impressum_url": null,
+   "land": "?",
+   "land_quelle": "Domain-Endung",
+   "name": "potomacdist.com",
+   "naruto_erwaehnt": false,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2026-12-11: Naruto Card Game Bandai booster box restock",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "http://www.potomacdist.com/sitemap.xml"
+   ],
+   "status": "ungeeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "digimon",
+    "dragon ball",
+    "one piece",
+    "pokemon",
+    "tcg",
+    "trading card",
+    "union arena",
+    "yu-gi-oh",
+    "yugioh"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "vermutlich",
+   "versand_de_quelle": "https://www.potomacdist.com/intlship.asp nennt Deutschland",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": true,
+    "nennt_eu": true
+   },
+   "versand_url": "https://www.potomacdist.com/intlship.asp",
    "vertrauen": "ungeprueft"
   },
   "preciosjuegosdemesa": {
@@ -50891,16 +51123,16 @@
  },
  "version": 1,
  "zusammenfassung": {
-  "geeignet": 378,
-  "kandidaten": 789,
+  "geeignet": 379,
+  "kandidaten": 792,
   "land": {
-   "?": 152,
+   "?": 153,
    "AT": 32,
    "BE": 31,
    "CA": 6,
    "CH": 36,
    "CN": 1,
-   "DE": 141,
+   "DE": 142,
    "DK": 1,
    "ES": 47,
    "EU": 11,
@@ -50916,14 +51148,14 @@
    "NO": 1,
    "PL": 48,
    "PT": 1,
-   "SE": 27,
+   "SE": 28,
    "SI": 2,
    "TW": 1,
    "UK": 12,
    "US": 23
   },
-  "mit_entdeckungsweg": 378,
-  "naruto_erwaehnt": 228,
+  "mit_entdeckungsweg": 379,
+  "naruto_erwaehnt": 229,
   "plattform": {
    "?": 131,
    "ecwid": 2,
@@ -50935,28 +51167,28 @@
    "oxid": 4,
    "plentymarkets": 1,
    "prestashop": 5,
-   "shopify": 256,
+   "shopify": 257,
    "shopware": 8,
-   "unbekannt": 259,
+   "unbekannt": 261,
    "wix": 10,
    "woocommerce": 78
   },
   "status": {
    "blockiert": 118,
-   "geeignet": 378,
+   "geeignet": 379,
    "nicht_erreichbar": 13,
-   "ungeeignet": 280
+   "ungeeignet": 282
   },
   "versand_de": {
    "?": 131,
-   "ja": 253,
+   "ja": 254,
    "nein": 54,
-   "unbekannt": 301,
-   "vermutlich": 50
+   "unbekannt": 302,
+   "vermutlich": 51
   },
   "vertrauen": {
-   "ungeprueft": 650,
-   "vorgeprueft": 139
+   "ungeprueft": 652,
+   "vorgeprueft": 140
   }
  }
 }
