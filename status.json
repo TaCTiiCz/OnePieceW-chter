@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-11T22:27:59+00:00",
+ "updated": "2026-12-12T14:53:48+00:00",
  "quelle": "github",
- "state": "checking",
+ "state": "alert",
  "current": null,
- "last_run": "2026-12-11T22:27:06+00:00",
- "run_seconds": 52.6,
+ "last_run": "2026-12-12T14:53:20+00:00",
+ "run_seconds": 27.3,
  "sites": [
   {
    "id": "produkt",
    "name": "Produkte",
    "agent": "naruto",
-   "status": "ok",
+   "status": "error",
    "im_lauf": true,
-   "last_checked": "2026-12-11T22:27:49+00:00",
-   "detail": "129 Aufgaben, 31 mit Fehlern"
+   "last_checked": "2026-12-12T14:53:31+00:00",
+   "detail": "35 von 132 Aufgaben mit Fehlern"
   },
   {
    "id": "entdeckung",
@@ -21,16 +21,16 @@
    "agent": "naruto",
    "status": "ok",
    "im_lauf": true,
-   "last_checked": "2026-12-11T22:27:30+00:00",
-   "detail": "2273 Aufgaben, 148 mit Fehlern"
+   "last_checked": "2026-12-12T14:53:26+00:00",
+   "detail": "2273 Aufgaben, 171 mit Fehlern"
   },
   {
    "id": "op_restock",
    "name": "Restock",
    "agent": "onepiece",
    "status": "ok",
-   "im_lauf": true,
-   "last_checked": "2026-12-11T22:27:58+00:00",
+   "im_lauf": false,
+   "last_checked": "2026-12-12T14:51:01+00:00",
    "detail": "1 Aufgaben"
   },
   {
@@ -38,63 +38,63 @@
    "name": "Vorbestellung",
    "agent": "onepiece",
    "status": "ok",
-   "im_lauf": true,
-   "last_checked": "2026-12-11T22:27:58+00:00",
+   "im_lauf": false,
+   "last_checked": "2026-12-12T14:51:01+00:00",
    "detail": "1 Aufgaben"
   }
  ],
  "events": [
   {
-   "time": "2026-12-11T22:27:58+00:00",
+   "time": "2026-12-12T14:53:48+00:00",
    "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache EN; Produktart unklar (DOUBLE_PACK)): Naruto Card Game Double Pa…"
   },
   {
-   "time": "2026-12-11T22:27:55+00:00",
+   "time": "2026-12-12T14:53:42+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache EN; Produktart unklar (DOUBLE_PACK)): Naruto Card Game Double Pa…"
+  },
+  {
+   "time": "2026-12-12T14:53:37+00:00",
    "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (DOUBLE_PACK)): Naruto Card Game - …"
   },
   {
-   "time": "2026-12-11T22:27:52+00:00",
-   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache EN; Produktart unklar (DOUBLE_PACK)): Naruto Card Game Double Pa…"
-  },
-  {
-   "time": "2026-12-11T22:27:49+00:00",
+   "time": "2026-12-12T14:53:33+00:00",
    "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart STARTER_DECK): Naruto Card Game - Sasuke U…"
   },
   {
-   "time": "2026-12-11T22:27:43+00:00",
-   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart STARTER_DECK): Naruto Card Game - Naruto U…"
-  },
-  {
-   "time": "2026-12-11T22:27:39+00:00",
+   "time": "2026-12-12T14:53:33+00:00",
    "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
   },
   {
-   "time": "2026-12-11T22:27:37+00:00",
-   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart STARTER_DECK): Naruto Card Game - Gaara (S…"
+   "time": "2026-12-12T14:53:30+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart STARTER_DECK): Naruto Card Game - Beginner…"
   },
   {
-   "time": "2026-12-11T22:27:37+00:00",
+   "time": "2026-12-12T14:53:28+00:00",
    "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache EN; Produktart unklar (DOUBLE_PACK)): Naruto Card Game DP-01 Dou…"
   },
   {
-   "time": "2026-12-11T22:27:34+00:00",
+   "time": "2026-12-12T14:53:27+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart STARTER_DECK): Naruto Card Game - Naruto U…"
+  },
+  {
+   "time": "2026-12-12T14:53:24+00:00",
    "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart STARTER_DECK): Naruto Card Game - Beginner…"
   },
   {
-   "time": "2026-12-11T22:27:28+00:00",
-   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart STARTER_DECK): Naruto Card Game - Beginner…"
-  },
-  {
-   "time": "2026-12-11T22:27:27+00:00",
+   "time": "2026-12-12T14:53:10+00:00",
    "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
   },
   {
-   "time": "2026-12-11T22:27:25+00:00",
-   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart DISPLAY): Naruto Card Game - ENTER: Naruto…"
+   "time": "2026-12-12T14:53:07+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart STARTER_DECK): Naruto Card Game - Beginner…"
+  },
+  {
+   "time": "2026-12-12T14:53:01+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart DISPLAY): Naruto Card Game - Naruto Uzumak…"
   }
  ],
  "naruto": {
-  "bestellbar": 20,
+  "bestellbar": 19,
   "guenstigste": {
    "titel": "Naruto Card Game ST-01 Starter Deck Naruto Uzumaki EN",
    "shop": "onytcg.it",
@@ -104,18 +104,18 @@
   }
  },
  "pokemon": {
-  "status": "error",
-  "detail": "1222 von 4795 Aufgaben mit Fehlern",
-  "last_checked": "2026-12-11T22:26:59+00:00",
-  "aufgaben": 4795,
-  "bestellbar": 103,
-  "fang": null,
+  "status": "catch",
+  "detail": "Jetzt lieferbar zum Normalpreis (DE): Pokemon 30 Jahre Ordner-Kollektion (DE) bei toy-tre…",
+  "last_checked": "2026-12-12T14:52:03+00:00",
+  "aufgaben": 4825,
+  "bestellbar": 105,
+  "fang": "Jetzt lieferbar zum Normalpreis (DE): Pokemon 30 Jahre Ordner-Kollektion (DE) bei toy-treasure.com",
   "test": false
  },
  "stats": {
   "haendler": 372,
-  "aufgaben": 2403,
-  "aufgaben_mit_fehlern": 179,
+  "aufgaben": 2406,
+  "aufgaben_mit_fehlern": 206,
   "push_problem": false
  }
 }
