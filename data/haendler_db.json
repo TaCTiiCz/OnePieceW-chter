@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-11T19:40:46+00:00",
+ "aktualisiert": "2026-12-12T18:20:39+00:00",
  "haendler": {
   "1001hobbies": {
    "basis_url": "https://www.1001hobbies.es",
@@ -760,6 +760,88 @@
    },
    "versand_url": "https://adventurecardz.de/policies/shipping-policy",
    "vertrauen": "vorgeprueft",
+   "waehrung": "EUR"
+  },
+  "agingros": {
+   "basis_url": "https://agingros.com",
+   "domain": "agingros.com",
+   "entdeckung": [
+    {
+     "art": "shopify_neueste",
+     "url": "https://agingros.com/products.json?limit=100"
+    },
+    {
+     "art": "shopify_katalog",
+     "url": "https://agingros.com/products.json?limit=250"
+    },
+    {
+     "art": "kategorie_neuheiten",
+     "url": "https://agingros.com/blogs/notizie-novita-nuovi-arrivi-sconti/it-home-srls"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://agingros.com/collections/carte-tcg-pokemon-one-piece-dragonball-italian-brainrot"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://agingros.com/collections/carte-tcg-pokemon-one-piece-dragonball-italian-brainrot/pokemon+cartepokemon"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://agingros.com/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-12T18:20:26+00:00",
+   "fake_check": {
+    "domain_alter_tage": 907,
+    "punkte": 0,
+    "signale": [],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-12T18:20:26+00:00",
+   "gruende": [],
+   "id": "agingros",
+   "impressum": {
+    "beleg": "",
+    "rechtsform": null,
+    "register": false,
+    "ust_id": null
+   },
+   "impressum_url": "https://agingros.com/policies/legal-notice",
+   "land": "IT",
+   "land_quelle": "Shopify-Shopdaten (meta.json)",
+   "name": "agingros.com",
+   "naruto_erwaehnt": true,
+   "plattform": "shopify",
+   "quelle": "Brave-Suche 2026-12-12: \"Naruto Card Game\" preordine Bandai",
+   "shop_land_meta": "IT",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://agingros.com/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "display",
+    "dragon ball",
+    "naruto",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "tcg",
+    "trading card"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "ja",
+   "versand_de_quelle": "https://agingros.com/meta.json (ships_to_countries)",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": false,
+    "nennt_eu": false
+   },
+   "versand_url": "https://agingros.com/policies/shipping-policy",
+   "vertrauen": "ungeprueft",
    "waehrung": "EUR"
   },
   "aition": {
@@ -14369,6 +14451,162 @@
    "status": "blockiert",
    "vertrauen": "ungeprueft"
   },
+  "feenturm": {
+   "basis_url": "https://feenturm.de",
+   "domain": "feenturm.de",
+   "entdeckung": [
+    {
+     "art": "shopify_neueste",
+     "url": "https://feenturm.de/products.json?limit=100"
+    },
+    {
+     "art": "shopify_katalog",
+     "url": "https://feenturm.de/products.json?limit=250"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://feenturm.de/blogs/news/winterzauber-winterfee10-2026"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://feenturm.de/pages/wie-bleibe-ich-informiert"
+    },
+    {
+     "art": "kategorie_neuheiten",
+     "url": "https://feenturm.de/collections/warhammer-40-000-neuheiten"
+    },
+    {
+     "art": "kategorie_neuheiten",
+     "url": "https://feenturm.de/collections/vorbestellneuheiten-von-games-workshop"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://feenturm.de/collections/dragon-ball"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://feenturm.de/collections/one-piece-tcg-1"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://feenturm.de/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-12T18:20:26+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 0,
+    "signale": [
+     "Bewertungs-/Gütesiegel-Hinweis (positiv, nicht überprüft)"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-12T18:20:26+00:00",
+   "gruende": [],
+   "id": "feenturm",
+   "impressum": {
+    "beleg": "u003cp\\u003eUmsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz: DE354934795\\u003c\\/p\\u003e\\n\\u003cp\\u003eErgänzende",
+    "rechtsform": null,
+    "register": true,
+    "ust_id": "DE354934795"
+   },
+   "impressum_url": "https://feenturm.de/policies/legal-notice",
+   "land": "DE",
+   "land_quelle": "Kandidatenliste",
+   "name": "feenturm.de",
+   "naruto_erwaehnt": false,
+   "plattform": "shopify",
+   "quelle": "Brave-Suche 2026-12-12: One Piece Booster Box Vorbestellung",
+   "shop_land_meta": "DE",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://feenturm.de/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "display",
+    "dragon ball",
+    "lorcana",
+    "magic: the gathering",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "sammelkarten",
+    "tcg",
+    "yu-gi-oh"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "ja",
+   "versand_de_quelle": "https://feenturm.de/meta.json (ships_to_countries)",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": true,
+    "nennt_eu": true
+   },
+   "versand_url": "https://feenturm.de/policies/shipping-policy",
+   "vertrauen": "vorgeprueft",
+   "waehrung": "EUR"
+  },
+  "felimar": {
+   "basis_url": "https://felimar.it",
+   "domain": "felimar.it",
+   "entdeckung": [
+    {
+     "art": "sitemap",
+     "url": "https://felimar.it/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-12T18:20:26+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 2,
+    "signale": [
+     "Rechtstexte fehlen: agb, datenschutz"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-12T18:20:26+00:00",
+   "gruende": [
+    "keine Shop-Merkmale (Warenkorb/Kasse) – vermutlich News-Seite, Blog oder Magazin"
+   ],
+   "id": "felimar",
+   "impressum_url": null,
+   "land": "IT",
+   "land_quelle": "Kandidatenliste",
+   "name": "felimar.it",
+   "naruto_erwaehnt": true,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2026-12-12: \"Naruto Card Game\" preordine Bandai",
+   "shop_merkmale": false,
+   "sitemaps": [
+    "https://felimar.it/sitemap.xml"
+   ],
+   "status": "ungeeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "digimon",
+    "display",
+    "dragon ball",
+    "gundam",
+    "lorcana",
+    "magic: the gathering",
+    "mtg",
+    "naruto",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "tcg",
+    "yu-gi-oh"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "unbekannt",
+   "versand_de_quelle": "",
+   "versand_url": null,
+   "vertrauen": "ungeprueft"
+  },
   "finalweapon": {
    "domain": "finalweapon.net",
    "entdeckung": [],
@@ -27482,6 +27720,94 @@
    "vertrauen": "ungeprueft",
    "waehrung": "EUR"
   },
+  "misticards": {
+   "basis_url": "https://misticards.com",
+   "domain": "misticards.com",
+   "entdeckung": [
+    {
+     "art": "shopify_neueste",
+     "url": "https://misticards.com/products.json?limit=100"
+    },
+    {
+     "art": "shopify_katalog",
+     "url": "https://misticards.com/products.json?limit=250"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://misticards.com/pages/vorbestellungen"
+    },
+    {
+     "art": "kategorie_neuheiten",
+     "url": "https://misticards.com/collections/%F0%9F%86%95-neu-eingetroffen"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://misticards.com/collections/one-piece"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://misticards.com/collections/one-piece-merchandise"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://misticards.com/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-12T18:20:26+00:00",
+   "fake_check": {
+    "domain_alter_tage": 1394,
+    "punkte": 0,
+    "signale": [],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-12T18:20:26+00:00",
+   "gruende": [],
+   "id": "misticards",
+   "impressum": {
+    "beleg": "\\u003e\\n\\u003cp\\u003ee-mail: office@misticards.com\\u003c\\/p\\u003e\\n\\u003cp\\u003eUID Nummer : \\u003cspan class=\\\"displayValu",
+    "rechtsform": null,
+    "register": true,
+    "ust_id": null
+   },
+   "impressum_url": "https://misticards.com/pages/impresum",
+   "land": "AT",
+   "land_quelle": "Shopify-Shopdaten (meta.json)",
+   "name": "misticards.com",
+   "naruto_erwaehnt": false,
+   "plattform": "shopify",
+   "quelle": "Brave-Suche 2026-12-12: TCG Shop Österreich Booster Display",
+   "shop_land_meta": "AT",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://misticards.com/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "display",
+    "dragon ball",
+    "lorcana",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "sammelkarten",
+    "tcg",
+    "yu-gi-oh",
+    "yugioh"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "ja",
+   "versand_de_quelle": "https://misticards.com/meta.json (ships_to_countries)",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": true,
+    "nennt_eu": false
+   },
+   "versand_url": "https://misticards.com/policies/shipping-policy",
+   "vertrauen": "vorgeprueft",
+   "waehrung": "EUR"
+  },
   "mithrandirstore": {
    "basis_url": "https://www.mithrandirstore.com",
    "domain": "mithrandirstore.com",
@@ -39366,6 +39692,80 @@
    "versand_url": null,
    "vertrauen": "ungeprueft"
   },
+  "snackachutcg": {
+   "basis_url": "https://snackachutcg.com",
+   "domain": "snackachutcg.com",
+   "entdeckung": [
+    {
+     "art": "shopify_neueste",
+     "url": "https://snackachutcg.com/products.json?limit=100"
+    },
+    {
+     "art": "shopify_katalog",
+     "url": "https://snackachutcg.com/products.json?limit=250"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://snackachutcg.com/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-12T18:20:26+00:00",
+   "fake_check": {
+    "domain_alter_tage": 419,
+    "punkte": 1,
+    "signale": [
+     "keine Kontaktdaten auf Startseite/Impressum"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-12T18:20:26+00:00",
+   "gruende": [
+    "liefert laut Shopdaten nicht nach Deutschland"
+   ],
+   "id": "snackachutcg",
+   "impressum": {
+    "beleg": "u003cbr\\u003eMitglied bei der WKO Wien\\u003c\\/p\\u003e\\n\\u003cp\\u003eUID-Nummer: ATU82559009\\u003cbr\\u003eFN: 662835 h\\u003cbr\\u003e",
+    "rechtsform": "Einzelunternehmen",
+    "register": true,
+    "ust_id": "ATU82559009"
+   },
+   "impressum_url": "https://snackachutcg.com/policies/legal-notice",
+   "land": "AT",
+   "land_quelle": "Shopify-Shopdaten (meta.json)",
+   "name": "snackachutcg.com",
+   "naruto_erwaehnt": false,
+   "plattform": "shopify",
+   "quelle": "Brave-Suche 2026-12-12: TCG Shop Österreich Booster Display",
+   "shop_land_meta": "AT",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://snackachutcg.com/sitemap.xml"
+   ],
+   "status": "ungeeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "display",
+    "lorcana",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "sammelkarten",
+    "tcg",
+    "trading card"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "nein",
+   "versand_de_quelle": "https://snackachutcg.com/meta.json (ships_to_countries)",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": false,
+    "nennt_eu": true
+   },
+   "versand_url": "https://snackachutcg.com/policies/shipping-policy",
+   "vertrauen": "ungeprueft",
+   "waehrung": "EUR"
+  },
   "sodgames": {
    "domain": "sodgames.be",
    "entdeckung": [],
@@ -51123,16 +51523,16 @@
  },
  "version": 1,
  "zusammenfassung": {
-  "geeignet": 379,
-  "kandidaten": 792,
+  "geeignet": 382,
+  "kandidaten": 797,
   "land": {
    "?": 153,
-   "AT": 32,
+   "AT": 34,
    "BE": 31,
    "CA": 6,
    "CH": 36,
    "CN": 1,
-   "DE": 142,
+   "DE": 143,
    "DK": 1,
    "ES": 47,
    "EU": 11,
@@ -51142,7 +51542,7 @@
    "HR": 2,
    "HU": 1,
    "IE": 2,
-   "IT": 64,
+   "IT": 66,
    "JP": 5,
    "NL": 63,
    "NO": 1,
@@ -51154,8 +51554,8 @@
    "UK": 12,
    "US": 23
   },
-  "mit_entdeckungsweg": 379,
-  "naruto_erwaehnt": 229,
+  "mit_entdeckungsweg": 382,
+  "naruto_erwaehnt": 231,
   "plattform": {
    "?": 131,
    "ecwid": 2,
@@ -51167,28 +51567,28 @@
    "oxid": 4,
    "plentymarkets": 1,
    "prestashop": 5,
-   "shopify": 257,
+   "shopify": 261,
    "shopware": 8,
-   "unbekannt": 261,
+   "unbekannt": 262,
    "wix": 10,
    "woocommerce": 78
   },
   "status": {
    "blockiert": 118,
-   "geeignet": 379,
+   "geeignet": 382,
    "nicht_erreichbar": 13,
-   "ungeeignet": 282
+   "ungeeignet": 284
   },
   "versand_de": {
    "?": 131,
-   "ja": 254,
-   "nein": 54,
-   "unbekannt": 302,
+   "ja": 257,
+   "nein": 55,
+   "unbekannt": 303,
    "vermutlich": 51
   },
   "vertrauen": {
-   "ungeprueft": 652,
-   "vorgeprueft": 140
+   "ungeprueft": 655,
+   "vorgeprueft": 142
   }
  }
 }
