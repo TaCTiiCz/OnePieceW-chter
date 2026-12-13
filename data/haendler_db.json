@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-12T18:20:39+00:00",
+ "aktualisiert": "2026-12-13T17:51:23+00:00",
  "haendler": {
   "1001hobbies": {
    "basis_url": "https://www.1001hobbies.es",
@@ -859,6 +859,95 @@
    "quelle": "Brave-Suche 2026-10-25: One Piece Card Game display voorbestellen",
    "status": "blockiert",
    "vertrauen": "ungeprueft"
+  },
+  "ajogar": {
+   "basis_url": "https://ajogar.es",
+   "domain": "ajogar.es",
+   "entdeckung": [
+    {
+     "art": "shopify_neueste",
+     "url": "https://ajogar.es/products.json?limit=100"
+    },
+    {
+     "art": "shopify_katalog",
+     "url": "https://ajogar.es/products.json?limit=250"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://ajogar.es/collections/jogos-crowd-funded"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://ajogar.es/pages/reservations"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://ajogar.es/collections/one-piece-tcg"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://ajogar.es/collections/gundam-tcg"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://ajogar.es/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-13T17:51:10+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 2,
+    "signale": [
+     "Rechtstexte fehlen: agb, widerruf"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-13T17:51:10+00:00",
+   "gruende": [
+    "liefert laut Shopdaten nicht nach Deutschland"
+   ],
+   "id": "ajogar",
+   "impressum": {
+    "beleg": "",
+    "rechtsform": null,
+    "register": false,
+    "ust_id": null
+   },
+   "impressum_url": "https://ajogar.es/policies/legal-notice",
+   "land": "ES",
+   "land_quelle": "Kandidatenliste",
+   "name": "ajogar.es",
+   "naruto_erwaehnt": false,
+   "plattform": "shopify",
+   "quelle": "Brave-Suche 2026-12-13: \"Naruto Card Game\" booster display pre-order",
+   "shop_land_meta": "PT",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://ajogar.es/sitemap.xml"
+   ],
+   "status": "ungeeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "display",
+    "dragon ball",
+    "gundam",
+    "lorcana",
+    "one piece",
+    "pokemon",
+    "tcg",
+    "yu-gi-oh"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "nein",
+   "versand_de_quelle": "https://ajogar.es/meta.json (ships_to_countries)",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": false,
+    "nennt_eu": false
+   },
+   "versand_url": "https://ajogar.es/policies/shipping-policy",
+   "vertrauen": "ungeprueft",
+   "waehrung": "EUR"
   },
   "aleplanszowki": {
    "domain": "aleplanszowki.pl",
@@ -36034,6 +36123,91 @@
    "versand_url": "https://pro-playgames.com/shipping-offers",
    "vertrauen": "ungeprueft"
   },
+  "pruckis": {
+   "basis_url": "https://pruckis.de",
+   "domain": "pruckis.de",
+   "entdeckung": [
+    {
+     "art": "shopify_neueste",
+     "url": "https://pruckis.de/products.json?limit=100"
+    },
+    {
+     "art": "shopify_katalog",
+     "url": "https://pruckis.de/products.json?limit=250"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://pruckis.de/collections/vorbestellung"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://pruckis.de/collections/one-piece-einzelkarten-kopie"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://pruckis.de/collections/one-piece-einzelkarten"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://pruckis.de/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-13T17:51:10+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 0,
+    "signale": [],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-13T17:51:10+00:00",
+   "gruende": [],
+   "id": "pruckis",
+   "impressum": {
+    "beleg": "e\\u003c\\/p\\u003e\\n\\u003cp\\u003e•\\u003c\\/p\\u003e\\n\\u003cp\\u003e\\u003cstrong\\u003eUmsatzsteuer-Identifikationsnummer\\u003c\\/strong\\u00",
+    "rechtsform": null,
+    "register": true,
+    "ust_id": null
+   },
+   "impressum_url": "https://pruckis.de/policies/legal-notice",
+   "land": "DE",
+   "land_quelle": "Kandidatenliste",
+   "name": "pruckis.de",
+   "naruto_erwaehnt": false,
+   "plattform": "shopify",
+   "quelle": "Brave-Suche 2026-12-13: One Piece OP15 Display Vorbestellung",
+   "shop_land_meta": "DE",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://pruckis.de/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "display",
+    "magic: the gathering",
+    "mtg",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "sammelkarten",
+    "tcg",
+    "trading card",
+    "yu-gi-oh",
+    "yugioh"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "ja",
+   "versand_de_quelle": "https://pruckis.de/meta.json (ships_to_countries)",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": true,
+    "nennt_eu": true
+   },
+   "versand_url": "https://pruckis.de/policies/shipping-policy",
+   "vertrauen": "vorgeprueft",
+   "waehrung": "EUR"
+  },
   "puertofantasy": {
    "basis_url": "https://puertofantasy.es",
    "domain": "puertofantasy.es",
@@ -41243,6 +41417,71 @@
    "versand_url": "https://www.squeaksgameworld.com/pages/shipping-policy-1",
    "vertrauen": "ungeprueft",
    "waehrung": "USD"
+  },
+  "stalozaidimai": {
+   "basis_url": "https://www.stalozaidimai.eu",
+   "domain": "stalozaidimai.eu",
+   "entdeckung": [
+    {
+     "art": "shopsuche",
+     "url": "https://www.stalozaidimai.eu/paieska?q=naruto"
+    },
+    {
+     "art": "kategorie_naruto",
+     "url": "https://www.stalozaidimai.eu/kolekcines-kortos/naruto-card-game"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://www.stalozaidimai.eu/kolekcines-kortos/one-piece"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://www.stalozaidimai.eu/one-piece-2"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://www.stalozaidimai.eu/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-13T17:51:10+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 2,
+    "signale": [
+     "Rechtstexte fehlen: agb, widerruf, datenschutz"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-13T17:51:10+00:00",
+   "gruende": [],
+   "id": "stalozaidimai",
+   "impressum_url": null,
+   "land": "EU",
+   "land_quelle": "Kandidatenliste",
+   "name": "stalozaidimai.eu",
+   "naruto_erwaehnt": true,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2026-12-13: \"Naruto Card Game\" booster display pre-order",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://www.stalozaidimai.eu/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "lorcana",
+    "magic: the gathering",
+    "naruto",
+    "one piece",
+    "pokemon",
+    "tcg",
+    "yu-gi-oh"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "unbekannt",
+   "versand_de_quelle": "",
+   "versand_url": null,
+   "vertrauen": "ungeprueft"
   },
   "startspeler": {
    "basis_url": "https://startspeler.com",
@@ -51523,8 +51762,8 @@
  },
  "version": 1,
  "zusammenfassung": {
-  "geeignet": 382,
-  "kandidaten": 797,
+  "geeignet": 384,
+  "kandidaten": 800,
   "land": {
    "?": 153,
    "AT": 34,
@@ -51532,10 +51771,10 @@
    "CA": 6,
    "CH": 36,
    "CN": 1,
-   "DE": 143,
+   "DE": 144,
    "DK": 1,
-   "ES": 47,
-   "EU": 11,
+   "ES": 48,
+   "EU": 12,
    "FI": 1,
    "FR": 76,
    "GR": 2,
@@ -51554,8 +51793,8 @@
    "UK": 12,
    "US": 23
   },
-  "mit_entdeckungsweg": 382,
-  "naruto_erwaehnt": 231,
+  "mit_entdeckungsweg": 384,
+  "naruto_erwaehnt": 232,
   "plattform": {
    "?": 131,
    "ecwid": 2,
@@ -51567,28 +51806,28 @@
    "oxid": 4,
    "plentymarkets": 1,
    "prestashop": 5,
-   "shopify": 261,
+   "shopify": 263,
    "shopware": 8,
-   "unbekannt": 262,
+   "unbekannt": 263,
    "wix": 10,
    "woocommerce": 78
   },
   "status": {
    "blockiert": 118,
-   "geeignet": 382,
+   "geeignet": 384,
    "nicht_erreichbar": 13,
-   "ungeeignet": 284
+   "ungeeignet": 285
   },
   "versand_de": {
    "?": 131,
-   "ja": 257,
-   "nein": 55,
-   "unbekannt": 303,
+   "ja": 258,
+   "nein": 56,
+   "unbekannt": 304,
    "vermutlich": 51
   },
   "vertrauen": {
-   "ungeprueft": 655,
-   "vorgeprueft": 142
+   "ungeprueft": 657,
+   "vorgeprueft": 143
   }
  }
 }
