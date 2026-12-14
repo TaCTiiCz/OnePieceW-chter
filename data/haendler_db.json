@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-14T18:18:13+00:00",
+ "aktualisiert": "2026-12-14T19:25:27+00:00",
  "haendler": {
   "1001hobbies": {
    "basis_url": "https://www.1001hobbies.es",
@@ -4436,6 +4436,69 @@
    },
    "versand_url": "https://www.brettspiel-news.de/index.php/de/magazin-fuer-brettspieler-start/16583-fairytale-smartup-games-meldet-auslieferung-in-europa-aber-wo-sind-die-spiele",
    "vertrauen": "ungeprueft"
+  },
+  "brettspielpreise": {
+   "basis_url": "https://brettspielpreise.de",
+   "domain": "brettspielpreise.de",
+   "entdeckung": [
+    {
+     "art": "shopsuche",
+     "url": "https://brettspielpreise.de/item/search?search=naruto"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://brettspielpreise.de/item/show/105889/one-piece-card-game-playmat-and-storage-box-set-eustass-captain-kid"
+    },
+    {
+     "art": "sitemap",
+     "url": "http://www.meeple.dk/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-14T19:24:41+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 2,
+    "signale": [
+     "Rechtstexte fehlen: agb, widerruf"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-14T19:24:41+00:00",
+   "gruende": [],
+   "id": "brettspielpreise",
+   "impressum": {
+    "beleg": "t ApS Sognevangen 5 2630 Taastrup Dänemark Umsatzsteuer- Identifikationsnummer: DK37842974 E-Mail: Bitte füllen Sie dieses Formula",
+    "rechtsform": "ApS",
+    "register": true,
+    "ust_id": "DK37842974"
+   },
+   "impressum_url": "https://brettspielpreise.de/about/contact",
+   "land": "DE",
+   "land_quelle": "Kandidatenliste",
+   "name": "brettspielpreise.de",
+   "naruto_erwaehnt": false,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2026-12-14: One Piece Booster Box auf Lager",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "http://www.meeple.dk/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "display",
+    "magic: the gathering",
+    "mtg",
+    "one piece",
+    "pokemon",
+    "pokémon"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "ja",
+   "versand_de_quelle": "Inlandshändler (Land DE)",
+   "versand_url": null,
+   "vertrauen": "vorgeprueft"
   },
   "brettspielversand": {
    "basis_url": "https://brettspielversand.de",
@@ -9126,6 +9189,92 @@
    "versand_de_quelle": "",
    "versand_url": null,
    "vertrauen": "ungeprueft"
+  },
+  "chasingcards": {
+   "basis_url": "https://chasingcards.de",
+   "domain": "chasingcards.de",
+   "entdeckung": [
+    {
+     "art": "shopify_neueste",
+     "url": "https://chasingcards.de/products.json?limit=100"
+    },
+    {
+     "art": "shopify_katalog",
+     "url": "https://chasingcards.de/products.json?limit=250"
+    },
+    {
+     "art": "kategorie_naruto",
+     "url": "https://chasingcards.de/collections/naruto"
+    },
+    {
+     "art": "kategorie_neuheiten",
+     "url": "https://chasingcards.de/collections/neuheiten"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://chasingcards.de/collections/one-piece"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://chasingcards.de/blogs/news/tcg-releases-dezember-2026"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://chasingcards.de/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-14T19:24:41+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 0,
+    "signale": [],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-14T19:24:41+00:00",
+   "gruende": [],
+   "id": "chasingcards",
+   "impressum": {
+    "beleg": "cbr\\u003eGoHeld Verwaltungs GmbH\\u003c\\/p\\u003e\\n\\u003cp\\u003e\\u003cstrong\\u003eHandelsregister:\\u003c\\/strong\\u003e\\u003cbr\\u003eAmtsg",
+    "rechtsform": "GmbH",
+    "register": true,
+    "ust_id": null
+   },
+   "impressum_url": "https://chasingcards.de/pages/impressum",
+   "land": "DE",
+   "land_quelle": "Kandidatenliste",
+   "name": "chasingcards.de",
+   "naruto_erwaehnt": true,
+   "plattform": "shopify",
+   "quelle": "Brave-Suche 2026-12-14: One Piece Card Game Display auf Lager",
+   "shop_land_meta": "DE",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://chasingcards.de/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "display",
+    "naruto",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "sammelkarten",
+    "tcg",
+    "yu-gi-oh"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "ja",
+   "versand_de_quelle": "https://chasingcards.de/meta.json (ships_to_countries)",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": false,
+    "nennt_eu": false
+   },
+   "versand_url": "https://chasingcards.de/pages/versand",
+   "vertrauen": "vorgeprueft",
+   "waehrung": "EUR"
   },
   "chocobonplan": {
    "basis_url": "https://chocobonplan.com",
@@ -19092,6 +19241,89 @@
    "versand_url": null,
    "vertrauen": "ungeprueft"
   },
+  "hawaiicards": {
+   "basis_url": "https://hawaiicards.de",
+   "domain": "hawaiicards.de",
+   "entdeckung": [
+    {
+     "art": "shopsuche",
+     "url": "https://hawaiicards.de/?qs=naruto"
+    },
+    {
+     "art": "kategorie_neuheiten",
+     "url": "https://hawaiicards.de/Neu-im-Sortiment"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://hawaiicards.de/gundam-card-game-stardust-trails-booster-display-24-gd06-englisch"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://hawaiicards.de/sammelkarten"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://hawaiicards.de/sitemap_index.xml"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://hawaiicards.de/sitemap-hc-hubs.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-14T19:24:41+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 0,
+    "signale": [],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-14T19:24:41+00:00",
+   "gruende": [],
+   "id": "hawaiicards",
+   "impressum": {
+    "beleg": "Umsatzsteuer Umsatzsteuer-Identifikationsnummer gemäß § 27a Umsatzsteuergesetz: DE431534181 Als Kleinunternehmer im Sinne von § 19",
+    "rechtsform": null,
+    "register": true,
+    "ust_id": "DE431534181"
+   },
+   "impressum_url": "https://hawaiicards.de/impressum",
+   "land": "DE",
+   "land_quelle": "Kandidatenliste",
+   "name": "hawaiicards.de",
+   "naruto_erwaehnt": false,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2026-12-14: Gundam Card Game Display Shop",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://hawaiicards.de/sitemap_index.xml",
+    "https://hawaiicards.de/sitemap-hc-hubs.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "digimon",
+    "display",
+    "gundam",
+    "lorcana",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "sammelkarten",
+    "tcg",
+    "yu-gi-oh"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "ja",
+   "versand_de_quelle": "Inlandshändler (Land DE)",
+   "versand_hinweise": {
+    "betrag_hinweis": "6,95 € (automatisch gelesen, unbestätigt)",
+    "nennt_deutschland": true,
+    "nennt_eu": false
+   },
+   "versand_url": "https://hawaiicards.de/versand-zahlung",
+   "vertrauen": "vorgeprueft"
+  },
   "heroesinn": {
    "basis_url": "https://www.heroesinn.de",
    "domain": "heroesinn.de",
@@ -21530,6 +21762,62 @@
     "nennt_eu": false
    },
    "versand_url": "https://www.journaldugeek.com/2026/12/14/noel-2026-voici-les-dernieres-dates-pour-commander-sur-amazon-cdiscount-ou-envoyer-un-colis/",
+   "vertrauen": "ungeprueft"
+  },
+  "jumanjigames": {
+   "basis_url": "https://www.jumanjigames.it",
+   "domain": "jumanjigames.it",
+   "entdeckung": [
+    {
+     "art": "shopsuche",
+     "url": "https://www.jumanjigames.it/search?query=naruto"
+    },
+    {
+     "art": "kategorie_neuheiten",
+     "url": "https://www.jumanjigames.it/search"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://www.jumanjigames.it/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-14T19:24:41+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 0,
+    "signale": [],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-14T19:24:41+00:00",
+   "gruende": [
+    "kein erkennbares TCG-Sortiment auf der Startseite"
+   ],
+   "id": "jumanjigames",
+   "impressum_url": null,
+   "land": "IT",
+   "land_quelle": "Kandidatenliste",
+   "name": "jumanjigames.it",
+   "naruto_erwaehnt": false,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2026-12-14: \"Naruto Card Game\" preordine Bandai",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://www.jumanjigames.it/sitemap.xml"
+   ],
+   "status": "ungeeignet",
+   "tcg_bezug": false,
+   "tcg_hinweise": [
+    "tcg"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "unbekannt",
+   "versand_de_quelle": "",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": false,
+    "nennt_eu": false
+   },
+   "versand_url": "http://www.jumanjigames.it/page/shipping-policy",
    "vertrauen": "ungeprueft"
   },
   "jumpichiban": {
@@ -31462,6 +31750,94 @@
     "nennt_eu": true
    },
    "versand_url": "https://oppacards.com/policies/shipping-policy",
+   "vertrauen": "vorgeprueft",
+   "waehrung": "EUR"
+  },
+  "opshop": {
+   "basis_url": "https://opshop.it",
+   "domain": "opshop.it",
+   "entdeckung": [
+    {
+     "art": "shopify_neueste",
+     "url": "https://opshop.it/products.json?limit=100"
+    },
+    {
+     "art": "shopify_katalog",
+     "url": "https://opshop.it/products.json?limit=250"
+    },
+    {
+     "art": "kategorie_naruto",
+     "url": "https://opshop.it/collections/naruto-card-game"
+    },
+    {
+     "art": "kategorie_naruto",
+     "url": "https://opshop.it/blogs/notizie/naruto-card-game-bandai-uscita-prodotti-preordini"
+    },
+    {
+     "art": "kategorie_neuheiten",
+     "url": "https://opshop.it/blogs/notizie/nauctis-the-sunken-realm-god-pack-spoiler-commander-novita"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://opshop.it/collections/one-piece"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://opshop.it/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-14T19:24:41+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 0,
+    "signale": [],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-14T19:24:41+00:00",
+   "gruende": [],
+   "id": "opshop",
+   "impressum": {
+    "beleg": "arco Fabio Quintiliano 5, 20138 Milano MI, Italia.\\u003c\\/p\\u003e\\n\\u003cp\\u003ePartita IVA: 03922150986\\u003cbr\\u003eREA: MI 26572",
+    "rechtsform": "SRL",
+    "register": true,
+    "ust_id": null
+   },
+   "impressum_url": "https://opshop.it/policies/legal-notice",
+   "land": "IT",
+   "land_quelle": "Kandidatenliste",
+   "name": "opshop.it",
+   "naruto_erwaehnt": true,
+   "plattform": "shopify",
+   "quelle": "Brave-Suche 2026-12-14: \"Naruto Card Game\" preordine Bandai",
+   "shop_land_meta": "IT",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://opshop.it/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "display",
+    "lorcana",
+    "magic: the gathering",
+    "mtg",
+    "naruto",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "tcg",
+    "yu-gi-oh"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "ja",
+   "versand_de_quelle": "https://opshop.it/meta.json (ships_to_countries)",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": false,
+    "nennt_eu": false
+   },
+   "versand_url": "https://opshop.it/policies/shipping-policy",
    "vertrauen": "vorgeprueft",
    "waehrung": "EUR"
   },
@@ -51743,8 +52119,8 @@
  },
  "version": 1,
  "zusammenfassung": {
-  "geeignet": 382,
-  "kandidaten": 800,
+  "geeignet": 386,
+  "kandidaten": 805,
   "land": {
    "?": 153,
    "AT": 34,
@@ -51752,7 +52128,7 @@
    "CA": 6,
    "CH": 36,
    "CN": 1,
-   "DE": 144,
+   "DE": 147,
    "DK": 1,
    "ES": 47,
    "EU": 12,
@@ -51762,7 +52138,7 @@
    "HR": 2,
    "HU": 1,
    "IE": 2,
-   "IT": 66,
+   "IT": 68,
    "JP": 6,
    "MX": 1,
    "NL": 63,
@@ -51775,8 +52151,8 @@
    "UK": 12,
    "US": 23
   },
-  "mit_entdeckungsweg": 382,
-  "naruto_erwaehnt": 235,
+  "mit_entdeckungsweg": 386,
+  "naruto_erwaehnt": 237,
   "plattform": {
    "?": 129,
    "ecwid": 2,
@@ -51788,28 +52164,28 @@
    "oxid": 2,
    "plentymarkets": 1,
    "prestashop": 5,
-   "shopify": 258,
+   "shopify": 260,
    "shopware": 10,
-   "unbekannt": 269,
+   "unbekannt": 272,
    "wix": 10,
    "woocommerce": 80
   },
   "status": {
    "blockiert": 111,
-   "geeignet": 382,
+   "geeignet": 386,
    "nicht_erreichbar": 18,
-   "ungeeignet": 289
+   "ungeeignet": 290
   },
   "versand_de": {
    "?": 129,
-   "ja": 256,
+   "ja": 260,
    "nein": 55,
-   "unbekannt": 307,
+   "unbekannt": 308,
    "vermutlich": 53
   },
   "vertrauen": {
-   "ungeprueft": 662,
-   "vorgeprueft": 138
+   "ungeprueft": 663,
+   "vorgeprueft": 142
   }
  }
 }
