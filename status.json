@@ -1,0 +1,121 @@
+{
+ "updated": "2026-12-18T23:54:13+00:00",
+ "quelle": "github",
+ "state": "checking",
+ "current": null,
+ "last_run": "2026-12-18T23:50:21+00:00",
+ "run_seconds": 230.8,
+ "sites": [
+  {
+   "id": "produkt",
+   "name": "Produkte",
+   "agent": "naruto",
+   "status": "error",
+   "im_lauf": true,
+   "last_checked": "2026-12-18T23:51:09+00:00",
+   "detail": "52 von 176 Aufgaben mit Fehlern"
+  },
+  {
+   "id": "entdeckung",
+   "name": "Entdeckung",
+   "agent": "naruto",
+   "status": "ok",
+   "im_lauf": true,
+   "last_checked": "2026-12-18T23:53:11+00:00",
+   "detail": "2362 Aufgaben, 100 mit Fehlern"
+  },
+  {
+   "id": "op_restock",
+   "name": "Restock",
+   "agent": "onepiece",
+   "status": "ok",
+   "im_lauf": true,
+   "last_checked": "2026-12-18T23:54:12+00:00",
+   "detail": "1 Aufgaben"
+  },
+  {
+   "id": "op_vorbestellung",
+   "name": "Vorbestellung",
+   "agent": "onepiece",
+   "status": "ok",
+   "im_lauf": true,
+   "last_checked": "2026-12-18T23:54:12+00:00",
+   "detail": "1 Aufgaben"
+  }
+ ],
+ "events": [
+  {
+   "time": "2026-12-18T23:50:11+00:00",
+   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokemon 30th Celebration - Elite Tr…"
+  },
+  {
+   "time": "2026-12-18T23:50:11+00:00",
+   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokemon 30th Celebration - Bundle k…"
+  },
+  {
+   "time": "2026-12-18T23:50:11+00:00",
+   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokemon 30th Celebration - Binder C…"
+  },
+  {
+   "time": "2026-12-18T23:50:11+00:00",
+   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokemon 30th Celebration - Battle D…"
+  },
+  {
+   "time": "2026-12-18T23:50:11+00:00",
+   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokemon 30th Celebration - Battle D…"
+  },
+  {
+   "time": "2026-12-18T23:46:53+00:00",
+   "text": "FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Beginners Deck - Sasuke Uchiha / ST…"
+  },
+  {
+   "time": "2026-12-18T23:46:53+00:00",
+   "text": "FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Beginners Deck - Naruto Uzumaki / S…"
+  },
+  {
+   "time": "2026-12-18T23:36:54+00:00",
+   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokemon 30th Celebration - Premium …"
+  },
+  {
+   "time": "2026-12-18T23:23:07+00:00",
+   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokemon 30 Jahre – Figuren-Kollekti…"
+  },
+  {
+   "time": "2026-12-18T23:23:07+00:00",
+   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokemon 30 Jahre – Einzelbooster (d…"
+  },
+  {
+   "time": "2026-12-18T23:23:07+00:00",
+   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokemon 30 Jahre – Booster Bundle (…"
+  },
+  {
+   "time": "2026-12-18T23:12:09+00:00",
+   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokemon 30 Jahre - Ditto Premium Ko…"
+  }
+ ],
+ "naruto": {
+  "bestellbar": 9,
+  "guenstigste": {
+   "titel": "Naruto Card Game ST-01 Starter Deck Naruto Uzumaki EN",
+   "shop": "onytcg.it",
+   "preis_cent": 1990,
+   "status": "PREORDER",
+   "url": "https://onytcg.it/en/prodotto/naruto-card-game-st-01-starter-deck-naruto-uzumaki-eng"
+  }
+ },
+ "pokemon": {
+  "status": "fishing",
+  "detail": "angelt nach Normalpreisen · 2777 Aufgaben, 10 zum Normalpreis bestellbar",
+  "last_checked": "2026-12-18T23:52:11+00:00",
+  "aufgaben": 2777,
+  "bestellbar": 10,
+  "fang": null,
+  "test": false
+ },
+ "stats": {
+  "haendler": 387,
+  "aufgaben": 2539,
+  "aufgaben_mit_fehlern": 152,
+  "push_problem": false
+ }
+}
