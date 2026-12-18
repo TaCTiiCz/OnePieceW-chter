@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-17T09:56:31+00:00",
+ "aktualisiert": "2026-12-18T09:41:43+00:00",
  "haendler": {
   "1001hobbies": {
    "basis_url": "https://www.1001hobbies.es",
@@ -38006,6 +38006,22 @@
    "waehrung": "CHF",
    "zoll_hinweis": "Versand aus Nicht-EU-Land: Zoll/Einfuhrumsatzsteuer möglich"
   },
+  "rgfk": {
+   "domain": "rgfk.pl",
+   "entdeckung": [],
+   "erstmals_geprueft": "2026-12-18T09:40:59+00:00",
+   "geprueft_am": "2026-12-18T09:40:59+00:00",
+   "gruende": [
+    "robots.txt nicht abrufbar (HTTP Netzwerkfehler)"
+   ],
+   "http_status": null,
+   "id": "rgfk",
+   "land": "PL",
+   "name": "rgfk.pl",
+   "quelle": "Brave-Suche 2026-12-18: Naruto Card Game Bandai przedsprzedaż",
+   "status": "blockiert",
+   "vertrauen": "ungeprueft"
+  },
   "riseofgunpla": {
    "basis_url": "https://riseofgunpla.com",
    "domain": "riseofgunpla.com",
@@ -47451,6 +47467,94 @@
    "vertrauen": "ungeprueft",
    "zoll_hinweis": "Versand aus Nicht-EU-Land: Zoll/Einfuhrumsatzsteuer möglich"
   },
+  "theonepiecevault": {
+   "basis_url": "https://www.theonepiecevault.com",
+   "domain": "theonepiecevault.com",
+   "entdeckung": [
+    {
+     "art": "shopify_neueste",
+     "url": "https://www.theonepiecevault.com/products.json?limit=100"
+    },
+    {
+     "art": "shopify_katalog",
+     "url": "https://www.theonepiecevault.com/products.json?limit=250"
+    },
+    {
+     "art": "kategorie_naruto",
+     "url": "https://www.theonepiecevault.com/collections/naruto"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://www.theonepiecevault.com/collections/gundam"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://www.theonepiecevault.com/collections/dragon-ball"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://www.theonepiecevault.com/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-18T09:40:59+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 1,
+    "signale": [
+     "Reißer-Werbung (Totalverkauf, extreme Rabatte)",
+     "keine Kontaktdaten auf Startseite/Impressum",
+     "Bewertungs-/Gütesiegel-Hinweis (positiv, nicht überprüft)"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-18T09:40:59+00:00",
+   "gruende": [],
+   "id": "theonepiecevault",
+   "impressum": {
+    "beleg": "",
+    "rechtsform": "SRL",
+    "register": false,
+    "ust_id": null
+   },
+   "impressum_url": "https://www.theonepiecevault.com/policies/legal-notice",
+   "land": "RO",
+   "land_quelle": "Shopify-Shopdaten (meta.json)",
+   "name": "theonepiecevault.com",
+   "naruto_erwaehnt": true,
+   "plattform": "shopify",
+   "quelle": "Brave-Suche 2026-12-18: One Piece TCG booster box EU in stock",
+   "shop_land_meta": "RO",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://www.theonepiecevault.com/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "display",
+    "dragon ball",
+    "gundam",
+    "magic: the gathering",
+    "naruto",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "tcg",
+    "trading card"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "ja",
+   "versand_de_quelle": "https://www.theonepiecevault.com/meta.json (ships_to_countries)",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": false,
+    "nennt_eu": true
+   },
+   "versand_url": "https://www.theonepiecevault.com/policies/shipping-policy",
+   "vertrauen": "ungeprueft",
+   "waehrung": "EUR"
+  },
   "theuncommonshop": {
    "basis_url": "https://theuncommonshop.ch",
    "domain": "theuncommonshop.ch",
@@ -52929,8 +53033,8 @@
  },
  "version": 1,
  "zusammenfassung": {
-  "geeignet": 392,
-  "kandidaten": 817,
+  "geeignet": 393,
+  "kandidaten": 819,
   "land": {
    "?": 154,
    "AT": 34,
@@ -52953,18 +53057,19 @@
    "MX": 1,
    "NL": 63,
    "NO": 1,
-   "PL": 48,
+   "PL": 49,
    "PT": 1,
+   "RO": 1,
    "SE": 28,
    "SI": 2,
    "TW": 1,
    "UK": 12,
    "US": 23
   },
-  "mit_entdeckungsweg": 392,
-  "naruto_erwaehnt": 243,
+  "mit_entdeckungsweg": 393,
+  "naruto_erwaehnt": 244,
   "plattform": {
-   "?": 131,
+   "?": 132,
    "ecwid": 2,
    "gambio": 2,
    "jtl": 8,
@@ -52974,27 +53079,27 @@
    "oxid": 2,
    "plentymarkets": 1,
    "prestashop": 5,
-   "shopify": 262,
+   "shopify": 263,
    "shopware": 10,
    "unbekannt": 274,
    "wix": 10,
    "woocommerce": 84
   },
   "status": {
-   "blockiert": 113,
-   "geeignet": 392,
+   "blockiert": 114,
+   "geeignet": 393,
    "nicht_erreichbar": 18,
    "ungeeignet": 294
   },
   "versand_de": {
-   "?": 131,
-   "ja": 261,
+   "?": 132,
+   "ja": 262,
    "nein": 56,
    "unbekannt": 315,
    "vermutlich": 54
   },
   "vertrauen": {
-   "ungeprueft": 675,
+   "ungeprueft": 677,
    "vorgeprueft": 142
   }
  }
