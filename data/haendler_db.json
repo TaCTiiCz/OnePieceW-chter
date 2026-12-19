@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-18T09:41:43+00:00",
+ "aktualisiert": "2026-12-19T09:17:27+00:00",
  "haendler": {
   "1001hobbies": {
    "basis_url": "https://www.1001hobbies.es",
@@ -51315,6 +51315,54 @@
    "versand_url": null,
    "vertrauen": "ungeprueft"
   },
+  "wetopacrylic": {
+   "basis_url": "https://wetopacrylic.com",
+   "domain": "wetopacrylic.com",
+   "entdeckung": [
+    {
+     "art": "sitemap",
+     "url": "https://wetopacrylic.com/sitemap-index.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-19T09:17:19+00:00",
+   "fake_check": {
+    "domain_alter_tage": 2945,
+    "punkte": 1,
+    "signale": [
+     "Rechtstexte fehlen: widerruf"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-19T09:17:19+00:00",
+   "gruende": [
+    "Land unbekannt (keine Länder-Domain, keine Shopdaten, keine USt-ID)",
+    "keine Shop-Merkmale (Warenkorb/Kasse) – vermutlich News-Seite, Blog oder Magazin"
+   ],
+   "id": "wetopacrylic",
+   "impressum_url": null,
+   "land": "?",
+   "land_quelle": "Domain-Endung",
+   "name": "wetopacrylic.com",
+   "naruto_erwaehnt": false,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2026-12-19: One Piece TCG booster box EU restock",
+   "shop_merkmale": false,
+   "sitemaps": [
+    "https://wetopacrylic.com/sitemap-index.xml"
+   ],
+   "status": "ungeeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "display",
+    "tcg",
+    "trading card"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "unbekannt",
+   "versand_de_quelle": "",
+   "versand_url": null,
+   "vertrauen": "ungeprueft"
+  },
   "whiterabbitcgs": {
    "domain": "whiterabbit-cgs.de",
    "entdeckung": [],
@@ -53034,9 +53082,9 @@
  "version": 1,
  "zusammenfassung": {
   "geeignet": 393,
-  "kandidaten": 819,
+  "kandidaten": 820,
   "land": {
-   "?": 154,
+   "?": 155,
    "AT": 34,
    "BE": 31,
    "CA": 8,
@@ -53081,7 +53129,7 @@
    "prestashop": 5,
    "shopify": 263,
    "shopware": 10,
-   "unbekannt": 274,
+   "unbekannt": 275,
    "wix": 10,
    "woocommerce": 84
   },
@@ -53089,17 +53137,17 @@
    "blockiert": 114,
    "geeignet": 393,
    "nicht_erreichbar": 18,
-   "ungeeignet": 294
+   "ungeeignet": 295
   },
   "versand_de": {
    "?": 132,
    "ja": 262,
    "nein": 56,
-   "unbekannt": 315,
+   "unbekannt": 316,
    "vermutlich": 54
   },
   "vertrauen": {
-   "ungeprueft": 677,
+   "ungeprueft": 678,
    "vorgeprueft": 142
   }
  }
