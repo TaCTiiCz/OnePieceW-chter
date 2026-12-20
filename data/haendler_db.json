@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T09:17:27+00:00",
+ "aktualisiert": "2026-12-20T09:27:22+00:00",
  "haendler": {
   "1001hobbies": {
    "basis_url": "https://www.1001hobbies.es",
@@ -7048,6 +7048,22 @@
    "land": "BE",
    "name": "Cardgameshop",
    "quelle": "Suche Europa 2026-10-07",
+   "status": "blockiert",
+   "vertrauen": "ungeprueft"
+  },
+  "cardhaven": {
+   "domain": "cardhaven.se",
+   "entdeckung": [],
+   "erstmals_geprueft": "2026-12-20T09:27:22+00:00",
+   "geprueft_am": "2026-12-20T09:27:22+00:00",
+   "gruende": [
+    "robots.txt nicht abrufbar (HTTP 429)"
+   ],
+   "http_status": null,
+   "id": "cardhaven",
+   "land": "SE",
+   "name": "cardhaven.se",
+   "quelle": "Brave-Suche 2026-12-20: One Piece Card Game display förbeställ",
    "status": "blockiert",
    "vertrauen": "ungeprueft"
   },
@@ -53082,7 +53098,7 @@
  "version": 1,
  "zusammenfassung": {
   "geeignet": 393,
-  "kandidaten": 820,
+  "kandidaten": 821,
   "land": {
    "?": 155,
    "AT": 34,
@@ -53108,7 +53124,7 @@
    "PL": 49,
    "PT": 1,
    "RO": 1,
-   "SE": 28,
+   "SE": 29,
    "SI": 2,
    "TW": 1,
    "UK": 12,
@@ -53117,7 +53133,7 @@
   "mit_entdeckungsweg": 393,
   "naruto_erwaehnt": 244,
   "plattform": {
-   "?": 132,
+   "?": 133,
    "ecwid": 2,
    "gambio": 2,
    "jtl": 8,
@@ -53134,20 +53150,20 @@
    "woocommerce": 84
   },
   "status": {
-   "blockiert": 114,
+   "blockiert": 115,
    "geeignet": 393,
    "nicht_erreichbar": 18,
    "ungeeignet": 295
   },
   "versand_de": {
-   "?": 132,
+   "?": 133,
    "ja": 262,
    "nein": 56,
    "unbekannt": 316,
    "vermutlich": 54
   },
   "vertrauen": {
-   "ungeprueft": 678,
+   "ungeprueft": 679,
    "vorgeprueft": 142
   }
  }
