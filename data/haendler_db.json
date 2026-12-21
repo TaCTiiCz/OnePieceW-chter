@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-21T10:02:52+00:00",
+ "aktualisiert": "2026-12-21T10:42:46+00:00",
  "haendler": {
   "1001hobbies": {
    "basis_url": "https://www.1001hobbies.es",
@@ -2107,6 +2107,95 @@
    "name": "arcadedreams.se",
    "quelle": "Brave-Suche 2026-10-17: One Piece Card Game display förbeställ",
    "status": "blockiert",
+   "vertrauen": "ungeprueft"
+  },
+  "arcanecafe": {
+   "basis_url": "https://arcanecafe.com",
+   "domain": "arcanecafe.com",
+   "entdeckung": [
+    {
+     "art": "woo_api",
+     "url": "https://arcanecafe.com/wp-json/wc/store/v1/products?search=naruto&per_page=50"
+    },
+    {
+     "art": "woo_neueste",
+     "url": "https://arcanecafe.com/wp-json/wc/store/v1/products?orderby=date&order=desc&per_page=50"
+    },
+    {
+     "art": "shopsuche",
+     "url": "https://arcanecafe.com/?s=naruto&post_type=product"
+    },
+    {
+     "art": "kategorie_naruto",
+     "url": "https://arcanecafe.com/product/naruto-card-game-double-pack-set-vol-1-dp01-dp-01-english/"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://arcanecafe.com/table-reservations/"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://arcanecafe.com/product-category/pre-order/"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://arcanecafe.com/events/one-piece-tcg-tuesday-tournament/"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://arcanecafe.com/events/union-arena-tcg-wednesday-tournaments/"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://arcanecafe.com/sitemap_index.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-21T10:41:03+00:00",
+   "fake_check": {
+    "domain_alter_tage": 4065,
+    "punkte": 0,
+    "signale": [],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-21T10:41:03+00:00",
+   "gruende": [
+    "Land unbekannt (keine Länder-Domain, keine Shopdaten, keine USt-ID)"
+   ],
+   "id": "arcanecafe",
+   "impressum_url": null,
+   "land": "?",
+   "land_quelle": "Domain-Endung",
+   "name": "arcanecafe.com",
+   "naruto_erwaehnt": true,
+   "plattform": "woocommerce",
+   "quelle": "Brave-Suche 2026-12-21: \"Naruto Card Game\" Bandai pre-order booster box",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://arcanecafe.com/sitemap_index.xml"
+   ],
+   "status": "ungeeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "gundam",
+    "magic: the gathering",
+    "naruto",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "tcg",
+    "trading card",
+    "union arena"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "vermutlich",
+   "versand_de_quelle": "https://arcanecafe.com/shipping-refund-and-returns-information/ nennt EU/international",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": false,
+    "nennt_eu": true
+   },
+   "versand_url": "https://arcanecafe.com/shipping-refund-and-returns-information/",
    "vertrauen": "ungeprueft"
   },
   "arcanumfumetteria": {
@@ -10646,6 +10735,92 @@
     "nennt_eu": false
    },
    "versand_url": "https://daesu-cards.de/policies/shipping-policy",
+   "vertrauen": "vorgeprueft",
+   "waehrung": "EUR"
+  },
+  "dctrading": {
+   "basis_url": "https://dctrading.at",
+   "domain": "dctrading.at",
+   "entdeckung": [
+    {
+     "art": "shopify_neueste",
+     "url": "https://dctrading.at/products.json?limit=100"
+    },
+    {
+     "art": "shopify_katalog",
+     "url": "https://dctrading.at/products.json?limit=250"
+    },
+    {
+     "art": "kategorie_naruto",
+     "url": "https://dctrading.at/collections/naruto-mythos-tcg"
+    },
+    {
+     "art": "kategorie_naruto",
+     "url": "https://dctrading.at/collections/naruto-mythos-tcg/Booster-Displays"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://dctrading.at/collections/one-piece/Booster-Displays"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://dctrading.at/collections/one-piece/Starter-Decks"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://dctrading.at/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-21T10:41:03+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 0,
+    "signale": [],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-21T10:41:03+00:00",
+   "gruende": [],
+   "id": "dctrading",
+   "impressum": {
+    "beleg": "g Dao, Michael Ciplak, Rafaelo Sarmiento\\u003cbr\\u003e\\u003cbr\\u003eUID Nummer: ATU73212267\\u003cbr\\u003e\\u003cbr\\u003eBehörde gemä",
+    "rechtsform": null,
+    "register": true,
+    "ust_id": "ATU73212267"
+   },
+   "impressum_url": "https://dctrading.at/policies/contact-information",
+   "land": "AT",
+   "land_quelle": "Kandidatenliste",
+   "name": "dctrading.at",
+   "naruto_erwaehnt": true,
+   "plattform": "shopify",
+   "quelle": "Brave-Suche 2026-12-21: TCG Shop Österreich Booster Display",
+   "shop_land_meta": "AT",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://dctrading.at/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "display",
+    "dragon ball",
+    "gundam",
+    "lorcana",
+    "magic: the gathering",
+    "naruto",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "sammelkarten",
+    "tcg",
+    "yu-gi-oh",
+    "yugioh"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "ja",
+   "versand_de_quelle": "https://dctrading.at/meta.json (ships_to_countries)",
+   "versand_url": "https://dctrading.at/policies/shipping-policy",
    "vertrauen": "vorgeprueft",
    "waehrung": "EUR"
   },
@@ -34552,6 +34727,94 @@
    "versand_url": "https://pullastore.it/spedizioni/",
    "vertrauen": "ungeprueft"
   },
+  "pullgold": {
+   "basis_url": "https://pullgold.de",
+   "domain": "pullgold.de",
+   "entdeckung": [
+    {
+     "art": "woo_api",
+     "url": "https://pullgold.de/wp-json/wc/store/v1/products?search=naruto&per_page=50"
+    },
+    {
+     "art": "woo_neueste",
+     "url": "https://pullgold.de/wp-json/wc/store/v1/products?orderby=date&order=desc&per_page=50"
+    },
+    {
+     "art": "shopsuche",
+     "url": "https://pullgold.de/?post_type=product&s=naruto"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://pullgold.de/produktkategorie/vorbestellungen/"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://pullgold.de/produkt/one-piece-eb-06-east-blue-display-japanisch/"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://pullgold.de/produktkategorie/one-piece/"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://pullgold.de/produktkategorie/dragon-ball/"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://pullgold.de/sitemap_index.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-21T10:41:03+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 0,
+    "signale": [],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-21T10:41:03+00:00",
+   "gruende": [],
+   "id": "pullgold",
+   "impressum": {
+    "beleg": "land Vertretungsberechtigt: Adam Sosnowski Umsatzsteuer-Identifikationsnummer · DE443520507 Kontakt E-Mail: info@pullgold.de Telefo",
+    "rechtsform": "Inhaber",
+    "register": true,
+    "ust_id": "DE443520507"
+   },
+   "impressum_url": "https://pullgold.de/impressum/",
+   "land": "DE",
+   "land_quelle": "Kandidatenliste",
+   "name": "pullgold.de",
+   "naruto_erwaehnt": false,
+   "plattform": "woocommerce",
+   "quelle": "Brave-Suche 2026-12-21: One Piece Card Game Display Vorbestellung Shop",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://pullgold.de/sitemap_index.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "display",
+    "dragon ball",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "tcg",
+    "yu-gi-oh",
+    "yugioh"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "ja",
+   "versand_de_quelle": "Inlandshändler (Land DE)",
+   "versand_hinweise": {
+    "betrag_hinweis": "5,99 € (automatisch gelesen, unbestätigt)",
+    "nennt_deutschland": true,
+    "nennt_eu": false
+   },
+   "versand_url": "https://pullgold.de/versand-zahlung/",
+   "vertrauen": "vorgeprueft"
+  },
   "pullthebulltcg": {
    "basis_url": "https://pullthebull-tcg.at",
    "domain": "pullthebull-tcg.at",
@@ -38934,6 +39197,83 @@
    "versand_url": "https://speltrollet.se/policies/shipping-policy",
    "vertrauen": "ungeprueft",
    "waehrung": "SEK"
+  },
+  "spielbrett": {
+   "basis_url": "https://spielbrett.co.at",
+   "domain": "spielbrett.co.at",
+   "entdeckung": [
+    {
+     "art": "shopsuche",
+     "url": "https://spielbrett.co.at/search?search=naruto"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://spielbrett.co.at/Tabletop-Games/Gundam-Assemble/"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://spielbrett.co.at/Sammelkarten-und-TCG-s/One-Piece/"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://shop.spielbrett.biz/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-21T10:41:03+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 0,
+    "signale": [],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-21T10:41:03+00:00",
+   "gruende": [],
+   "id": "spielbrett",
+   "impressum": {
+    "beleg": "f Österreich Telefon: +436503037619 E-Mail: kontakt@spielbrett.co.at USt-IdNr.: ATU69641818 Die Europäische Kommission stellt eine",
+    "rechtsform": null,
+    "register": true,
+    "ust_id": "ATU69641818"
+   },
+   "impressum_url": "https://spielbrett.co.at/Footer/Information/Impressum/",
+   "land": "AT",
+   "land_quelle": "Kandidatenliste",
+   "name": "spielbrett.co.at",
+   "naruto_erwaehnt": false,
+   "plattform": "shopware",
+   "quelle": "Brave-Suche 2026-12-21: TCG Shop Österreich Booster Display",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://shop.spielbrett.biz/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "digimon",
+    "display",
+    "gundam",
+    "lorcana",
+    "magic: the gathering",
+    "mtg",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "sammelkarten",
+    "tcg",
+    "trading card",
+    "yu-gi-oh"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "vermutlich",
+   "versand_de_quelle": "https://spielbrett.co.at/Footer/Information/Versand-und-Zahlung/ nennt Deutschland",
+   "versand_hinweise": {
+    "betrag_hinweis": "9,99 € (automatisch gelesen, unbestätigt)",
+    "nennt_deutschland": true,
+    "nennt_eu": false
+   },
+   "versand_url": "https://spielbrett.co.at/Footer/Information/Versand-und-Zahlung/",
+   "vertrauen": "ungeprueft"
   },
   "spieleheldtcg": {
    "basis_url": "https://spieleheldtcg.at",
@@ -49263,16 +49603,16 @@
  },
  "version": 1,
  "zusammenfassung": {
-  "geeignet": 343,
-  "kandidaten": 821,
+  "geeignet": 346,
+  "kandidaten": 825,
   "land": {
-   "?": 158,
-   "AT": 34,
+   "?": 159,
+   "AT": 36,
    "BE": 31,
    "CA": 8,
    "CH": 37,
    "CN": 1,
-   "DE": 146,
+   "DE": 147,
    "DK": 1,
    "ES": 49,
    "EU": 12,
@@ -49296,8 +49636,8 @@
    "UK": 12,
    "US": 23
   },
-  "mit_entdeckungsweg": 343,
-  "naruto_erwaehnt": 228,
+  "mit_entdeckungsweg": 346,
+  "naruto_erwaehnt": 230,
   "plattform": {
    "?": 205,
    "ecwid": 1,
@@ -49309,28 +49649,28 @@
    "oxid": 3,
    "plentymarkets": 1,
    "prestashop": 4,
-   "shopify": 264,
-   "shopware": 8,
+   "shopify": 265,
+   "shopware": 9,
    "unbekannt": 243,
    "wix": 10,
-   "woocommerce": 55
+   "woocommerce": 57
   },
   "status": {
    "blockiert": 181,
-   "geeignet": 343,
+   "geeignet": 346,
    "nicht_erreichbar": 24,
-   "ungeeignet": 273
+   "ungeeignet": 274
   },
   "versand_de": {
    "?": 205,
-   "ja": 248,
+   "ja": 250,
    "nein": 57,
    "unbekannt": 269,
-   "vermutlich": 42
+   "vermutlich": 44
   },
   "vertrauen": {
-   "ungeprueft": 689,
-   "vorgeprueft": 132
+   "ungeprueft": 691,
+   "vorgeprueft": 134
   }
  }
 }
