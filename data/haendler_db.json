@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-21T10:42:46+00:00",
+ "aktualisiert": "2026-12-22T10:19:48+00:00",
  "haendler": {
   "1001hobbies": {
    "basis_url": "https://www.1001hobbies.es",
@@ -21415,6 +21415,94 @@
    "versand_de_quelle": "",
    "versand_url": null,
    "vertrauen": "ungeprueft"
+  },
+  "katascardshop": {
+   "basis_url": "https://katas-cardshop.de",
+   "domain": "katas-cardshop.de",
+   "entdeckung": [
+    {
+     "art": "shopify_neueste",
+     "url": "https://katas-cardshop.de/products.json?limit=100"
+    },
+    {
+     "art": "shopify_katalog",
+     "url": "https://katas-cardshop.de/products.json?limit=250"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://katas-cardshop.de/collections/alle-vorbestellungen/Vorbestellung"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://katas-cardshop.de/collections/vorbestellung-pokemon/Vorbestellung-Pokemon"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://katas-cardshop.de/collections/alle-onepiece-produkte/OnePiece"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://katas-cardshop.de/collections/one-piece/OP"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://katas-cardshop.de/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-22T10:19:31+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 0,
+    "signale": [],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-22T10:19:31+00:00",
+   "gruende": [],
+   "id": "katascardshop",
+   "impressum": {
+    "beleg": "\\u003cp\\u003eUmsatzsteuer-Identifikationsnummer gemäß §27 a Umsatzsteuergesetz: DE348294417\\u003c\\/p\\u003e\\n\\u003cp\\u003e\\u003cstro",
+    "rechtsform": null,
+    "register": true,
+    "ust_id": "DE348294417"
+   },
+   "impressum_url": "https://katas-cardshop.de/policies/legal-notice",
+   "land": "DE",
+   "land_quelle": "Kandidatenliste",
+   "name": "katas-cardshop.de",
+   "naruto_erwaehnt": false,
+   "plattform": "shopify",
+   "quelle": "Brave-Suche 2026-12-22: One Piece OP15 Display Vorbestellung",
+   "shop_land_meta": "DE",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://katas-cardshop.de/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "digimon",
+    "display",
+    "lorcana",
+    "magic: the gathering",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "sammelkarten",
+    "tcg",
+    "union arena",
+    "yu-gi-oh"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "ja",
+   "versand_de_quelle": "https://katas-cardshop.de/meta.json (ships_to_countries)",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": false,
+    "nennt_eu": false
+   },
+   "versand_url": "https://katas-cardshop.de/policies/shipping-policy",
+   "vertrauen": "vorgeprueft",
+   "waehrung": "EUR"
   },
   "kaufland": {
    "domain": "kaufland.de",
@@ -49603,8 +49691,8 @@
  },
  "version": 1,
  "zusammenfassung": {
-  "geeignet": 346,
-  "kandidaten": 825,
+  "geeignet": 347,
+  "kandidaten": 826,
   "land": {
    "?": 159,
    "AT": 36,
@@ -49612,7 +49700,7 @@
    "CA": 8,
    "CH": 37,
    "CN": 1,
-   "DE": 147,
+   "DE": 148,
    "DK": 1,
    "ES": 49,
    "EU": 12,
@@ -49636,7 +49724,7 @@
    "UK": 12,
    "US": 23
   },
-  "mit_entdeckungsweg": 346,
+  "mit_entdeckungsweg": 347,
   "naruto_erwaehnt": 230,
   "plattform": {
    "?": 205,
@@ -49649,7 +49737,7 @@
    "oxid": 3,
    "plentymarkets": 1,
    "prestashop": 4,
-   "shopify": 265,
+   "shopify": 266,
    "shopware": 9,
    "unbekannt": 243,
    "wix": 10,
@@ -49657,20 +49745,20 @@
   },
   "status": {
    "blockiert": 181,
-   "geeignet": 346,
+   "geeignet": 347,
    "nicht_erreichbar": 24,
    "ungeeignet": 274
   },
   "versand_de": {
    "?": 205,
-   "ja": 250,
+   "ja": 251,
    "nein": 57,
    "unbekannt": 269,
    "vermutlich": 44
   },
   "vertrauen": {
    "ungeprueft": 691,
-   "vorgeprueft": 134
+   "vorgeprueft": 135
   }
  }
 }
