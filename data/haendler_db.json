@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23T10:11:20+00:00",
+ "aktualisiert": "2026-12-24T10:28:19+00:00",
  "haendler": {
   "1001hobbies": {
    "basis_url": "https://www.1001hobbies.es",
@@ -2304,6 +2304,22 @@
    "versand_url": "https://area151.es/policies/shipping-policy",
    "vertrauen": "vorgeprueft",
    "waehrung": "EUR"
+  },
+  "arlytrading": {
+   "domain": "arlytrading.nl",
+   "entdeckung": [],
+   "erstmals_geprueft": "2026-12-24T10:27:59+00:00",
+   "geprueft_am": "2026-12-24T10:27:59+00:00",
+   "gruende": [
+    "Zugriff verweigert (HTTP 403)"
+   ],
+   "http_status": 403,
+   "id": "arlytrading",
+   "land": "NL",
+   "name": "arlytrading.nl",
+   "quelle": "Brave-Suche 2026-12-24: Naruto Card Game Bandai webshop",
+   "status": "blockiert",
+   "vertrauen": "ungeprueft"
   },
   "arte9": {
    "basis_url": "https://arte9.com",
@@ -24917,6 +24933,70 @@
    "versand_url": null,
    "vertrauen": "ungeprueft"
   },
+  "mangacomicsmarket": {
+   "basis_url": "https://www.mangacomicsmarket.it",
+   "domain": "mangacomicsmarket.it",
+   "entdeckung": [
+    {
+     "art": "kategorie_naruto",
+     "url": "https://www.mangacomicsmarket.it/catalogo/prodotti/nendoroid-naruto-gaara-10cm"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://www.mangacomicsmarket.it/catalogo/carte-collezionabili/one-piece-card-game"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://www.mangacomicsmarket.it/catalogo/carte-collezionabili/dragon-ball-super"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://www.mangacomicsmarket.it/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-24T10:27:59+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 1,
+    "signale": [
+     "Rechtstexte fehlen: agb, widerruf, datenschutz",
+     "Bewertungs-/Gütesiegel-Hinweis (positiv, nicht überprüft)"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-24T10:27:59+00:00",
+   "gruende": [],
+   "id": "mangacomicsmarket",
+   "impressum_url": null,
+   "land": "IT",
+   "land_quelle": "Kandidatenliste",
+   "name": "mangacomicsmarket.it",
+   "naruto_erwaehnt": true,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2026-12-24: Naruto Card Game Bandai preordine",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://www.mangacomicsmarket.it/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "digimon",
+    "dragon ball",
+    "magic: the gathering",
+    "naruto",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "tcg",
+    "yu-gi-oh"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "unbekannt",
+   "versand_de_quelle": "",
+   "versand_url": null,
+   "vertrauen": "ungeprueft"
+  },
   "mangaforever": {
    "basis_url": "https://www.mangaforever.net",
    "domain": "mangaforever.net",
@@ -37706,92 +37786,64 @@
    "vertrauen": "ungeprueft"
   },
   "shop2": {
-   "basis_url": "https://shop.otakusmafiaworld.fr",
-   "domain": "shop.otakusmafiaworld.fr",
+   "basis_url": "https://shop.bandainamco-am.com",
+   "domain": "shop.bandainamco-am.com",
    "entdeckung": [
     {
-     "art": "woo_api",
-     "url": "https://shop.otakusmafiaworld.fr/wp-json/wc/store/v1/products?search=naruto&per_page=50"
-    },
-    {
-     "art": "woo_neueste",
-     "url": "https://shop.otakusmafiaworld.fr/wp-json/wc/store/v1/products?orderby=date&order=desc&per_page=50"
-    },
-    {
-     "art": "shopsuche",
-     "url": "https://shop.otakusmafiaworld.fr/?post_type=product&s=naruto"
-    },
-    {
-     "art": "kategorie_naruto",
-     "url": "https://shop.otakusmafiaworld.fr/categorie-produit/nos-produits/cartes-a-collectionner/tcg-naruto/"
-    },
-    {
-     "art": "kategorie_naruto",
-     "url": "https://shop.otakusmafiaworld.fr/etiquette-produit/naruto/"
-    },
-    {
      "art": "kategorie_vorbestellung",
-     "url": "https://shop.otakusmafiaworld.fr/boutique-otakus-mafia-world/?statut=pre"
-    },
-    {
-     "art": "kategorie_vorbestellung",
-     "url": "https://shop.otakusmafiaworld.fr/categorie-produit/precommande/"
-    },
-    {
-     "art": "kategorie_neuheiten",
-     "url": "https://shop.otakusmafiaworld.fr/boutique-otakus-mafia-world/?orderby=date"
+     "url": "https://shop.bandainamco-am.com/news/detail/the-gundam-base-irvine-coming-soon"
     },
     {
      "art": "kategorie_bandai",
-     "url": "https://shop.otakusmafiaworld.fr/categorie-produit/nos-produits/cartes-a-collectionner/tcg-one-piece/"
+     "url": "https://shop.bandainamco-am.com/bandainamcocrossstoreus/"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://shop.bandainamco-am.com/gashapon-bandai-officialshop/"
     },
     {
      "art": "sitemap",
-     "url": "https://shop.otakusmafiaworld.fr/sitemap_index.xml"
+     "url": "https://shop.bandainamco-am.com/sitemap.xml"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://shop.bandainamco-am.com/sitemap.rss"
     }
    ],
-   "erstmals_geprueft": "2026-12-23T10:10:25+00:00",
+   "erstmals_geprueft": "2026-12-24T10:27:59+00:00",
    "fake_check": {
     "domain_alter_tage": null,
-    "punkte": 1,
+    "punkte": 3,
     "signale": [
-     "Rechtstexte fehlen: widerruf"
+     "Rechtstexte fehlen: agb, widerruf, datenschutz",
+     "keine Kontaktdaten auf Startseite/Impressum"
     ],
-    "stufe": "gering"
+    "stufe": "mittel"
    },
-   "geprueft_am": "2026-12-23T10:10:25+00:00",
-   "gruende": [],
-   "id": "shop2",
-   "impressum": {
-    "beleg": "légales Le site https://shop.otakusmafiaworld.fr est édité par Dylan Minot Num SIRET: 80936487000018 Num: SIREN: 809 364 870",
-    "rechtsform": "SARL",
-    "register": true,
-    "ust_id": null
-   },
-   "impressum_url": "https://shop.otakusmafiaworld.fr/mentions-legales/",
-   "land": "FR",
-   "land_quelle": "Kandidatenliste",
-   "name": "shop.otakusmafiaworld.fr",
-   "naruto_erwaehnt": true,
-   "plattform": "woocommerce",
-   "quelle": "Brave-Suche 2026-12-23: Naruto Card Game Bandai Shop",
-   "shop_merkmale": true,
-   "sitemaps": [
-    "https://shop.otakusmafiaworld.fr/sitemap_index.xml"
+   "geprueft_am": "2026-12-24T10:27:59+00:00",
+   "gruende": [
+    "Land unbekannt (keine Länder-Domain, keine Shopdaten, keine USt-ID)",
+    "kein erkennbares TCG-Sortiment auf der Startseite",
+    "keine Shop-Merkmale (Warenkorb/Kasse) – vermutlich News-Seite, Blog oder Magazin"
    ],
-   "status": "geeignet",
-   "tcg_bezug": true,
+   "id": "shop2",
+   "impressum_url": null,
+   "land": "?",
+   "land_quelle": "Domain-Endung",
+   "name": "shop.bandainamco-am.com",
+   "naruto_erwaehnt": false,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2026-10-21: One Piece Card Game Display Shop",
+   "shop_merkmale": false,
+   "sitemaps": [
+    "https://shop.bandainamco-am.com/sitemap.xml",
+    "https://shop.bandainamco-am.com/sitemap.rss"
+   ],
+   "status": "ungeeignet",
+   "tcg_bezug": false,
    "tcg_hinweise": [
-    "booster",
-    "display",
-    "dragon ball",
     "gundam",
-    "naruto",
-    "one piece",
-    "pokemon",
-    "pokémon",
-    "tcg",
-    "yu-gi-oh"
+    "one piece"
    ],
    "tdm_vorbehalt": false,
    "versand_de": "unbekannt",
@@ -44421,6 +44473,102 @@
    "vertrauen": "vorgeprueft",
    "waehrung": "EUR"
   },
+  "teostore": {
+   "basis_url": "https://teostore.it",
+   "domain": "teostore.it",
+   "entdeckung": [
+    {
+     "art": "shopify_neueste",
+     "url": "https://teostore.it/products.json?limit=100"
+    },
+    {
+     "art": "shopify_katalog",
+     "url": "https://teostore.it/products.json?limit=250"
+    },
+    {
+     "art": "kategorie_naruto",
+     "url": "https://teostore.it/en/collections/booster-box-naruto"
+    },
+    {
+     "art": "kategorie_naruto",
+     "url": "https://teostore.it/en/collections/bustine-naruto"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://teostore.it/en/collections/preordini"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://teostore.it/en/collections/preordini-pokemon"
+    },
+    {
+     "art": "kategorie_neuheiten",
+     "url": "https://teostore.it/en"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://teostore.it/en/collections/tin-one-piece"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://teostore.it/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-24T10:27:59+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 1,
+    "signale": [
+     "keine Kontaktdaten auf Startseite/Impressum"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-24T10:27:59+00:00",
+   "gruende": [],
+   "id": "teostore",
+   "impressum": {
+    "beleg": "data-end=\\\"462\\\"\\u003e[PIAZZA UGO FOSCOLO,2 FOGGIA 71121]\\u003c\\/strong\\u003e, P.IVA \\u003cstrong data-start=\\\"470\\\" data-en",
+    "rechtsform": null,
+    "register": true,
+    "ust_id": null
+   },
+   "impressum_url": "https://teostore.it/en/policies/legal-notice",
+   "land": "IT",
+   "land_quelle": "Kandidatenliste",
+   "name": "teostore.it",
+   "naruto_erwaehnt": true,
+   "plattform": "shopify",
+   "quelle": "Brave-Suche 2026-12-24: Naruto Card Game Bandai preordine",
+   "shop_land_meta": "IT",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://teostore.it/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "display",
+    "dragon ball",
+    "lorcana",
+    "naruto",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "tcg"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "ja",
+   "versand_de_quelle": "https://teostore.it/meta.json (ships_to_countries)",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": false,
+    "nennt_eu": true
+   },
+   "versand_url": "https://teostore.it/en/policies/shipping-policy",
+   "vertrauen": "vorgeprueft",
+   "waehrung": "EUR"
+  },
   "ternavo": {
    "basis_url": "https://ternavo.fr",
    "domain": "ternavo.fr",
@@ -48740,6 +48888,101 @@
    "versand_url": null,
    "vertrauen": "ungeprueft"
   },
+  "yonkaiberlin": {
+   "basis_url": "https://yonkaiberlin.de",
+   "domain": "yonkaiberlin.de",
+   "entdeckung": [
+    {
+     "art": "woo_api",
+     "url": "https://yonkaiberlin.de/wp-json/wc/store/v1/products?search=naruto&per_page=50"
+    },
+    {
+     "art": "woo_neueste",
+     "url": "https://yonkaiberlin.de/wp-json/wc/store/v1/products?orderby=date&order=desc&per_page=50"
+    },
+    {
+     "art": "shopsuche",
+     "url": "https://yonkaiberlin.de/sortiment/?q=naruto"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://yonkaiberlin.de/produkt/eb-06-east-blue-booster-box-vorbestellen/"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://yonkaiberlin.de/produkt/op-19-come-in-world-booster-box-vorbestellen/"
+    },
+    {
+     "art": "kategorie_neuheiten",
+     "url": "https://yonkaiberlin.de/sortiment/?sort=neu"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://yonkaiberlin.de/sortiment/one-piece/"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://yonkaiberlin.de/sortiment/dragon-ball/"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://yonkaiberlin.de/wp-sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-24T10:27:59+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 0,
+    "signale": [],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-24T10:27:59+00:00",
+   "gruende": [],
+   "id": "yonkaiberlin",
+   "impressum": {
+    "beleg": "unarajah (Inhaber) Unternehmensregistrierung: Umsatzsteuer-ID gemäß § 27a UStG: DE460618948 Alternative Streitbeilegung: Wir sind n",
+    "rechtsform": "Inhaber",
+    "register": true,
+    "ust_id": "DE460618948"
+   },
+   "impressum_url": "https://yonkaiberlin.de/impressum/",
+   "land": "DE",
+   "land_quelle": "Kandidatenliste",
+   "name": "yonkaiberlin.de",
+   "naruto_erwaehnt": false,
+   "plattform": "woocommerce",
+   "quelle": "Brave-Suche 2026-12-24: One Piece Card Game Display Vorbestellung",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://yonkaiberlin.de/wp-sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "display",
+    "dragon ball",
+    "gundam",
+    "lorcana",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "sammelkarten",
+    "tcg",
+    "trading card",
+    "yu-gi-oh"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "ja",
+   "versand_de_quelle": "Inlandshändler (Land DE)",
+   "versand_hinweise": {
+    "betrag_hinweis": "59,00 € (automatisch gelesen, unbestätigt)",
+    "nennt_deutschland": true,
+    "nennt_eu": false
+   },
+   "versand_url": "https://yonkaiberlin.de/zahlung-und-versand/",
+   "vertrauen": "vorgeprueft"
+  },
   "yonkotcg": {
    "basis_url": "https://yonko-tcg.com",
    "domain": "yonko-tcg.com",
@@ -50086,29 +50329,29 @@
  },
  "version": 1,
  "zusammenfassung": {
-  "geeignet": 350,
-  "kandidaten": 831,
+  "geeignet": 352,
+  "kandidaten": 835,
   "land": {
-   "?": 161,
+   "?": 162,
    "AT": 36,
    "BE": 31,
    "CA": 8,
    "CH": 37,
    "CN": 1,
-   "DE": 150,
+   "DE": 151,
    "DK": 1,
    "ES": 49,
    "EU": 12,
    "FI": 1,
-   "FR": 75,
+   "FR": 74,
    "GR": 2,
    "HR": 2,
    "HU": 1,
    "IE": 2,
-   "IT": 73,
+   "IT": 75,
    "JP": 6,
    "MX": 1,
-   "NL": 63,
+   "NL": 64,
    "NO": 1,
    "PL": 49,
    "PT": 1,
@@ -50119,10 +50362,10 @@
    "UK": 12,
    "US": 23
   },
-  "mit_entdeckungsweg": 350,
-  "naruto_erwaehnt": 234,
+  "mit_entdeckungsweg": 352,
+  "naruto_erwaehnt": 235,
   "plattform": {
-   "?": 205,
+   "?": 206,
    "ecwid": 1,
    "gambio": 1,
    "jtl": 6,
@@ -50132,28 +50375,28 @@
    "oxid": 3,
    "plentymarkets": 1,
    "prestashop": 4,
-   "shopify": 266,
+   "shopify": 267,
    "shopware": 9,
-   "unbekannt": 245,
+   "unbekannt": 247,
    "wix": 10,
    "woocommerce": 59
   },
   "status": {
-   "blockiert": 181,
-   "geeignet": 350,
+   "blockiert": 182,
+   "geeignet": 352,
    "nicht_erreichbar": 24,
-   "ungeeignet": 276
+   "ungeeignet": 277
   },
   "versand_de": {
-   "?": 205,
-   "ja": 253,
+   "?": 206,
+   "ja": 255,
    "nein": 57,
-   "unbekannt": 272,
+   "unbekannt": 273,
    "vermutlich": 44
   },
   "vertrauen": {
-   "ungeprueft": 694,
-   "vorgeprueft": 137
+   "ungeprueft": 696,
+   "vorgeprueft": 139
   }
  }
 }
