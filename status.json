@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T23:44:26+00:00",
+ "updated": "2026-12-25T23:48:38+00:00",
  "quelle": "github",
- "state": "alert",
+ "state": "checking",
  "current": null,
- "last_run": "2026-12-24T23:43:52+00:00",
- "run_seconds": 33.3,
+ "last_run": "2026-12-25T23:47:30+00:00",
+ "run_seconds": 67.5,
  "sites": [
   {
    "id": "produkt",
@@ -12,8 +12,8 @@
    "agent": "naruto",
    "status": "ok",
    "im_lauf": true,
-   "last_checked": "2026-12-24T23:44:19+00:00",
-   "detail": "227 Aufgaben, 35 mit Fehlern"
+   "last_checked": "2026-12-25T23:48:31+00:00",
+   "detail": "237 Aufgaben, 41 mit Fehlern"
   },
   {
    "id": "entdeckung",
@@ -21,16 +21,16 @@
    "agent": "naruto",
    "status": "ok",
    "im_lauf": true,
-   "last_checked": "2026-12-24T23:44:05+00:00",
-   "detail": "2118 Aufgaben, 98 mit Fehlern"
+   "last_checked": "2026-12-25T23:48:34+00:00",
+   "detail": "2137 Aufgaben, 108 mit Fehlern"
   },
   {
    "id": "op_restock",
    "name": "Restock",
    "agent": "onepiece",
    "status": "ok",
-   "im_lauf": false,
-   "last_checked": "2026-12-24T23:42:14+00:00",
+   "im_lauf": true,
+   "last_checked": "2026-12-25T23:48:37+00:00",
    "detail": "1 Aufgaben"
   },
   {
@@ -38,63 +38,63 @@
    "name": "Vorbestellung",
    "agent": "onepiece",
    "status": "ok",
-   "im_lauf": false,
-   "last_checked": "2026-12-24T23:42:14+00:00",
+   "im_lauf": true,
+   "last_checked": "2026-12-25T23:48:37+00:00",
    "detail": "1 Aufgaben"
   }
  ],
  "events": [
   {
-   "time": "2026-12-24T23:44:13+00:00",
-   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache EN; Produktart unklar (DOUBLE_PACK)): Naruto Card Game: Double P…"
-  },
-  {
-   "time": "2026-12-24T23:43:42+00:00",
-   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache EN; Produktart unklar (DOUBLE_PACK)): Naruto Card Game: Double P…"
-  },
-  {
-   "time": "2026-12-24T23:43:33+00:00",
-   "text": "FRUEHHINWEIS: Seite wirkt bestellbar, aber nicht bestätigt (kein Preis auf der Seite): Naruto Card Game – Booster Box ENTER…"
-  },
-  {
-   "time": "2026-12-24T23:43:28+00:00",
-   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache EN; Produktart unklar (DOUBLE_PACK)): Naruto Card Game DP-01 Dou…"
-  },
-  {
-   "time": "2026-12-24T23:43:27+00:00",
+   "time": "2026-12-25T23:48:29+00:00",
    "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
   },
   {
-   "time": "2026-12-24T23:42:46+00:00",
-   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache EN; Produktart unklar (DOUBLE_PACK)): Naruto Card Game: Double P…"
-  },
-  {
-   "time": "2026-12-24T23:41:53+00:00",
-   "text": "FRUEHHINWEIS: Seite wirkt bestellbar, aber nicht bestätigt (kein Preis auf der Seite): Naruto Card Game – Booster Box ENTER…"
-  },
-  {
-   "time": "2026-12-24T23:41:49+00:00",
-   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
-  },
-  {
-   "time": "2026-12-24T23:41:48+00:00",
+   "time": "2026-12-25T23:48:17+00:00",
    "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache EN; Produktart unklar (DOUBLE_PACK)): Naruto Card Game DP-01 Dou…"
   },
   {
-   "time": "2026-12-24T23:41:44+00:00",
+   "time": "2026-12-25T23:47:58+00:00",
+   "text": "FRUEHHINWEIS: Seite wirkt bestellbar, aber nicht bestätigt (kein Preis auf der Seite): Naruto Card Game – Booster Box ENTER…"
+  },
+  {
+   "time": "2026-12-25T23:47:51+00:00",
    "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache EN; Produktart unklar (DOUBLE_PACK)): Naruto Card Game: Double P…"
   },
   {
-   "time": "2026-12-24T23:41:13+00:00",
-   "text": "FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Display - Enter: UZUMAKI NARUTO! / …"
+   "time": "2026-12-25T23:47:39+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache EN; Produktart unklar (DOUBLE_PACK)): Naruto Card Game: Double P…"
   },
   {
-   "time": "2026-12-24T23:41:01+00:00",
+   "time": "2026-12-25T23:45:13+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
+  },
+  {
+   "time": "2026-12-25T23:45:04+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache EN; Produktart unklar (DOUBLE_PACK)): Naruto Card Game DP-01 Dou…"
+  },
+  {
+   "time": "2026-12-25T23:44:57+00:00",
+   "text": "FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Naruto Card Game: Sasuke Uchiha ST-…"
+  },
+  {
+   "time": "2026-12-25T23:44:47+00:00",
+   "text": "FRUEHHINWEIS: Seite wirkt bestellbar, aber nicht bestätigt (kein Preis auf der Seite): Naruto Card Game – Booster Box ENTER…"
+  },
+  {
+   "time": "2026-12-25T23:44:45+00:00",
    "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache EN; Produktart unklar (DOUBLE_PACK)): Naruto Card Game: Double P…"
+  },
+  {
+   "time": "2026-12-25T23:44:33+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache EN; Produktart unklar (DOUBLE_PACK)): Naruto Card Game: Double P…"
+  },
+  {
+   "time": "2026-12-25T23:43:31+00:00",
+   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon Tin-Box 30 Jahre Feelinara-…"
   }
  ],
  "naruto": {
-  "bestellbar": 21,
+  "bestellbar": 19,
   "guenstigste": {
    "titel": "Naruto Card Game ST-01 Starter Deck Naruto Uzumaki EN",
    "shop": "onytcg.it",
@@ -104,18 +104,18 @@
   }
  },
  "pokemon": {
-  "status": "catch",
-  "detail": "Neue passende Produktseite (über Sitemap gefunden – Seite evtl. schon länger online): Pok…",
-  "last_checked": "2026-12-24T23:42:29+00:00",
-  "aufgaben": 3185,
-  "bestellbar": 6,
-  "fang": "Neue passende Produktseite (über Sitemap gefunden – Seite evtl. schon länger online): Pokémon Premium-Kollektion 30 Jah…",
+  "status": "fishing",
+  "detail": "angelt nach Normalpreisen · 3347 Aufgaben, 8 zum Normalpreis bestellbar",
+  "last_checked": "2026-12-25T23:47:24+00:00",
+  "aufgaben": 3347,
+  "bestellbar": 8,
+  "fang": null,
   "test": false
  },
  "stats": {
-  "haendler": 346,
-  "aufgaben": 2346,
-  "aufgaben_mit_fehlern": 133,
+  "haendler": 348,
+  "aufgaben": 2375,
+  "aufgaben_mit_fehlern": 149,
   "push_problem": false
  }
 }
