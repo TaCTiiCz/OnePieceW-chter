@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-28T10:45:19+00:00",
+ "aktualisiert": "2026-12-28T11:39:01+00:00",
  "haendler": {
   "1001hobbies": {
    "basis_url": "https://www.1001hobbies.es",
@@ -13706,6 +13706,22 @@
    "versand_url": "https://eclair2carte.fr/policies/shipping-policy",
    "vertrauen": "ungeprueft",
    "waehrung": "EUR"
+  },
+  "eclipsetcg": {
+   "domain": "eclipsetcg.be",
+   "entdeckung": [],
+   "erstmals_geprueft": "2026-12-28T11:38:09+00:00",
+   "geprueft_am": "2026-12-28T11:38:09+00:00",
+   "gruende": [
+    "robots.txt nicht abrufbar (HTTP Netzwerkfehler)"
+   ],
+   "http_status": null,
+   "id": "eclipsetcg",
+   "land": "BE",
+   "name": "eclipsetcg.be",
+   "quelle": "Brave-Suche 2026-12-28: One Piece Card Game display voorbestellen",
+   "status": "blockiert",
+   "vertrauen": "ungeprueft"
   },
   "editioncollector": {
    "domain": "editioncollector.fr",
@@ -39717,6 +39733,59 @@
    "versand_url": null,
    "vertrauen": "ungeprueft"
   },
+  "ripmaster": {
+   "basis_url": "https://www.ripmaster.com",
+   "domain": "ripmaster.com",
+   "entdeckung": [
+    {
+     "art": "kategorie_bandai",
+     "url": "https://www.ripmaster.com/one-piece-mystery-boxes"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://www.ripmaster.com/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-28T11:38:09+00:00",
+   "fake_check": {
+    "domain_alter_tage": 4765,
+    "punkte": 1,
+    "signale": [
+     "Rechtstexte fehlen: widerruf"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-28T11:38:09+00:00",
+   "gruende": [
+    "Land unbekannt (keine Länder-Domain, keine Shopdaten, keine USt-ID)"
+   ],
+   "id": "ripmaster",
+   "impressum_url": null,
+   "land": "?",
+   "land_quelle": "Domain-Endung",
+   "name": "ripmaster.com",
+   "naruto_erwaehnt": false,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2026-12-28: One Piece TCG booster box EU buy Europe",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://www.ripmaster.com/sitemap.xml"
+   ],
+   "status": "ungeeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "lorcana",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "trading card"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "unbekannt",
+   "versand_de_quelle": "",
+   "versand_url": null,
+   "vertrauen": "ungeprueft"
+  },
   "riseofgunpla": {
    "basis_url": "https://riseofgunpla.com",
    "domain": "riseofgunpla.com",
@@ -49663,6 +49732,102 @@
    "vertrauen": "ungeprueft",
    "waehrung": "EUR"
   },
+  "thetoytemple": {
+   "basis_url": "https://www.thetoytemple.com",
+   "domain": "thetoytemple.com",
+   "entdeckung": [
+    {
+     "art": "shopify_neueste",
+     "url": "https://www.thetoytemple.com/products.json?limit=100"
+    },
+    {
+     "art": "shopify_katalog",
+     "url": "https://www.thetoytemple.com/products.json?limit=250"
+    },
+    {
+     "art": "kategorie_naruto",
+     "url": "https://www.thetoytemple.com/collections/naruto-items"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://www.thetoytemple.com/collections/pre-orders"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://www.thetoytemple.com/collections/pre-orders?sort_by=best-selling"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://www.thetoytemple.com/collections/one-piece-tcg"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://www.thetoytemple.com/collections/dragon-ball-tcg-1"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://www.thetoytemple.com/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-28T11:38:09+00:00",
+   "fake_check": {
+    "domain_alter_tage": 2869,
+    "punkte": 2,
+    "signale": [
+     "Rechtstexte fehlen: agb",
+     "keine Kontaktdaten auf Startseite/Impressum"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-28T11:38:09+00:00",
+   "gruende": [
+    "Land US nicht in Europa"
+   ],
+   "id": "thetoytemple",
+   "impressum": {
+    "fehler": "Seite nicht gefunden (404)"
+   },
+   "impressum_url": "https://www.thetoytemple.com/policies/legal-notice",
+   "land": "US",
+   "land_quelle": "Shopify-Shopdaten (meta.json)",
+   "name": "thetoytemple.com",
+   "naruto_erwaehnt": true,
+   "plattform": "shopify",
+   "quelle": "Brave-Suche 2026-12-28: One Piece TCG booster box EU restock",
+   "shop_land_meta": "US",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://www.thetoytemple.com/sitemap.xml"
+   ],
+   "status": "ungeeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "digimon",
+    "display",
+    "dragon ball",
+    "magic: the gathering",
+    "naruto",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "tcg",
+    "trading card",
+    "union arena",
+    "yu-gi-oh"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "ja",
+   "versand_de_quelle": "https://www.thetoytemple.com/meta.json (ships_to_countries)",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": false,
+    "nennt_eu": true
+   },
+   "versand_url": "https://www.thetoytemple.com/policies/shipping-policy",
+   "vertrauen": "ungeprueft",
+   "waehrung": "USD"
+  },
   "theuncommonshop": {
    "basis_url": "https://theuncommonshop.ch",
    "domain": "theuncommonshop.ch",
@@ -54556,6 +54721,85 @@
    "vertrauen": "vorgeprueft",
    "waehrung": "EUR"
   },
+  "zenpaneu": {
+   "basis_url": "https://zenpan-eu.com",
+   "domain": "zenpan-eu.com",
+   "entdeckung": [
+    {
+     "art": "shopify_neueste",
+     "url": "https://zenpan-eu.com/products.json?limit=100"
+    },
+    {
+     "art": "shopify_katalog",
+     "url": "https://zenpan-eu.com/products.json?limit=250"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://zenpan-eu.com/collections/dragon-ball-super-tcg"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://zenpan-eu.com/collections/one-piece-tcg"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://zenpan-eu.com/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-28T11:38:09+00:00",
+   "fake_check": {
+    "domain_alter_tage": 907,
+    "punkte": 0,
+    "signale": [],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-28T11:38:09+00:00",
+   "gruende": [],
+   "id": "zenpaneu",
+   "impressum": {
+    "beleg": "cbr\\u003eSales tax identification number according to §27a Value Added Tax Act: DE400286104\\u003c\\/p\\u003e\\n\\u003c!----\\u003e\",\"cre",
+    "rechtsform": "GmbH",
+    "register": false,
+    "ust_id": "DE400286104"
+   },
+   "impressum_url": "https://zenpan-eu.com/policies/legal-notice",
+   "land": "PT",
+   "land_quelle": "Shopify-Shopdaten (meta.json)",
+   "name": "zenpan-eu.com",
+   "naruto_erwaehnt": false,
+   "plattform": "shopify",
+   "quelle": "Brave-Suche 2026-12-28: One Piece TCG booster box EU buy Europe",
+   "shop_land_meta": "PT",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://zenpan-eu.com/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "dragon ball",
+    "gundam",
+    "lorcana",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "tcg",
+    "trading card",
+    "union arena"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "ja",
+   "versand_de_quelle": "https://zenpan-eu.com/meta.json (ships_to_countries)",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": true,
+    "nennt_eu": true
+   },
+   "versand_url": "https://zenpan-eu.com/pages/shipping-policy",
+   "vertrauen": "vorgeprueft",
+   "waehrung": "EUR"
+  },
   "zillerstore": {
    "basis_url": "https://zillerstore.it",
    "domain": "zillerstore.it",
@@ -55254,12 +55498,12 @@
  },
  "version": 1,
  "zusammenfassung": {
-  "geeignet": 400,
-  "kandidaten": 845,
+  "geeignet": 401,
+  "kandidaten": 849,
   "land": {
-   "?": 162,
+   "?": 163,
    "AT": 36,
-   "BE": 32,
+   "BE": 33,
    "CA": 8,
    "CH": 38,
    "CN": 1,
@@ -55279,18 +55523,18 @@
    "NL": 65,
    "NO": 1,
    "PL": 49,
-   "PT": 1,
+   "PT": 2,
    "RO": 1,
    "SE": 29,
    "SI": 2,
    "TW": 1,
    "UK": 12,
-   "US": 24
+   "US": 25
   },
-  "mit_entdeckungsweg": 400,
-  "naruto_erwaehnt": 265,
+  "mit_entdeckungsweg": 401,
+  "naruto_erwaehnt": 266,
   "plattform": {
-   "?": 130,
+   "?": 131,
    "ecwid": 2,
    "gambio": 2,
    "jtl": 9,
@@ -55300,28 +55544,28 @@
    "oxid": 2,
    "plentymarkets": 1,
    "prestashop": 6,
-   "shopify": 274,
+   "shopify": 276,
    "shopware": 10,
-   "unbekannt": 279,
+   "unbekannt": 280,
    "wix": 10,
    "woocommerce": 92
   },
   "status": {
-   "blockiert": 116,
-   "geeignet": 400,
+   "blockiert": 117,
+   "geeignet": 401,
    "nicht_erreichbar": 14,
-   "ungeeignet": 315
+   "ungeeignet": 317
   },
   "versand_de": {
-   "?": 130,
-   "ja": 272,
+   "?": 131,
+   "ja": 274,
    "nein": 58,
-   "unbekannt": 332,
+   "unbekannt": 333,
    "vermutlich": 53
   },
   "vertrauen": {
-   "ungeprueft": 692,
-   "vorgeprueft": 153
+   "ungeprueft": 695,
+   "vorgeprueft": 154
   }
  }
 }
