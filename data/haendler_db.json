@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-29T11:05:46+00:00",
+ "aktualisiert": "2026-12-30T10:50:26+00:00",
  "haendler": {
   "1001hobbies": {
    "basis_url": "https://www.1001hobbies.es",
@@ -1074,6 +1074,103 @@
    },
    "versand_url": "https://ajogar.es/policies/shipping-policy",
    "vertrauen": "ungeprueft",
+   "waehrung": "EUR"
+  },
+  "akashicards": {
+   "basis_url": "https://akashicards.de",
+   "domain": "akashicards.de",
+   "entdeckung": [
+    {
+     "art": "shopify_neueste",
+     "url": "https://akashicards.de/products.json?limit=100"
+    },
+    {
+     "art": "shopify_katalog",
+     "url": "https://akashicards.de/products.json?limit=250"
+    },
+    {
+     "art": "kategorie_naruto",
+     "url": "https://akashicards.de/collections/%F0%9F%8D%A5-naruto-mythos"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://akashicards.de/collections/preorders"
+    },
+    {
+     "art": "kategorie_neuheiten",
+     "url": "https://akashicards.de/collections/%E2%9C%A8-neu-eingetroffen"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://akashicards.de/collections/one-piece-japanisch"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://akashicards.de/collections/one-piece-englisch"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://akashicards.de/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-30T10:49:40+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 1,
+    "signale": [
+     "keine Kontaktdaten auf Startseite/Impressum"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-30T10:49:40+00:00",
+   "gruende": [],
+   "id": "akashicards",
+   "impressum": {
+    "beleg": "\\u003c\\/svg\\u003e\\u003c\\/span\\u003e\\u003c\\/a\\u003e\\u003c\\/p\\u003e\\n\\u003cp\\u003eUmsatzsteuer-Identifikationsnummer gemäß § 27a UStG:",
+    "rechtsform": null,
+    "register": true,
+    "ust_id": null
+   },
+   "impressum_url": "https://akashicards.de/policies/legal-notice",
+   "land": "DE",
+   "land_quelle": "Kandidatenliste",
+   "name": "akashicards.de",
+   "naruto_erwaehnt": true,
+   "plattform": "shopify",
+   "quelle": "Brave-Suche 2026-12-30: Gundam Card Game Booster Display kaufen",
+   "shop_land_meta": "DE",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://akashicards.de/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "display",
+    "dragon ball",
+    "gundam",
+    "lorcana",
+    "magic: the gathering",
+    "naruto",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "sammelkarten",
+    "tcg",
+    "trading card",
+    "yu-gi-oh"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "ja",
+   "versand_de_quelle": "https://akashicards.de/meta.json (ships_to_countries)",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": true,
+    "nennt_eu": true
+   },
+   "versand_url": "https://akashicards.de/policies/shipping-policy",
+   "vertrauen": "vorgeprueft",
    "waehrung": "EUR"
   },
   "aleplanszowki": {
@@ -23851,6 +23948,84 @@
    "vertrauen": "ungeprueft",
    "waehrung": "CAD"
   },
+  "kardz": {
+   "basis_url": "https://kardz.eu",
+   "domain": "kardz.eu",
+   "entdeckung": [
+    {
+     "art": "shopify_neueste",
+     "url": "https://kardz.eu/products.json?limit=100"
+    },
+    {
+     "art": "shopify_katalog",
+     "url": "https://kardz.eu/products.json?limit=250"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://kardz.eu/collections/one-piece-booster-boxes"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://kardz.eu/collections/dragon-ball-super-booster-boxes"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://kardz.eu/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-30T10:49:40+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 0,
+    "signale": [],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-30T10:49:40+00:00",
+   "gruende": [],
+   "id": "kardz",
+   "impressum": {
+    "beleg": "KVK) number: 58248188\\u003c\\/li\\u003e\\n\\u003cli\\u003eVAT identification number: NL002318636B56\\u003c\\/li\\u003e\\n\\u003c\\/ul\\u003e\\n\\u00",
+    "rechtsform": null,
+    "register": true,
+    "ust_id": "NL002318636B56"
+   },
+   "impressum_url": "https://kardz.eu/policies/legal-notice",
+   "land": "NL",
+   "land_quelle": "Shopify-Shopdaten (meta.json)",
+   "name": "kardz.eu",
+   "naruto_erwaehnt": false,
+   "plattform": "shopify",
+   "quelle": "Brave-Suche 2026-12-30: One Piece Booster Box kaufen",
+   "shop_land_meta": "NL",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://kardz.eu/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "display",
+    "dragon ball",
+    "lorcana",
+    "magic: the gathering",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "trading card"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "ja",
+   "versand_de_quelle": "https://kardz.eu/meta.json (ships_to_countries)",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": true,
+    "nennt_eu": false
+   },
+   "versand_url": "https://kardz.eu/pages/shipping",
+   "vertrauen": "vorgeprueft",
+   "waehrung": "EUR"
+  },
   "kartenheinz": {
    "basis_url": "https://kartenheinz.de",
    "domain": "kartenheinz.de",
@@ -29641,6 +29816,83 @@
    "versand_de": "unbekannt",
    "versand_de_quelle": "",
    "versand_url": null,
+   "vertrauen": "ungeprueft"
+  },
+  "mintery": {
+   "basis_url": "https://mintery.at",
+   "domain": "mintery.at",
+   "entdeckung": [
+    {
+     "art": "woo_api",
+     "url": "https://mintery.at/wp-json/wc/store/v1/products?search=naruto&per_page=50"
+    },
+    {
+     "art": "woo_neueste",
+     "url": "https://mintery.at/wp-json/wc/store/v1/products?orderby=date&order=desc&per_page=50"
+    },
+    {
+     "art": "shopsuche",
+     "url": "https://mintery.at/?post_type=product&dgwt_wcas=1&s=naruto"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://mintery.at/produktkategorie/vorbestellungen/"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://mintery.at/sitemap_index.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-30T10:49:40+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 0,
+    "signale": [],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-30T10:49:40+00:00",
+   "gruende": [],
+   "id": "mintery",
+   "impressum": {
+    "beleg": "on: +43 681 10602301 E-Mail: info@mintery.at Umsatzsteuer-Identifikationsnummer ATU83545237 Kammerzugehörigkeit Wirtschaftskammer Ö",
+    "rechtsform": "GmbH",
+    "register": true,
+    "ust_id": "ATU83545237"
+   },
+   "impressum_url": "https://mintery.at/impressum/",
+   "land": "AT",
+   "land_quelle": "Kandidatenliste",
+   "name": "mintery.at",
+   "naruto_erwaehnt": false,
+   "plattform": "woocommerce",
+   "quelle": "Brave-Suche 2026-12-30: TCG Shop Österreich Booster Display",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://mintery.at/sitemap_index.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "display",
+    "lorcana",
+    "magic: the gathering",
+    "mtg",
+    "pokémon",
+    "sammelkarten",
+    "tcg",
+    "trading card",
+    "yu-gi-oh"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "vermutlich",
+   "versand_de_quelle": "https://mintery.at/zahlung-und-versand/ nennt EU/international",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": false,
+    "nennt_eu": true
+   },
+   "versand_url": "https://mintery.at/zahlung-und-versand/",
    "vertrauen": "ungeprueft"
   },
   "mirabiliastore": {
@@ -50749,6 +51001,52 @@
    "versand_url": "https://toywiz.com/holiday-shipping-tips/",
    "vertrauen": "ungeprueft"
   },
+  "tpkhobbygames": {
+   "basis_url": "https://tpkhobbygames.com",
+   "domain": "tpkhobbygames.com",
+   "entdeckung": [
+    {
+     "art": "sitemap",
+     "url": "https://tpkhobbygames.com/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-30T10:49:40+00:00",
+   "fake_check": {
+    "domain_alter_tage": 1129,
+    "punkte": 3,
+    "signale": [
+     "Rechtstexte fehlen: agb, widerruf, datenschutz",
+     "keine Kontaktdaten auf Startseite/Impressum"
+    ],
+    "stufe": "mittel"
+   },
+   "geprueft_am": "2026-12-30T10:49:40+00:00",
+   "gruende": [
+    "Land unbekannt (keine Länder-Domain, keine Shopdaten, keine USt-ID)",
+    "kein erkennbares TCG-Sortiment auf der Startseite",
+    "keine Shop-Merkmale (Warenkorb/Kasse) – vermutlich News-Seite, Blog oder Magazin"
+   ],
+   "id": "tpkhobbygames",
+   "impressum_url": null,
+   "land": "?",
+   "land_quelle": "Domain-Endung",
+   "name": "tpkhobbygames.com",
+   "naruto_erwaehnt": false,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2026-12-30: Naruto Card Game Bandai preventa",
+   "shop_merkmale": false,
+   "sitemaps": [
+    "https://tpkhobbygames.com/sitemap.xml"
+   ],
+   "status": "ungeeignet",
+   "tcg_bezug": false,
+   "tcg_hinweise": [],
+   "tdm_vorbehalt": false,
+   "versand_de": "unbekannt",
+   "versand_de_quelle": "",
+   "versand_url": null,
+   "vertrauen": "ungeprueft"
+  },
   "trackalacker": {
    "basis_url": "https://www.trackalacker.com:443",
    "domain": "trackalacker.com",
@@ -55530,16 +55828,16 @@
  },
  "version": 1,
  "zusammenfassung": {
-  "geeignet": 401,
-  "kandidaten": 851,
+  "geeignet": 404,
+  "kandidaten": 855,
   "land": {
-   "?": 165,
-   "AT": 36,
+   "?": 166,
+   "AT": 37,
    "BE": 33,
    "CA": 8,
    "CH": 38,
    "CN": 1,
-   "DE": 151,
+   "DE": 152,
    "DK": 1,
    "ES": 50,
    "EU": 13,
@@ -55552,7 +55850,7 @@
    "IT": 75,
    "JP": 7,
    "MX": 1,
-   "NL": 65,
+   "NL": 66,
    "NO": 1,
    "PL": 49,
    "PT": 2,
@@ -55563,8 +55861,8 @@
    "UK": 12,
    "US": 25
   },
-  "mit_entdeckungsweg": 401,
-  "naruto_erwaehnt": 266,
+  "mit_entdeckungsweg": 404,
+  "naruto_erwaehnt": 267,
   "plattform": {
    "?": 133,
    "ecwid": 2,
@@ -55576,28 +55874,28 @@
    "oxid": 2,
    "plentymarkets": 1,
    "prestashop": 6,
-   "shopify": 276,
+   "shopify": 278,
    "shopware": 10,
-   "unbekannt": 280,
+   "unbekannt": 281,
    "wix": 10,
-   "woocommerce": 92
+   "woocommerce": 93
   },
   "status": {
    "blockiert": 119,
-   "geeignet": 401,
+   "geeignet": 404,
    "nicht_erreichbar": 14,
-   "ungeeignet": 317
+   "ungeeignet": 318
   },
   "versand_de": {
    "?": 133,
-   "ja": 274,
+   "ja": 276,
    "nein": 58,
-   "unbekannt": 333,
-   "vermutlich": 53
+   "unbekannt": 334,
+   "vermutlich": 54
   },
   "vertrauen": {
-   "ungeprueft": 697,
-   "vorgeprueft": 154
+   "ungeprueft": 699,
+   "vorgeprueft": 156
   }
  }
 }
