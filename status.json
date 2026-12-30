@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T23:54:29+00:00",
+ "updated": "2026-12-30T23:52:46+00:00",
  "quelle": "github",
- "state": "checking",
+ "state": "alert",
  "current": null,
- "last_run": "2026-12-29T23:52:15+00:00",
- "run_seconds": 133.5,
+ "last_run": "2026-12-30T23:49:22+00:00",
+ "run_seconds": 203.9,
  "sites": [
   {
    "id": "produkt",
@@ -12,8 +12,8 @@
    "agent": "naruto",
    "status": "error",
    "im_lauf": true,
-   "last_checked": "2026-12-29T23:53:08+00:00",
-   "detail": "89 von 286 Aufgaben mit Fehlern"
+   "last_checked": "2026-12-30T23:50:29+00:00",
+   "detail": "82 von 285 Aufgaben mit Fehlern"
   },
   {
    "id": "entdeckung",
@@ -21,16 +21,16 @@
    "agent": "naruto",
    "status": "ok",
    "im_lauf": true,
-   "last_checked": "2026-12-29T23:53:47+00:00",
-   "detail": "2446 Aufgaben, 119 mit Fehlern"
+   "last_checked": "2026-12-30T23:52:10+00:00",
+   "detail": "2464 Aufgaben, 146 mit Fehlern"
   },
   {
    "id": "op_restock",
    "name": "Restock",
    "agent": "onepiece",
    "status": "ok",
-   "im_lauf": false,
-   "last_checked": "2026-12-29T23:52:04+00:00",
+   "im_lauf": true,
+   "last_checked": "2026-12-30T23:52:46+00:00",
    "detail": "1 Aufgaben"
   },
   {
@@ -38,63 +38,63 @@
    "name": "Vorbestellung",
    "agent": "onepiece",
    "status": "ok",
-   "im_lauf": false,
-   "last_checked": "2026-12-29T23:52:04+00:00",
+   "im_lauf": true,
+   "last_checked": "2026-12-30T23:52:46+00:00",
    "detail": "1 Aufgaben"
   }
  ],
  "events": [
   {
-   "time": "2026-12-29T23:53:31+00:00",
-   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon - 30th Celebration - Pokémo…"
+   "time": "2026-12-30T23:50:29+00:00",
+   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokemon 30th Celebration - Elite Tr…"
   },
   {
-   "time": "2026-12-29T23:53:31+00:00",
-   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon · 30th Celebration - Mini T…"
+   "time": "2026-12-30T23:50:29+00:00",
+   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokemon 30 Jahre - Poster Kollektio…"
   },
   {
-   "time": "2026-12-29T23:53:31+00:00",
-   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon · 30th Celebration - Mewtwo…"
+   "time": "2026-12-30T23:50:29+00:00",
+   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokemon 30 Jahre - Ordner Kollektio…"
   },
   {
-   "time": "2026-12-29T23:53:31+00:00",
-   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon · 30th Celebration - Tech S…"
+   "time": "2026-12-30T23:50:29+00:00",
+   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokemon 30 Jahre - Booster Bundle (…"
   },
   {
-   "time": "2026-12-29T23:53:31+00:00",
-   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon · 30th Celebration - Mini T…"
+   "time": "2026-12-30T23:50:29+00:00",
+   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokemon 30 Jahre - Ordner Kollektio…"
   },
   {
-   "time": "2026-12-29T23:53:31+00:00",
-   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon · 30th Celebration - Binder…"
+   "time": "2026-12-30T23:50:26+00:00",
+   "text": "FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: CAJA 24 SOBRES NARUTO CARD GAME NT0…"
   },
   {
-   "time": "2026-12-29T23:53:03+00:00",
-   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
-  },
-  {
-   "time": "2026-12-29T23:52:39+00:00",
-   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache EN; Produktart unklar (DOUBLE_PACK)): Naruto Card Game DP-01 Dou…"
-  },
-  {
-   "time": "2026-12-29T23:52:25+00:00",
+   "time": "2026-12-30T23:50:23+00:00",
    "text": "FRUEHHINWEIS: Seite wirkt bestellbar, aber nicht bestätigt (kein Preis auf der Seite): Naruto Card Game – Booster Box ENTER…"
   },
   {
-   "time": "2026-12-29T23:51:11+00:00",
-   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon 30th Celebration Binder Col…"
+   "time": "2026-12-30T23:50:19+00:00",
+   "text": "FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Naruto Card Game NT-01 «Enter: Naru…"
   },
   {
-   "time": "2026-12-29T23:51:11+00:00",
-   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon 30th Celebration Greninja e…"
+   "time": "2026-12-30T23:50:17+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache UNBEKANNT; Produktart unklar (UNBEKANNT)): Official Sac Cabas - …"
   },
   {
-   "time": "2026-12-29T23:51:11+00:00",
-   "text": "🎴 FEHLER: Abruf fehlgeschlagen (3x in Folge) – Status UNBEKANNT, NICHT ausverkauft: Pokémon 30th Celebration Ultra-Prem…"
+   "time": "2026-12-30T23:49:35+00:00",
+   "text": "FRUEHHINWEIS: Bestellbar, aber Zuordnung unsicher (Sprache EN; Produktart unklar (DOUBLE_PACK)): Naruto Card Game DP-01 Dou…"
+  },
+  {
+   "time": "2026-12-30T23:46:33+00:00",
+   "text": "🎴 UNGEPRUEFTER_HINWEIS: Neue passende Produktseite (über Sitemap gefunden – Seite evtl. schon länger online): Pokémon TCG Ditto Premi…"
+  },
+  {
+   "time": "2026-12-30T23:46:30+00:00",
+   "text": "🎴 UNGEPRUEFTER_HINWEIS: Neue passende Produktseite (über Sitemap gefunden – Seite evtl. schon länger online): Pokémon TCG 6er Booster…"
   }
  ],
  "naruto": {
-  "bestellbar": 22,
+  "bestellbar": 15,
   "guenstigste": {
    "titel": "Naruto Card Game ST-01 Starter Deck Naruto Uzumaki EN",
    "shop": "onytcg.it",
@@ -104,18 +104,18 @@
   }
  },
  "pokemon": {
-  "status": "fishing",
-  "detail": "angelt nach Normalpreisen · 4576 Aufgaben, 23 zum Normalpreis bestellbar",
-  "last_checked": "2026-12-29T23:54:04+00:00",
-  "aufgaben": 4576,
-  "bestellbar": 23,
-  "fang": null,
+  "status": "catch",
+  "detail": "Neue passende Produktseite (über Sitemap gefunden – Seite evtl. schon länger online): Pok…",
+  "last_checked": "2026-12-30T23:51:01+00:00",
+  "aufgaben": 4636,
+  "bestellbar": 25,
+  "fang": "Neue passende Produktseite (über Sitemap gefunden – Seite evtl. schon länger online): Pokémon TCG Ditto Premium Collect…",
   "test": false
  },
  "stats": {
-  "haendler": 394,
-  "aufgaben": 2733,
-  "aufgaben_mit_fehlern": 208,
+  "haendler": 397,
+  "aufgaben": 2750,
+  "aufgaben_mit_fehlern": 228,
   "push_problem": false
  }
 }
