@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-30T10:50:26+00:00",
+ "aktualisiert": "2026-12-31T11:03:53+00:00",
  "haendler": {
   "1001hobbies": {
    "basis_url": "https://www.1001hobbies.es",
@@ -1544,6 +1544,86 @@
    "quelle": "Brave-Suche 2026-11-08: One Piece Card Game Display kaufen",
    "status": "blockiert",
    "vertrauen": "ungeprueft"
+  },
+  "animany": {
+   "basis_url": "https://animany.de",
+   "domain": "animany.de",
+   "entdeckung": [
+    {
+     "art": "woo_api",
+     "url": "https://animany.de/wp-json/wc/store/v1/products?search=naruto&per_page=50"
+    },
+    {
+     "art": "woo_neueste",
+     "url": "https://animany.de/wp-json/wc/store/v1/products?orderby=date&order=desc&per_page=50"
+    },
+    {
+     "art": "shopsuche",
+     "url": "https://animany.de/?post_type=product&s=naruto"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://animany.de/produkt/one-piece-zorro/"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://animany.de/produkt/one-piece-heroes-edition-3/"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://animany.de/sitemap_index.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-31T11:03:00+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 1,
+    "signale": [
+     "Rechtstexte fehlen: widerruf"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-31T11:03:00+00:00",
+   "gruende": [],
+   "id": "animany",
+   "impressum": {
+    "beleg": "Hürth Tel. und WhatsApp: +49 1522 4165943 E-Mail: kontakt@animany.de USt-IdNr. DE351683260 Inhaltlich Verantwortlicher i.S.d. § 18",
+    "rechtsform": null,
+    "register": true,
+    "ust_id": "DE351683260"
+   },
+   "impressum_url": "https://animany.de/impressum/",
+   "land": "DE",
+   "land_quelle": "Kandidatenliste",
+   "name": "animany.de",
+   "naruto_erwaehnt": false,
+   "plattform": "woocommerce",
+   "quelle": "Brave-Suche 2026-12-31: One Piece OP15 Display Vorbestellung",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://animany.de/sitemap_index.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "digimon",
+    "display",
+    "dragon ball",
+    "lorcana",
+    "mtg",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "sammelkarten",
+    "tcg",
+    "trading card"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "ja",
+   "versand_de_quelle": "Inlandshändler (Land DE)",
+   "versand_url": null,
+   "vertrauen": "vorgeprueft"
   },
   "anime2you": {
    "basis_url": "https://www.anime2you.de",
@@ -23226,6 +23306,22 @@
    "versand_url": null,
    "vertrauen": "ungeprueft"
   },
+  "jkentertainment": {
+   "domain": "jk-entertainment.de",
+   "entdeckung": [],
+   "erstmals_geprueft": "2026-12-31T11:03:00+00:00",
+   "geprueft_am": "2026-12-31T11:03:00+00:00",
+   "gruende": [
+    "robots.txt mit HTTP 403 verweigert"
+   ],
+   "http_status": null,
+   "id": "jkentertainment",
+   "land": "DE",
+   "name": "jk-entertainment.de",
+   "quelle": "Brave-Suche 2026-12-31: One Piece Booster Box Vorbestellung",
+   "status": "blockiert",
+   "vertrauen": "ungeprueft"
+  },
   "jkentertainmentuk": {
    "domain": "jk-entertainment-uk.co.uk",
    "entdeckung": [],
@@ -31851,6 +31947,56 @@
     "one piece",
     "tcg",
     "union arena"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "unbekannt",
+   "versand_de_quelle": "",
+   "versand_url": null,
+   "vertrauen": "ungeprueft"
+  },
+  "narutotcg": {
+   "basis_url": "https://narutotcg.nl",
+   "domain": "narutotcg.nl",
+   "entdeckung": [
+    {
+     "art": "sitemap",
+     "url": "https://narutotcg.nl/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-31T11:03:00+00:00",
+   "fake_check": {
+    "domain_alter_tage": 72,
+    "punkte": 5,
+    "signale": [
+     "Domain erst 72 Tage alt",
+     "Rechtstexte fehlen: agb, widerruf, datenschutz"
+    ],
+    "stufe": "hoch"
+   },
+   "geprueft_am": "2026-12-31T11:03:00+00:00",
+   "gruende": [
+    "keine Shop-Merkmale (Warenkorb/Kasse) – vermutlich News-Seite, Blog oder Magazin",
+    "Fake-Shop-Verdacht (hoch, 5 Punkte): Domain erst 72 Tage alt; Rechtstexte fehlen: agb, widerruf, datenschutz"
+   ],
+   "id": "narutotcg",
+   "impressum_url": null,
+   "land": "NL",
+   "land_quelle": "Kandidatenliste",
+   "name": "narutotcg.nl",
+   "naruto_erwaehnt": true,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2026-12-31: Naruto Card Game Bandai webshop",
+   "shop_merkmale": false,
+   "sitemaps": [
+    "https://narutotcg.nl/sitemap.xml"
+   ],
+   "status": "ungeeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "mtg",
+    "naruto",
+    "tcg"
    ],
    "tdm_vorbehalt": false,
    "versand_de": "unbekannt",
@@ -51294,6 +51440,87 @@
    "waehrung": "CHF",
    "zoll_hinweis": "Versand aus Nicht-EU-Land: Zoll/Einfuhrumsatzsteuer möglich"
   },
+  "tradingcardpyrenees": {
+   "basis_url": "https://tradingcardpyrenees.es",
+   "domain": "tradingcardpyrenees.es",
+   "entdeckung": [
+    {
+     "art": "shopsuche",
+     "url": "https://tradingcardpyrenees.es/tienda?q=naruto"
+    },
+    {
+     "art": "kategorie_naruto",
+     "url": "https://tradingcardpyrenees.es/tienda?juego=naruto"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://tradingcardpyrenees.es/tienda?juego=gundam"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://tradingcardpyrenees.es/producto/dragon-ball-super-masters-b-34-caja-de-20-sobres-ingles"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://tradingcardpyrenees.es/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2026-12-31T11:03:00+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 2,
+    "signale": [
+     "Rechtstexte fehlen: widerruf",
+     "keine Kontaktdaten auf Startseite/Impressum"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2026-12-31T11:03:00+00:00",
+   "gruende": [],
+   "id": "tradingcardpyrenees",
+   "impressum": {
+    "beleg": "sta web, tradingcardpyrenees.es, es de: Titular: Ian Ernesto Van Xanten Calleja NIF: 02754357S Domicilio: Calle Coli Escalo",
+    "rechtsform": null,
+    "register": true,
+    "ust_id": null
+   },
+   "impressum_url": "https://tradingcardpyrenees.es/legal/aviso-legal",
+   "land": "ES",
+   "land_quelle": "Kandidatenliste",
+   "name": "tradingcardpyrenees.es",
+   "naruto_erwaehnt": true,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2026-12-31: Naruto Card Game Bandai tienda",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://tradingcardpyrenees.es/sitemap.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "dragon ball",
+    "gundam",
+    "lorcana",
+    "magic: the gathering",
+    "naruto",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "tcg",
+    "trading card"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "unbekannt",
+   "versand_de_quelle": "",
+   "versand_hinweise": {
+    "betrag_hinweis": null,
+    "nennt_deutschland": false,
+    "nennt_eu": false
+   },
+   "versand_url": "https://tradingcardpyrenees.es/envios",
+   "vertrauen": "ungeprueft"
+  },
   "tradingcardsxxx": {
    "basis_url": "https://tradingcardsxxx.fr",
    "domain": "tradingcardsxxx.fr",
@@ -55828,8 +56055,8 @@
  },
  "version": 1,
  "zusammenfassung": {
-  "geeignet": 404,
-  "kandidaten": 855,
+  "geeignet": 406,
+  "kandidaten": 859,
   "land": {
    "?": 166,
    "AT": 37,
@@ -55837,9 +56064,9 @@
    "CA": 8,
    "CH": 38,
    "CN": 1,
-   "DE": 152,
+   "DE": 154,
    "DK": 1,
-   "ES": 50,
+   "ES": 51,
    "EU": 13,
    "FI": 1,
    "FR": 77,
@@ -55850,7 +56077,7 @@
    "IT": 75,
    "JP": 7,
    "MX": 1,
-   "NL": 66,
+   "NL": 67,
    "NO": 1,
    "PL": 49,
    "PT": 2,
@@ -55861,10 +56088,10 @@
    "UK": 12,
    "US": 25
   },
-  "mit_entdeckungsweg": 404,
-  "naruto_erwaehnt": 267,
+  "mit_entdeckungsweg": 406,
+  "naruto_erwaehnt": 269,
   "plattform": {
-   "?": 133,
+   "?": 134,
    "ecwid": 2,
    "gambio": 2,
    "jtl": 9,
@@ -55876,26 +56103,26 @@
    "prestashop": 6,
    "shopify": 278,
    "shopware": 10,
-   "unbekannt": 281,
+   "unbekannt": 283,
    "wix": 10,
-   "woocommerce": 93
+   "woocommerce": 94
   },
   "status": {
-   "blockiert": 119,
-   "geeignet": 404,
+   "blockiert": 120,
+   "geeignet": 406,
    "nicht_erreichbar": 14,
-   "ungeeignet": 318
+   "ungeeignet": 319
   },
   "versand_de": {
-   "?": 133,
-   "ja": 276,
+   "?": 134,
+   "ja": 277,
    "nein": 58,
-   "unbekannt": 334,
+   "unbekannt": 336,
    "vermutlich": 54
   },
   "vertrauen": {
-   "ungeprueft": 699,
-   "vorgeprueft": 156
+   "ungeprueft": 702,
+   "vorgeprueft": 157
   }
  }
 }
