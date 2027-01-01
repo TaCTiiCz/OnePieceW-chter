@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-31T11:03:53+00:00",
+ "aktualisiert": "2027-01-01T11:12:01+00:00",
  "haendler": {
   "1001hobbies": {
    "basis_url": "https://www.1001hobbies.es",
@@ -4179,6 +4179,92 @@
    "versand_url": "https://www.bescards.com/policies/shipping-policy",
    "vertrauen": "ungeprueft",
    "waehrung": "EUR"
+  },
+  "bestcollect": {
+   "basis_url": "https://bestcollect.de",
+   "domain": "bestcollect.de",
+   "entdeckung": [
+    {
+     "art": "woo_api",
+     "url": "https://bestcollect.de/wp-json/wc/store/v1/products?search=naruto&per_page=50"
+    },
+    {
+     "art": "woo_neueste",
+     "url": "https://bestcollect.de/wp-json/wc/store/v1/products?orderby=date&order=desc&per_page=50"
+    },
+    {
+     "art": "shopsuche",
+     "url": "https://bestcollect.de/?post_type=product&s=naruto"
+    },
+    {
+     "art": "kategorie_naruto",
+     "url": "https://bestcollect.de/product-category/naruto-mythos/"
+    },
+    {
+     "art": "kategorie_naruto",
+     "url": "https://bestcollect.de/product-category/naruto-mythos/naruto-mythos-booster-boxes/"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://bestcollect.de/product-category/one-piece/"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://bestcollect.de/product-category/one-piece/one-piece-booster-boxy/"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://bestcollect.de/sitemap_index.xml"
+    }
+   ],
+   "erstmals_geprueft": "2027-01-01T11:11:14+00:00",
+   "fake_check": {
+    "domain_alter_tage": null,
+    "punkte": 3,
+    "signale": [
+     "kein Impressum auffindbar"
+    ],
+    "stufe": "mittel"
+   },
+   "geprueft_am": "2027-01-01T11:11:14+00:00",
+   "gruende": [],
+   "id": "bestcollect",
+   "impressum_url": null,
+   "land": "DE",
+   "land_quelle": "Kandidatenliste",
+   "name": "bestcollect.de",
+   "naruto_erwaehnt": true,
+   "plattform": "woocommerce",
+   "quelle": "Brave-Suche 2027-01-01: One Piece Booster Box auf Lager",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://bestcollect.de/sitemap_index.xml"
+   ],
+   "status": "geeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "digimon",
+    "display",
+    "dragon ball",
+    "gundam",
+    "lorcana",
+    "magic: the gathering",
+    "mtg",
+    "naruto",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "sammelkarten",
+    "tcg",
+    "yu-gi-oh",
+    "yugioh"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "ja",
+   "versand_de_quelle": "Inlandshändler (Land DE)",
+   "versand_url": null,
+   "vertrauen": "ungeprueft"
   },
   "blackfire": {
    "domain": "blackfire.eu",
@@ -41997,6 +42083,84 @@
    "vertrauen": "vorgeprueft",
    "waehrung": "EUR"
   },
+  "shonentcg": {
+   "basis_url": "https://www.shonentcg.com",
+   "domain": "shonentcg.com",
+   "entdeckung": [
+    {
+     "art": "kategorie_naruto",
+     "url": "https://www.shonentcg.com/blog/naruto-card-game-nt-01-booster-box-price"
+    },
+    {
+     "art": "kategorie_naruto",
+     "url": "https://www.shonentcg.com/blog/tag/naruto-card-game"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://www.shonentcg.com/blog/gundam-card-game-gd07-booster-box-preorder"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://www.shonentcg.com/games/one-piece-tcg"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://www.shonentcg.com/games/union-arena"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://www.shonentcg.com/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2027-01-01T11:11:14+00:00",
+   "fake_check": {
+    "domain_alter_tage": 214,
+    "punkte": 3,
+    "signale": [
+     "Domain jünger als 1 Jahr (214 Tage)",
+     "Rechtstexte fehlen: widerruf",
+     "keine Kontaktdaten auf Startseite/Impressum"
+    ],
+    "stufe": "mittel"
+   },
+   "geprueft_am": "2027-01-01T11:11:14+00:00",
+   "gruende": [
+    "Land unbekannt (keine Länder-Domain, keine Shopdaten, keine USt-ID)",
+    "keine Shop-Merkmale (Warenkorb/Kasse) – vermutlich News-Seite, Blog oder Magazin"
+   ],
+   "id": "shonentcg",
+   "impressum_url": null,
+   "land": "?",
+   "land_quelle": "Domain-Endung",
+   "name": "shonentcg.com",
+   "naruto_erwaehnt": true,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2027-01-01: Naruto Card Game Bandai booster box in stock",
+   "shop_merkmale": false,
+   "sitemaps": [
+    "https://www.shonentcg.com/sitemap.xml"
+   ],
+   "status": "ungeeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "digimon",
+    "dragon ball",
+    "gundam",
+    "lorcana",
+    "naruto",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "tcg",
+    "union arena"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "unbekannt",
+   "versand_de_quelle": "",
+   "versand_url": null,
+   "vertrauen": "ungeprueft"
+  },
   "shop": {
    "domain": "shop.asmodee.fr",
    "entdeckung": [],
@@ -56055,16 +56219,16 @@
  },
  "version": 1,
  "zusammenfassung": {
-  "geeignet": 406,
-  "kandidaten": 859,
+  "geeignet": 407,
+  "kandidaten": 861,
   "land": {
-   "?": 166,
+   "?": 167,
    "AT": 37,
    "BE": 33,
    "CA": 8,
    "CH": 38,
    "CN": 1,
-   "DE": 154,
+   "DE": 155,
    "DK": 1,
    "ES": 51,
    "EU": 13,
@@ -56088,8 +56252,8 @@
    "UK": 12,
    "US": 25
   },
-  "mit_entdeckungsweg": 406,
-  "naruto_erwaehnt": 269,
+  "mit_entdeckungsweg": 407,
+  "naruto_erwaehnt": 271,
   "plattform": {
    "?": 134,
    "ecwid": 2,
@@ -56103,25 +56267,25 @@
    "prestashop": 6,
    "shopify": 278,
    "shopware": 10,
-   "unbekannt": 283,
+   "unbekannt": 284,
    "wix": 10,
-   "woocommerce": 94
+   "woocommerce": 95
   },
   "status": {
    "blockiert": 120,
-   "geeignet": 406,
+   "geeignet": 407,
    "nicht_erreichbar": 14,
-   "ungeeignet": 319
+   "ungeeignet": 320
   },
   "versand_de": {
    "?": 134,
-   "ja": 277,
+   "ja": 278,
    "nein": 58,
-   "unbekannt": 336,
+   "unbekannt": 337,
    "vermutlich": 54
   },
   "vertrauen": {
-   "ungeprueft": 702,
+   "ungeprueft": 704,
    "vorgeprueft": 157
   }
  }
