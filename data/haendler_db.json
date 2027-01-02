@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2027-01-01T11:12:01+00:00",
+ "aktualisiert": "2027-01-02T10:28:31+00:00",
  "haendler": {
   "1001hobbies": {
    "basis_url": "https://www.1001hobbies.es",
@@ -29750,6 +29750,92 @@
    "versand_url": "https://miceliongames.com/envios/",
    "vertrauen": "ungeprueft"
   },
+  "midulcejapon": {
+   "basis_url": "https://midulcejapon.com",
+   "domain": "midulcejapon.com",
+   "entdeckung": [
+    {
+     "art": "shopsuche",
+     "url": "https://midulcejapon.com/search/?q=naruto"
+    },
+    {
+     "art": "kategorie_naruto",
+     "url": "https://www.midulcejapon.com/naruto-tcg-xtvy9/"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://www.midulcejapon.com/preventa/"
+    },
+    {
+     "art": "kategorie_vorbestellung",
+     "url": "https://www.midulcejapon.com/guia-de-preventas/"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://www.midulcejapon.com/union-arena/"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://www.midulcejapon.com/union-arena/sobre-individual1/"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://www.midulcejapon.com/sitemap.xml.gz"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://www.midulcejapon.com/sitemap_blog.xml.gz"
+    }
+   ],
+   "erstmals_geprueft": "2027-01-02T10:28:19+00:00",
+   "fake_check": {
+    "domain_alter_tage": 337,
+    "punkte": 3,
+    "signale": [
+     "Domain jünger als 1 Jahr (337 Tage)",
+     "Rechtstexte fehlen: agb, widerruf, datenschutz"
+    ],
+    "stufe": "mittel"
+   },
+   "geprueft_am": "2027-01-02T10:28:19+00:00",
+   "gruende": [
+    "Land unbekannt (keine Länder-Domain, keine Shopdaten, keine USt-ID)"
+   ],
+   "id": "midulcejapon",
+   "impressum_url": null,
+   "land": "?",
+   "land_quelle": "Domain-Endung",
+   "name": "midulcejapon.com",
+   "naruto_erwaehnt": true,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2027-01-02: \"Naruto Card Game\" preventa Bandai",
+   "shop_merkmale": true,
+   "sitemaps": [
+    "https://www.midulcejapon.com/sitemap.xml.gz",
+    "https://www.midulcejapon.com/sitemap_blog.xml.gz"
+   ],
+   "status": "ungeeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "booster",
+    "digimon",
+    "display",
+    "dragon ball",
+    "lorcana",
+    "naruto",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "tcg",
+    "union arena",
+    "yugioh"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "unbekannt",
+   "versand_de_quelle": "",
+   "versand_url": null,
+   "vertrauen": "ungeprueft"
+  },
   "mikiscardshop": {
    "basis_url": "https://mikiscardshop.at",
    "domain": "mikiscardshop.at",
@@ -49339,6 +49425,68 @@
    "vertrauen": "vorgeprueft",
    "waehrung": "EUR"
   },
+  "tcgwatchtower": {
+   "basis_url": "https://tcgwatchtower.com",
+   "domain": "tcgwatchtower.com",
+   "entdeckung": [
+    {
+     "art": "kategorie_naruto",
+     "url": "https://tcgwatchtower.com/naruto/sets/enter-naruto-uzumaki/cards"
+    },
+    {
+     "art": "kategorie_bandai",
+     "url": "https://tcgwatchtower.com/sets/gundam"
+    },
+    {
+     "art": "sitemap",
+     "url": "https://tcgwatchtower.com/sitemap.xml"
+    }
+   ],
+   "erstmals_geprueft": "2027-01-02T10:28:19+00:00",
+   "fake_check": {
+    "domain_alter_tage": 301,
+    "punkte": 2,
+    "signale": [
+     "Domain jünger als 1 Jahr (301 Tage)",
+     "Rechtstexte fehlen: widerruf"
+    ],
+    "stufe": "gering"
+   },
+   "geprueft_am": "2027-01-02T10:28:19+00:00",
+   "gruende": [
+    "Land unbekannt (keine Länder-Domain, keine Shopdaten, keine USt-ID)",
+    "keine Shop-Merkmale (Warenkorb/Kasse) – vermutlich News-Seite, Blog oder Magazin"
+   ],
+   "id": "tcgwatchtower",
+   "impressum_url": null,
+   "land": "?",
+   "land_quelle": "Domain-Endung",
+   "name": "tcgwatchtower.com",
+   "naruto_erwaehnt": true,
+   "plattform": "unbekannt",
+   "quelle": "Brave-Suche 2027-01-02: Naruto Card Game Bandai förbeställ",
+   "shop_merkmale": false,
+   "sitemaps": [
+    "https://tcgwatchtower.com/sitemap.xml"
+   ],
+   "status": "ungeeignet",
+   "tcg_bezug": true,
+   "tcg_hinweise": [
+    "display",
+    "gundam",
+    "naruto",
+    "one piece",
+    "pokemon",
+    "pokémon",
+    "tcg",
+    "trading card"
+   ],
+   "tdm_vorbehalt": false,
+   "versand_de": "unbekannt",
+   "versand_de_quelle": "",
+   "versand_url": null,
+   "vertrauen": "ungeprueft"
+  },
   "tcgzielona": {
    "domain": "tcg-zielona.pl",
    "entdeckung": [],
@@ -56220,9 +56368,9 @@
  "version": 1,
  "zusammenfassung": {
   "geeignet": 407,
-  "kandidaten": 861,
+  "kandidaten": 863,
   "land": {
-   "?": 167,
+   "?": 169,
    "AT": 37,
    "BE": 33,
    "CA": 8,
@@ -56253,7 +56401,7 @@
    "US": 25
   },
   "mit_entdeckungsweg": 407,
-  "naruto_erwaehnt": 271,
+  "naruto_erwaehnt": 273,
   "plattform": {
    "?": 134,
    "ecwid": 2,
@@ -56267,7 +56415,7 @@
    "prestashop": 6,
    "shopify": 278,
    "shopware": 10,
-   "unbekannt": 284,
+   "unbekannt": 286,
    "wix": 10,
    "woocommerce": 95
   },
@@ -56275,17 +56423,17 @@
    "blockiert": 120,
    "geeignet": 407,
    "nicht_erreichbar": 14,
-   "ungeeignet": 320
+   "ungeeignet": 322
   },
   "versand_de": {
    "?": 134,
    "ja": 278,
    "nein": 58,
-   "unbekannt": 337,
+   "unbekannt": 339,
    "vermutlich": 54
   },
   "vertrauen": {
-   "ungeprueft": 704,
+   "ungeprueft": 706,
    "vorgeprueft": 157
   }
  }
